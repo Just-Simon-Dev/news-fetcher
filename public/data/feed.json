@@ -1,69 +1,296 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T02:19:34Z",
+  "generated_at": "2026-12-02T02:47:49Z",
   "sample": false,
   "total": 600,
-  "new_this_run": 19,
+  "new_this_run": 11,
   "domains": {
    "math": "Mathematics (Algebra)",
    "quantum": "Quantum Computing",
    "ai": "LLMs & AI Architectures"
   },
   "counts": {
-   "math": 19,
-   "quantum": 236,
-   "ai": 345
+   "math": 18,
+   "quantum": 239,
+   "ai": 343
   },
   "sources": {
-   "arXiv math.AC": "ok (30)",
-   "arXiv math.RA": "ok (30)",
-   "arXiv math.GR": "ok (30)",
-   "arXiv math.AG": "ok (30)",
-   "arXiv math.RT": "ok (30)",
-   "arXiv quant-ph": "ok (36)",
-   "arXiv cs.CL/LG/AI": "ok (62)",
-   "Hugging Face Blog": "ok (8)",
-   "Macaulay2 Releases": "ok (10)",
-   "vLLM Blog": "ok (40)",
-   "Google Quantum AI": "ok (2)",
-   "PennyLane Releases": "ok (10)",
+   "arXiv math.AC": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Amath.AC&sortBy=submittedDate&sortOrder=descending&start=0&max_",
+   "arXiv math.RA": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Amath.RA&sortBy=submittedDate&sortOrder=descending&start=0&max_",
+   "arXiv math.GR": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Amath.GR&sortBy=submittedDate&sortOrder=descending&start=0&max_",
+   "arXiv math.AG": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Amath.AG&sortBy=submittedDate&sortOrder=descending&start=0&max_",
+   "arXiv math.RT": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Amath.RT&sortBy=submittedDate&sortOrder=descending&start=0&max_",
+   "arXiv quant-ph": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&sortBy=submittedDate&sortOrder=descending&start=0&max",
+   "arXiv cs.CL/LG/AI": "error: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CL+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+%28abs%3A%22KV+c",
    "Shtetl-Optimized": "ok (10)",
-   "Cirq Releases": "ok (10)",
-   "SageMath Releases": "ok (10)",
-   "SGLang Releases": "ok (10)",
-   "Qiskit Releases": "ok (10)",
-   "FlashAttention Releases": "ok (10)",
-   "Terence Tao": "ok (10)",
-   "Mamba Releases": "ok (10)",
-   "Transformers Releases": "ok (10)",
-   "The Quantum Insider": "ok (10)",
+   "Macaulay2 Releases": "ok (10)",
    "vLLM Releases": "ok (10)",
-   "Quanta Magazine": "ok (0)",
    "GAP Releases": "ok (10)",
+   "Google Quantum AI": "ok (2)",
    "Ahead of AI": "ok (19)",
-   "Lil'Log": "ok (40)"
+   "Lil'Log": "ok (40)",
+   "Hugging Face Blog": "ok (8)",
+   "vLLM Blog": "ok (40)",
+   "Terence Tao": "ok (10)",
+   "PennyLane Releases": "ok (10)",
+   "Cirq Releases": "ok (10)",
+   "SGLang Releases": "ok (10)",
+   "Transformers Releases": "ok (10)",
+   "Qiskit Releases": "ok (10)",
+   "SageMath Releases": "ok (10)",
+   "The Quantum Insider": "ok (10)",
+   "FlashAttention Releases": "ok (10)",
+   "Quanta Magazine": "ok (0)",
+   "Mamba Releases": "ok (10)"
   }
  },
  "items": [
   {
-   "id": "1d251795e7bb830c",
-   "title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards",
-   "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards",
+   "id": "64930e995c457e41",
+   "title": "Release v5.25.0",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+   "source": "Transformers Releases",
+   "also_in": [],
+   "type": "release",
+   "domain": "ai",
+   "tags": [
+    "flash attention",
+    "mixture-of-experts",
+    "linear attention",
+    "transformers",
+    "context window"
+   ],
+   "summary": "Release v5.25.0\n\nNew Model additions\n\nErgo\n\nAmazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window.\n\nLinks: Documentation | Model weights | Official Post\n\nAdd new model Ergo ( #51575 ) by @jfc4050 in #51575\n\nKolibri1_1",
+   "authors": [],
+   "published": "2026-12-01T18:05:19Z",
+   "relevance": 27.6,
+   "weight": 0.95,
+   "score": 100.0,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "3f9b4314aff0fac8",
+   "title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+   "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding",
    "source": "The Quantum Insider",
    "also_in": [],
    "type": "blog",
    "domain": "quantum",
    "tags": [
-    "quantum computer",
+    "quantum hardware",
+    "quantum computers",
+    "entanglement",
     "quantum"
    ],
-   "summary": "Insider Brief\n\nAnthropic found a theoretical quantum attack on the math behind two U.S. post-quantum cryptography standards, but cryptographers said it poses no immediate threat.\n\nThe method improves on earlier approaches for certain larger mathematical problems, yet would require far more computation than existing attacks against today’s standards.\n\nCryptographers urged organizations to continue the post-quantum transition and make it easier to replace algorithms if weaknesses emerge.\n\nPhoto by Brecht Corbeel on Unsplash\n\nWell, unfortunately, like the Macy’s Thanksgiving Day Parade, the cryptographic apocalypse might need to be postponed.\n\nAnthropic did not find a P vs NP result, but did find a new way that a future quantum computer could attack the math behind two U.S. security standards, cryptographers said Monday.",
+   "summary": "Insider Brief\n\nQuantized Technologies Inc. (QTi) has raised US$5.5 million in a seed funding round led by BDC Capital’s Seed Venture Fund to develop networking infrastructure for quantum technologies.\n\nThe company is developing QuEDGE, a technology designed to distribute quantum entanglement and connect quantum computers and sensors across different hardware platforms.\n\nQTi aims to support future distributed quantum computing networks by enabling quantum systems to communicate and share resources through infrastructure that could use existing network technologies.\n\nPRESS RELEASE — Quantized Technologies Inc. (QTi), a company building networking infrastructure for quantum technologies, announced the closing of a US$5.5 million Seed financing led by the Business Development Bank of Canada’s (BDC) Seed Venture Fund. The round also includes participation from BOSS Group, SaaS Ventures, Accelerate Fund IV (managed by Yaletown Partners), QAI Ventures, and other investors.\n\nQuantum computers are steadily improving in performance and reliability, but achieving meaningful commercial scale depends on more than just building larger machines. Like classical computing before it, quantum computing will require network infrastructure that allows quantum processors, memories, and sensors to communicate across distances and across hardware platforms. QTi is addressing this foundational gap by developing the networking layer that enables quantum systems to talk to one another, forming the backbone of future distributed quantum computing networks.\n\n“Many people view the quantum internet as something that will be built after quantum computers have evolved beyond fault tolerance. We see it differently. We see quantum networking as a key part of what will make those computers useful in the first place,” said Jordan Smith, Co-founder and CEO of QTi. “Different teams are making real progress with different types of quantum hardware. We’re building the connections that could let those systems work together, so the field can grow beyond what any one machine or architecture can do on its own.”",
    "authors": [],
-   "published": "2026-11-30T23:23:35Z",
-   "relevance": 9.2,
+   "published": "2026-12-01T17:09:00Z",
+   "relevance": 14.0,
    "weight": 0.7,
-   "score": 68.7,
-   "first_seen": "2026-12-01T02:19:34Z"
+   "score": 80.0,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "89d896c008d8c408",
+   "title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
+   "url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum hardware",
+    "quantum computing",
+    "quantum processor",
+    "quantum"
+   ],
+   "summary": "Insider Brief\n\nPasqal researchers demonstrated that measurements from a neutral-atom quantum processor can provide complementary molecular structure information that improves machine learning models when combined with classical methods.\n\nThe team ran the complete quantum processing pipeline on a Pasqal processor for all 188 molecules in the MUTAG benchmark, testing the resulting features across multiple graph learning models.\n\nThe hybrid approach matched or improved on the best classical method in 10 of 12 configurations for mutagenicity and solubility predictions, while improving on the classical baseline for five of six architectures in hardware tests.\n\nPRESS RELEASE — Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, today announced that measurements taken on its quantum processor can give AI models a better understanding of a molecule’s topology. Run end to end on a Pasqal quantum processor for all 188 molecules of a standard chemistry benchmark, the approach captures information that tested classical methods do not fully recover and improves AI models when combined with the best classical techniques. The research, accepted at NeurIPS 2026, the leading international conference on machine learning , will be presented at its Paris satellite event on December 10.\n\nA new way for AI to see structure\n\nSome of the world’s most valuable data takes the form of graphs: networks of connected elements such as molecules, materials or biological systems. The AI models built to learn from them, known as graph neural networks, need to be told about the structure of these networks to make accurate predictions. Classical methods do this well, but each captures only part of the picture. The new study asks whether a quantum processor can see what they miss and marks a shift in how quantum processors can serve AI: not as a replacement for classical computing, but as a source of information it can’t easily produce on its own.",
+   "authors": [],
+   "published": "2026-12-01T14:37:22Z",
+   "relevance": 19.4,
+   "weight": 0.7,
+   "score": 90.4,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "40e7fe12fad7e729",
+   "title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "fault-tolerant",
+    "trapped-ion",
+    "qubit",
+    "quantum computing",
+    "quantum"
+   ],
+   "summary": "Insider Brief\n\nThe EuroHPC Joint Undertaking has selected 16 European startups for the first phase of its Quantum Grand Challenge, which aims to advance quantum computing technologies towards industrial deployment.\n\nEach selected company may receive up to €300,000 over four months to develop technical and financial roadmaps, assess scalability and identify potential industrial applications.\n\nThe projects cover superconducting, photonic, trapped-ion, neutral-atom and silicon-based approaches, with the strongest candidates eligible to seek further financing from the European Investment Bank in Phase 2.\n\nPRESS RELEASE — The Quantum Computing Grand Challenge is designed to accelerate the transition of breakthrough quantum technologies from the laboratory to the marketplace, supporting the development of the next generation of industrial-scale quantum computing platforms.\n\nThrough this initiative, selected startups will receive targeted financial support at a pivotal stage of their growth, enabling them to further mature their technologies and strengthen their business strategies for future industrial deployment.\n\nEach company may receive up to €300,000 over a four-month period to advance the commercial readiness of its solution, helping to reinforce Europe’s leadership in the global quantum technology landscape.",
+   "authors": [],
+   "published": "2026-12-01T13:10:13Z",
+   "relevance": 36.8,
+   "weight": 0.7,
+   "score": 90.0,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "e6ea7c214db7af51",
+   "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum error correction",
+    "fault-tolerant",
+    "logical qubit",
+    "quantum algorithms",
+    "qubit"
+   ],
+   "summary": "Insider Brief\n\nClassiq and Diraq are collaborating to align Classiq ’s quantum software and fault-tolerant compilation tools with Diraq ’s silicon spin-qubit architecture.\n\nThe initial work will focus on surface-code quantum error correction and lattice-surgery operations, using Diraq ’s hardware characteristics to guide logical qubit mapping, routing, scheduling and resource analysis.\n\nThe companies aim to use hardware-software co-design to assess how architectural features affect application performance, execution time, logical error rates and physical resource requirements.\n\nPRESS RELEASE — Classiq , a leading quantum computing software company, and Diraq , a leader in silicon-based quantum computing hardware, today announced a collaboration to connect Classiq ’s full-stack quantum software development and fault-tolerance capabilities with Diraq ’s silicon spin-qubit architecture.\n\nThe collaboration is designed to create a hardware-aligned software path from high-level quantum application development through fault-tolerant compilation and execution planning. Classiq will provide the software technologies spanning application design, synthesis, optimization and fault-tolerant compilation, while Diraq will provide the hardware architecture, characteristics and constraints needed to align that software with silicon-based quantum processors.\n\nFault-tolerant quantum computing introduces several layers between an application and the physical hardware that will ultimately execute it. Logical programs must be translated into protected operations, mapped to logical qubits, routed and scheduled according to the architecture of the machine, while accounting for error rates and physical resource requirements. Classiq ’s software is designed to manage this progression while retaining alignment with the underlying hardware.",
+   "authors": [],
+   "published": "2026-12-01T13:03:41Z",
+   "relevance": 57.0,
+   "weight": 0.7,
+   "score": 90.0,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "89903ef2188b7969",
+   "title": "Method Cuts Quantum Error Rate More Than 100-Fold in Simulations",
+   "url": "https://thequantuminsider.com/2026/12/01/method-cuts-quantum-error-rate-more-than-100-fold-in-simulations",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum error correction",
+    "logical qubit",
+    "qubits",
+    "quantum computing",
+    "quantum"
+   ],
+   "summary": "Insider Brief\n\nAn error-correction method developed by MIT and Northeastern University researchers cut the rate of errors that survived correction by more than 100-fold compared with a standard method in simulations.\n\nThe method, called SOGRAND, adapts a wireless communications technique to analyze groups of qubits together and identify likely errors in fewer rounds.\n\nThe researchers want to build a chip to run SOGRAND and explore how well it works with other quantum error-correction codes.\n\nResearchers at MIT and Northeastern University cut the rate of errors that escaped correction by more than 100-fold in quantum computing simulations.\n\nAs reported in MIT News , the team adapted a technique developed for wireless communications to work with a family of quantum error-correction codes known as quantum Tanner codes. The new method, called SOGRAND, analyzes groups of qubits together and shares estimates of where errors are likely to have occurred. In the simulations, it needed fewer rounds of analysis to settle on a correction, according to the study, published in Physical Review A .\n\nSpeed matters because a quantum computer has to keep interpreting a stream of error signals while it runs. Qubits, which are the basic units of quantum information, can be thrown off by environmental noise or by imperfections in the operations used to control them. As calculations get longer, small errors can accumulate and spoil the result. A decoder that takes too long to keep up can leave the machine with a growing backlog of error data to process.",
+   "authors": [],
+   "published": "2026-12-01T13:03:30Z",
+   "relevance": 21.8,
+   "weight": 0.7,
+   "score": 90.0,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "e3260f85d414f0f5",
+   "title": "Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development",
+   "url": "https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum error correction",
+    "quantum hardware",
+    "qubits",
+    "quantum computing",
+    "quantum processor"
+   ],
+   "summary": "Insider brief\n\nAtom Computing has deployed an internal AI agent built with NVIDIA Ising models and its Quantum Calibration Agent Blueprint to support engineering and scientific work across its neutral-atom quantum computing programmes.\n\nThe agent can access live instrument data, interact with quantum hardware, analyse experimental results and assist with system bring-up, troubleshooting and root-cause analysis.\n\nIn one reported case, the agent identified the cause of a quantum operation fidelity issue, and subsequent corrective actions improved fidelity by more than 15 times, according to Atom Computing .\n\nPRESS RELEASE — Atom Computing , a pioneer in scalable neutral-atom quantum computing, today announced the internal deployment of an advanced artificial intelligence (AI) agent designed to enhance innovation across its quantum computing programs and further accelerate its mission of delivering utility-scale quantum computers.\n\nBuilt by integrating the NVIDIA Ising open model family and its Quantum Calibration Agent Blueprint , the AI agent combines advanced reasoning capabilities with specialized sub-agents that interface directly with Atom ’s quantum computers. The agent can access live instrument data, interact with quantum hardware, analyze experimental results, and leverage proprietary technical documentation to support engineering and scientific workflows.\n\nThe AI agent is already delivering measurable impact across multiple areas of the business as a comprehensive engineering resource, supporting system bring-up, troubleshooting, root-cause analysis, and acting as an interactive knowledge platform spanning the full quantum computing stack. In one recent deployment, the agent was tasked with investigating an issue affecting the fidelity of a specific quantum operation. Over several hours, it gathered and analyzed system data, generated and tested hypotheses, identified the root cause, and documented its findings for engineering review. The resulting corrective actions improved the quantum operation fidelity by more than fifteenfold.",
+   "authors": [],
+   "published": "2026-12-01T11:28:54Z",
+   "relevance": 37.6,
+   "weight": 0.7,
+   "score": 89.6,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "091c3f48d565b564",
+   "title": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
+   "url": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum error correction",
+    "fault-tolerant",
+    "logical qubits",
+    "neutral atom",
+    "qubits"
+   ],
+   "summary": "Insider Brief\n\nInfleqtion will install its Sqale neutral-atom quantum computer at NVIDIA’s Accelerated Quantum Research Center, where it will be connected to NVIDIA GPUs for quantum error correction and application development.\n\nThe system will connect to an NVIDIA GB200 NVL72 supercomputer through NVIDIA’s NVQLink architecture, supporting research into hybrid quantum-GPU computing and fault-tolerant systems.\n\nThe collaboration builds on earlier work using Infleqtion ’s Superstaq software and NVIDIA CUDA-Q, including a materials science application on logical qubits and the entanglement of 30 logical qubits using 80 physical qubits.\n\nPRESS RELEASE — Infleqtion (NYSE: INFQ), a global leader in quantum computing powered by neutral atom technology, today announced it will install the first neutral atom quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC). The companies will pair Infleqtion’s Sqale system with NVIDIA GPUs to advance quantum error correction (QEC) and develop useful applications for fault-tolerant quantum computing. The NVAQC is a first-of-its-kind facility where NVIDIA will work with Infleqtion and other partners to develop the template for tomorrow’s useful quantum-GPU supercomputing – and make the breakthroughs needed to build systems capable of running the impactful quantum applications that reach the promise of quantum computing.\n\n“The GPU changed what a supercomputer could do. Quantum computing will change it again,” said Matt Kinsella, CEO of Infleqtion . “We share NVIDIA’s vision for this center as a place where our teams can build the next generation of supercomputers together, pairing our neutral-atom technology with NVIDIA’s leadership in accelerated computing. What we build with NVIDIA will shape the supercomputers the world runs on next.”\n\nThe NVAQC includes an NVIDIA GB200 NVL72 supercomputer with 576 NVIDIA Blackwell GPUs connected using NVIDIA Quantum-2 InfiniBand networking, which the Sqale quantum processor will connect to over a low latency connection enabled by the NVIDIA NVQLink reference architecture.",
+   "authors": [],
+   "published": "2026-12-01T11:19:45Z",
+   "relevance": 56.0,
+   "weight": 0.7,
+   "score": 89.5,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "8c77522460dfc306",
+   "title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "fault-tolerant",
+    "quantum computing",
+    "quantum"
+   ],
+   "summary": "Insider Brief\n\nNVIDIA announced a range of platforms, software and industry partnerships aimed at expanding US computing infrastructure and research across energy, robotics, wireless sensing, healthcare and quantum computing.\n\nIts energy initiatives include the NVIDIA DSX platform for coordinating AI factory workloads with grid conditions and the new cuPlasma library for fusion research.\n\nNVIDIA reported that its Groq 3 LPX platform achieved up to five times higher accuracy and 14 times faster quantum error-correction decoding, supporting the US Department of Energy’s 2028 target for scientifically relevant, fault-tolerant quantum computing.\n\nPRESS RELEASE — NVIDIA today announced its platforms and software are expanding U.S. productivity and research, driving advances in energy management, robotics, wireless sensing, fusion research, healthcare and quantum computing.\n\nAmerican industries need computing infrastructure that translates investment into productivity across industries. NVIDIA and its partners are connecting the latest computing infrastructure to the factories, businesses and research institutions that will use it.\n\n“Computing infrastructure is an engine of American productivity,” said Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA . “With our partners, NVIDIA is helping build this essential infrastructure in America, giving science and industry the computing tools to advance breakthroughs that strengthen the U.S. economy.”",
+   "authors": [],
+   "published": "2026-12-01T11:13:08Z",
+   "relevance": 21.2,
+   "weight": 0.7,
+   "score": 89.5,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "e3f509ce9981a5b8",
+   "title": "Day 0 support for Amazon Ergo on vLLM",
+   "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+   "source": "vLLM Blog",
+   "also_in": [],
+   "type": "blog",
+   "domain": "ai",
+   "tags": [
+    "vllm",
+    "kv cache",
+    "speculative decoding",
+    "moe",
+    "fp8"
+   ],
+   "summary": "vLLM supports Amazon Ergo (1.1T MoE, 55B active, 1M context) on day 0 across GB300, GB200, B300, and H200 with DeepGEMM MegaMoE, selective FP8 KV cache, DSpark speculative decoding, and Day-0 LoRA RL.\n\nPrebuilt multi-arch ( x86_64 and arm64 ) image available on day 0:\n\nThe Rust frontend ( VLLM_USE_RUST_FRONTEND=1 ) is enabled by default across all recipes. Run the minimal single-node 8× B300 (TP8, EP8) command below inside the vllm/vllm-openai:amazon-fmr-ergo container; see the Amazon Ergo recipe for multi-tray GB300/GB200, H200, and full tuning flags:\n\nSend a chat completion request (when running multiple DP ranks behind vllm-router , pass X-Session-ID to pin each multi-turn session to one DP rank for prefix-cache reuse):\n\nAmazon Ergo is a 64-layer sparse MoE decoder ( d_model = 8192 , vocab = 262,144 ) with 1,105.6B total parameters (~55B active). Layer 0 is a dense ReLU² MLP; layers 1–63 are MoE layers with 256 routed experts (top-8) and one shared expert:",
+   "authors": [],
+   "published": "2026-12-01T00:00:00Z",
+   "relevance": 27.0,
+   "weight": 1.0,
+   "score": 92.7,
+   "first_seen": "2026-12-02T02:47:49Z"
+  },
+  {
+   "id": "22b64bcc42a784c1",
+   "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+   "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+   "source": "vLLM Blog",
+   "also_in": [],
+   "type": "blog",
+   "domain": "ai",
+   "tags": [
+    "vllm",
+    "kv cache",
+    "speculative decoding"
+   ],
+   "summary": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements that enable independent draft attention architectures.\n\nLarge language models generate their responses token by token, and this means they can spend millions of decoding steps in a single session. For giant models like Kimi K3.1 and Muse Spark Open this means millions of forward passes going through all trillions of parameters. Speculative decoding helps speed up this process by training a very small model to draft several tokens in advance and the big model would verify them in a single forward pass in parallel and hence saves time. Since the tokens accepted are guaranteed to come from the same distribution, this technique is completely lossless.\n\nInferact and the Red Hat AI Speculators team have worked together on two draft models designed to accelerate that process: Kimi K3.1 Pro DSpark and Muse Spark Open DFlash2 . The collaboration brings model development, vLLM serving, and evaluation together through the open-source Speculators project.\n\nThe two releases explore different ways to improve those proposals. DSpark combines a parallel drafting backbone with a Markov head that captures dependencies between proposed tokens and a confidence head that predicts their likelihood of acceptance. DFlash2 adds local dynamic convolutions and a candidate selector to its drafting backbone. Both build on the DFlash family of methods.\n\nFor Kimi K3.1 Pro, the DSpark checkpoint uses five dense decoder layers and proposes seven tokens per forward pass. Its draft attention uses a 2,048-token sliding window in every layer, limiting the history each draft layer attends to as the target context grows. Unlike our preview draft, it does not reuse the target’s MLA attention; the vLLM work that made this possible is described below.",
+   "authors": [],
+   "published": "2026-12-01T00:00:00Z",
+   "relevance": 16.6,
+   "weight": 1.0,
+   "score": 88.8,
+   "first_seen": "2026-12-02T02:47:49Z"
   },
   {
    "id": "9e4c0a3ae7238deb",
@@ -83,7 +310,7 @@
    "published": "2026-11-30T18:17:02Z",
    "relevance": 14.4,
    "weight": 0.9,
-   "score": 85.6,
+   "score": 79.4,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -106,7 +333,7 @@
    "published": "2026-11-30T10:21:20Z",
    "relevance": 27.6,
    "weight": 0.7,
-   "score": 89.4,
+   "score": 83.7,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -129,7 +356,7 @@
    "published": "2026-11-30T09:25:58Z",
    "relevance": 24.2,
    "weight": 0.7,
-   "score": 89.2,
+   "score": 83.5,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -150,7 +377,7 @@
    "published": "2026-11-30T09:25:36Z",
    "relevance": 11.0,
    "weight": 0.7,
-   "score": 69.7,
+   "score": 64.1,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -169,7 +396,7 @@
    "published": "2026-11-30T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 86.1,
+   "score": 81.0,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -198,7 +425,7 @@
    "published": "2026-11-28T08:09:25Z",
    "relevance": 38.6,
    "weight": 0.85,
-   "score": 82.1,
+   "score": 78.7,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -224,31 +451,7 @@
    "published": "2026-11-28T07:47:16Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 82.0,
-   "first_seen": "2026-12-01T02:19:34Z"
-  },
-  {
-   "id": "2a23e062cbd50858",
-   "title": "Quantized necklace Lie algebras, graded quotients of HOMFLYPT skein algebras, and formality for genus $0$ surfaces",
-   "url": "https://arxiv.org/abs/2611.38603",
-   "source": "arXiv math.RT",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "math.QA",
-    "math.GT",
-    "quantized"
-   ],
-   "summary": "In the classical setting, it is known that a graded quotient of the Goldman--Turaev Lie bialgebra is isomorphic to the necklace Lie bialgebra for any compact oriented surface with boundary. In this paper, we mainly deal with the HOMFLYPT skein algebra, which is a bi-quantization of the Goldman--Turaev Lie bialgebra.\n\nAs their quantizations, and its graded quotient following Turaev's bi-quantization $h\\neq \\hbar$. For any compact oriented surface with boundary, our first main result is to give an explicit algebra isomorphism between the associated graded quotient and the quantized necklace algebra introduced by Schedler under bi-quantization $h\\neq \\hbar$ [Sch05].\n\nThis implies that a basis of the graded quotient is given from the the quantized necklace Lie module. In particular, if we ignore the framing, we show that Turaev's Lie bialgebra structure of the HOMFLYPT skein algebra recovers that of the quantized necklace Lie bialgebra.\n\nAs an application, for any surface of genus $0$, we show the formality of the HOMFLYPT skein algebra with respect to the multiplication and the height involution using the Kontsevich integral. This formality can be regarded as a quantization of the result of [BN+25].\n\nMore precisely, we use a HOMFLYPT quotient obtained by imposing additional relations on the Conway quotient appearing in [BN+25], and our results include the corresponding version of the results of [BN+25]. Another application is to give simpler description and proof of the Dehn twist formula in the HOMFLYPT skein algebra given by [Tsu18a].",
-   "authors": [
-    "Hiroaki Karuo",
-    "Shunsuke Tsuji"
-   ],
-   "published": "2026-11-28T07:23:45Z",
-   "relevance": 11.4,
-   "weight": 0.9,
-   "score": 64.6,
+   "score": 78.6,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -272,7 +475,7 @@
    "published": "2026-11-28T06:34:56Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 81.8,
+   "score": 78.5,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -300,7 +503,7 @@
    "published": "2026-11-28T06:33:18Z",
    "relevance": 34.6,
    "weight": 0.85,
-   "score": 81.8,
+   "score": 78.5,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -326,7 +529,7 @@
    "published": "2026-11-28T03:32:30Z",
    "relevance": 13.2,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 64.8,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -352,7 +555,7 @@
    "published": "2026-11-28T00:59:43Z",
    "relevance": 29.0,
    "weight": 0.85,
-   "score": 81.0,
+   "score": 77.8,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -375,7 +578,7 @@
    "published": "2026-11-28T00:16:27Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 67.0,
+   "score": 63.9,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -401,7 +604,7 @@
    "published": "2026-11-27T23:55:21Z",
    "relevance": 15.6,
    "weight": 0.9,
-   "score": 75.2,
+   "score": 72.0,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -429,7 +632,7 @@
    "published": "2026-11-27T19:50:02Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 80.2,
+   "score": 77.3,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -454,35 +657,7 @@
    "published": "2026-11-27T18:59:10Z",
    "relevance": 23.4,
    "weight": 0.85,
-   "score": 80.1,
-   "first_seen": "2026-11-30T08:32:56Z"
-  },
-  {
-   "id": "1e3064c512c7525d",
-   "title": "El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes",
-   "url": "https://arxiv.org/abs/2611.37922",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "physics.chem-ph",
-    "qubit",
-    "quantum"
-   ],
-   "summary": "Energy transfer from an electron spin to vibrations of the surrounding crystal (phonons) limits how long a molecular qubit can retain quantum information. Over five weeks, a team of supervised agents tested ways to slow this loss at room temperature. A discovery agent proposed chemical changes and predicted how each would affect spin relaxation.\n\nSpecialist agents calculated crystal and electronic structures and modeled spin relaxation times. The discovery agent used their results to choose the next test. The team tested a benchmark vanadyl qubit with a measured spin-lattice relaxation time of 3.37 microseconds at 293 K in a magnetically diluted crystal.\n\nA predicted gain from adding fluorine to a neighbouring ion prompted the team to try chlorine and bromine at the same site. The spin-bearing molecule folded more in the bromine salt than in the chlorine salt, and its spin relaxed faster when the model allowed vibrations farther apart in frequency to contribute. The discovery agent chose the iodine analogue to test whether this trend extended to a heavier halogen and predicted that, under the same model, iodine would relax faster than the parent.\n\nThe calculation gave that faster relaxation and, when the model favoured vibrations close in frequency, a longer lifetime for iodine. At phonon-pair broadenings of 3, 5 and 7 inverse centimetres, substituting iodine or fluorine on the counterion extended the benchmark qubit's calculated room-temperature spin lifetime by 22-53% with iodine and 21-34% with fluorine. Molecular qubits are a first application of this infrastructure.\n\nBy changing the specialist calculations, the same discovery agent could explore how substitutions tune the colour of light from molecular quantum emitters, which solvents promote ion transport in battery electrolytes, or how pore chemistry controls water uptake in porous frameworks.",
-   "authors": [
-    "Ignacio Gustin",
-    "Kahn Shah",
-    "Austin Cheng",
-    "Juan B. Pérez-Sánchez",
-    "et al."
-   ],
-   "published": "2026-11-27T18:54:23Z",
-   "relevance": 12.6,
-   "weight": 0.85,
-   "score": 65.1,
+   "score": 77.2,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -509,7 +684,7 @@
    "published": "2026-11-27T17:38:51Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 78.8,
+   "score": 75.9,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -533,7 +708,7 @@
    "published": "2026-11-27T17:05:48Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 67.0,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -562,7 +737,7 @@
    "published": "2026-11-27T16:55:49Z",
    "relevance": 35.8,
    "weight": 0.85,
-   "score": 79.8,
+   "score": 77.0,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -585,7 +760,7 @@
    "published": "2026-11-27T16:51:24Z",
    "relevance": 31.4,
    "weight": 0.7,
-   "score": 76.8,
+   "score": 74.0,
    "first_seen": "2026-11-27T21:23:07Z"
   },
   {
@@ -613,7 +788,7 @@
    "published": "2026-11-27T15:25:45Z",
    "relevance": 26.0,
    "weight": 0.85,
-   "score": 79.7,
+   "score": 76.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -643,7 +818,7 @@
    "published": "2026-11-27T14:53:23Z",
    "relevance": 15.0,
    "weight": 0.85,
-   "score": 71.2,
+   "score": 68.4,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -669,7 +844,7 @@
    "published": "2026-11-27T14:37:51Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 75.7,
+   "score": 72.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -697,7 +872,7 @@
    "published": "2026-11-27T14:30:49Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 79.5,
+   "score": 76.7,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -725,7 +900,7 @@
    "published": "2026-11-27T14:29:12Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 79.5,
+   "score": 76.7,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -754,7 +929,7 @@
    "published": "2026-11-27T13:52:57Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 72.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -781,7 +956,7 @@
    "published": "2026-11-27T13:28:29Z",
    "relevance": 15.8,
    "weight": 0.85,
-   "score": 73.3,
+   "score": 70.5,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -808,7 +983,7 @@
    "published": "2026-11-27T13:28:11Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 75.5,
+   "score": 72.7,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -833,7 +1008,7 @@
    "published": "2026-11-27T13:14:50Z",
    "relevance": 14.2,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 66.0,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -862,7 +1037,7 @@
    "published": "2026-11-27T09:56:51Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 64.6,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -892,7 +1067,7 @@
    "published": "2026-11-27T09:12:32Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 76.1,
+   "score": 73.4,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -919,7 +1094,7 @@
    "published": "2026-11-27T08:12:00Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 70.5,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -948,7 +1123,7 @@
    "published": "2026-11-27T07:22:41Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 66.0,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -975,7 +1150,7 @@
    "published": "2026-11-27T05:46:02Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 78.4,
+   "score": 75.9,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1001,7 +1176,7 @@
    "published": "2026-11-27T05:43:59Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 72.9,
+   "score": 70.3,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1031,7 +1206,7 @@
    "published": "2026-11-27T04:47:46Z",
    "relevance": 29.6,
    "weight": 0.85,
-   "score": 78.3,
+   "score": 75.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1061,7 +1236,7 @@
    "published": "2026-11-27T02:41:04Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 78.1,
+   "score": 75.6,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1091,7 +1266,7 @@
    "published": "2026-11-27T01:52:34Z",
    "relevance": 15.8,
    "weight": 0.85,
-   "score": 71.9,
+   "score": 69.4,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1118,7 +1293,7 @@
    "published": "2026-11-26T23:35:37Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 77.7,
+   "score": 75.3,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1145,7 +1320,7 @@
    "published": "2026-11-26T20:43:51Z",
    "relevance": 31.4,
    "weight": 0.85,
-   "score": 77.4,
+   "score": 75.1,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1169,7 +1344,7 @@
    "published": "2026-11-26T18:45:05Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 77.2,
+   "score": 74.9,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1195,7 +1370,7 @@
    "published": "2026-11-26T18:22:52Z",
    "relevance": 24.2,
    "weight": 0.85,
-   "score": 77.2,
+   "score": 74.9,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1221,7 +1396,7 @@
    "published": "2026-11-26T17:58:21Z",
    "relevance": 25.8,
    "weight": 0.85,
-   "score": 77.1,
+   "score": 74.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1250,7 +1425,7 @@
    "published": "2026-11-26T17:18:40Z",
    "relevance": 45.4,
    "weight": 0.85,
-   "score": 77.0,
+   "score": 74.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1279,7 +1454,7 @@
    "published": "2026-11-26T16:27:52Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 77.0,
+   "score": 74.7,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1305,7 +1480,7 @@
    "published": "2026-11-26T15:56:36Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 76.9,
+   "score": 74.7,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1333,7 +1508,7 @@
    "published": "2026-11-26T15:44:27Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 76.9,
+   "score": 74.7,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1360,7 +1535,7 @@
    "published": "2026-11-26T15:03:08Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 76.8,
+   "score": 74.6,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1385,7 +1560,7 @@
    "published": "2026-11-26T14:53:35Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 76.8,
+   "score": 74.6,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1406,7 +1581,7 @@
    "published": "2026-11-26T14:30:00Z",
    "relevance": 22.4,
    "weight": 0.7,
-   "score": 73.8,
+   "score": 71.6,
    "first_seen": "2026-11-26T21:38:57Z"
   },
   {
@@ -1434,7 +1609,7 @@
    "published": "2026-11-26T13:04:03Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 72.8,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1462,32 +1637,7 @@
    "published": "2026-11-26T08:36:10Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 76.2,
-   "first_seen": "2026-11-30T08:32:56Z"
-  },
-  {
-   "id": "e72c3a8e0d1455f0",
-   "title": "An Auslander--Bridger formula for Auslander--Gorenstein algebras",
-   "url": "https://arxiv.org/abs/2611.35622",
-   "source": "arXiv math.RA",
-   "also_in": [],
-   "type": "paper",
-   "domain": "math",
-   "tags": [
-    "math.RT",
-    "math.RA",
-    "noetherian",
-    "gorenstein",
-    "algebra"
-   ],
-   "summary": "For an Auslander--Gorenstein algebra finite over a commutative Noetherian ring, we express the Gorenstein projective dimension of a nonzero finitely generated module as a supremum of differences of grades of simple modules.\n\nAmong Iwanaga--Gorenstein Artin algebras, validity of the formula characterizes the Auslander condition.\n\nFor Iwanaga--Gorenstein Artin algebras of positive self-injective dimension, the number of simple modules of maximal Gorenstein projective dimension is bounded by the number of nonprojective indecomposable injectives, with equality precisely for minimal Auslander--Gorenstein algebras.",
-   "authors": [
-    "Dawei Shen"
-   ],
-   "published": "2026-11-26T06:33:44Z",
-   "relevance": 13.8,
-   "weight": 0.9,
-   "score": 65.3,
+   "score": 74.1,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1512,36 +1662,7 @@
    "published": "2026-11-26T05:47:30Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 70.4,
-   "first_seen": "2026-11-30T08:32:56Z"
-  },
-  {
-   "id": "8736199e50117753",
-   "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
-   "url": "https://arxiv.org/abs/2611.35534",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.CL",
-    "kv cache",
-    "mixture-of-experts",
-    "serving"
-   ],
-   "summary": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, however, the BF16 cache takes 34-55 TB and does not fit on the local disk of an 8-GPU node.\n\nThe cache can be compressed with methods developed for KV caches, but quantizers that spread bits equally across dimensions substantially shorten the acceptance length of the drafter. We trace this loss to two properties of the cache. First, as in a KV cache, 99% of the variance of target hidden states lies in 32% of the principal components, and compression must therefore allocate bits by variance.\n\nSecond, unlike a KV cache, the cache is training data: the drafter learns without the low-variance components but receives the full hidden states at serving, causing a train-serve mismatch. Based on these observations, we propose SpecZip, a system for training drafters on a compressed cache. SpecZip compresses the cache with PCA and reverse water-filling (PCA-RWF), which allocates bits by variance without per-token scales and thus keeps more components at the same size, and can additionally project the removed components out of the first layer of the drafter.\n\nBecause SpecZip decodes only the kept components on the GPU and overlaps the decoding with training, decompression adds almost no time to a training step. A 16x cache of 2.2-3.4 TB fits on a single node, and DFlash drafters trained on this cache retain 99-101% of the BF16 acceptance length across four targets, including a 122B Mixture-of-Experts (MoE) model. SpecZip thus enables offline training from a single local disk, with 1.95-3.25x higher training throughput than online training.",
-   "authors": [
-    "Minsub Kim",
-    "Jaeeun Kil",
-    "Sungjae Lee",
-    "Jiwon Ryu",
-    "et al."
-   ],
-   "published": "2026-11-26T04:37:44Z",
-   "relevance": 13.8,
-   "weight": 0.85,
-   "score": 64.1,
+   "score": 68.4,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1569,7 +1690,7 @@
    "published": "2026-11-26T01:49:52Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 73.6,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1599,7 +1720,7 @@
    "published": "2026-11-25T23:23:32Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 75.3,
+   "score": 73.5,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1625,7 +1746,7 @@
    "published": "2026-11-25T22:20:35Z",
    "relevance": 26.4,
    "weight": 0.85,
-   "score": 75.2,
+   "score": 73.4,
    "first_seen": "2026-11-30T08:32:56Z"
   },
   {
@@ -1654,7 +1775,7 @@
    "published": "2026-11-25T18:47:12Z",
    "relevance": 25.2,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 73.2,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1683,7 +1804,7 @@
    "published": "2026-11-25T18:45:50Z",
    "relevance": 28.0,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 73.2,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1710,7 +1831,7 @@
    "published": "2026-11-25T18:35:01Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 73.1,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1731,7 +1852,7 @@
    "published": "2026-11-25T18:08:13Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 71.9,
+   "score": 70.1,
    "first_seen": "2026-11-25T21:46:13Z"
   },
   {
@@ -1758,7 +1879,7 @@
    "published": "2026-11-25T18:04:31Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 73.1,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1785,7 +1906,7 @@
    "published": "2026-11-25T17:37:49Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 73.1,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1815,7 +1936,7 @@
    "published": "2026-11-25T17:34:18Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 74.8,
+   "score": 73.1,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1842,7 +1963,7 @@
    "published": "2026-11-25T16:45:22Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 74.8,
+   "score": 73.0,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1870,7 +1991,7 @@
    "published": "2026-11-25T16:20:02Z",
    "relevance": 14.6,
    "weight": 0.85,
-   "score": 65.3,
+   "score": 63.6,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1896,7 +2017,7 @@
    "published": "2026-11-25T16:01:05Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 70.8,
+   "score": 69.1,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1922,7 +2043,7 @@
    "published": "2026-11-25T14:18:37Z",
    "relevance": 15.6,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 66.2,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1951,7 +2072,7 @@
    "published": "2026-11-25T14:16:10Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 74.6,
+   "score": 72.9,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -1979,7 +2100,7 @@
    "published": "2026-11-25T12:43:48Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 74.5,
+   "score": 72.8,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2007,7 +2128,7 @@
    "published": "2026-11-25T12:35:09Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 74.4,
+   "score": 72.8,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2036,7 +2157,7 @@
    "published": "2026-11-25T12:27:31Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 74.4,
+   "score": 72.8,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2057,7 +2178,7 @@
    "published": "2026-11-25T10:18:34Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 71.3,
+   "score": 69.6,
    "first_seen": "2026-11-25T21:46:13Z"
   },
   {
@@ -2085,7 +2206,7 @@
    "published": "2026-11-25T09:15:24Z",
    "relevance": 30.2,
    "weight": 0.85,
-   "score": 74.2,
+   "score": 72.6,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2106,7 +2227,7 @@
    "published": "2026-11-25T08:15:02Z",
    "relevance": 20.0,
    "weight": 0.7,
-   "score": 71.1,
+   "score": 69.5,
    "first_seen": "2026-11-25T21:46:13Z"
   },
   {
@@ -2136,7 +2257,7 @@
    "published": "2026-11-25T06:58:52Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 72.9,
+   "score": 71.3,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2165,7 +2286,7 @@
    "published": "2026-11-25T06:29:17Z",
    "relevance": 21.8,
    "weight": 0.85,
-   "score": 74.0,
+   "score": 72.4,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2192,32 +2313,8 @@
    "published": "2026-11-25T06:27:55Z",
    "relevance": 15.6,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 65.7,
    "first_seen": "2026-12-01T02:19:34Z"
-  },
-  {
-   "id": "84451ff1dae5c5f6",
-   "title": "Efficient Quantum Algorithm for the Generalised Geography Game",
-   "url": "https://arxiv.org/abs/2611.33853",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "quantum algorithm",
-    "quantum"
-   ],
-   "summary": "The Generalized Geography Game ($GGG$) is a two-player combinatorial game played on a directed graph, where players alternately move a token along edges without revisiting previously visited vertices. In the existing literature, determining whether an arbitrary position in a graph is a winning position for either player is a well-known $PSPACE$-complete decision problem.\n\nCertain formulations of $GGG$ have been shown to fall outside the $PSPACE$-complete complexity class. While $PSPACE$-complete problems are believed to take exponential time for classical computation, quantum computation offers new possibilities.\n\nIn this work, we present a bounded-error quantum polynomial-time ($BQP$) algorithm for solving the $GGG$ problem. The proposed algorithm runs in time $O(N^{2}/ε^{6})$, which is polynomial in the input size $N$, and achieves bounded error with $ε= O(1/\\mathrm{poly}(N))$.\n\nThis result demonstrates the potential of quantum algorithms to efficiently solve combinatorial game problems that are traditionally considered computationally hard in the classical setting.",
-   "authors": [
-    "Mriganka Sandilya",
-    "Shibdas Roy"
-   ],
-   "published": "2026-11-25T06:27:24Z",
-   "relevance": 14.2,
-   "weight": 0.85,
-   "score": 63.4,
-   "first_seen": "2026-11-26T08:27:34Z"
   },
   {
    "id": "0b72d816057078ed",
@@ -2240,7 +2337,7 @@
    "published": "2026-11-25T05:02:08Z",
    "relevance": 17.0,
    "weight": 0.9,
-   "score": 72.1,
+   "score": 70.6,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2266,7 +2363,7 @@
    "published": "2026-11-25T04:01:37Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 73.8,
+   "score": 72.3,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2291,34 +2388,7 @@
    "published": "2026-11-25T03:51:27Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 68.2,
-   "first_seen": "2026-11-26T08:27:34Z"
-  },
-  {
-   "id": "0762fdd4dbbe36a0",
-   "title": "State Space Attention: Learning Context-Dependent Memory Retention",
-   "url": "https://arxiv.org/abs/2611.33625",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.CL",
-    "kv cache",
-    "transformer",
-    "long-context",
-    "language model"
-   ],
-   "summary": "Standard attention's key-value cache grows linearly with context length. Bounding it raises the question of what a sequence model should retain for long-context reasoning. We argue this choice should be learned, and introduce State Space Attention (SSA), which learns to keep a bounded set of past representations and reads them with standard attention.\n\nA learned scorer rescores every chunk against newly arriving context and the rest of memory. A fixed-context Transformer is then the special case that always keeps the most recent tokens. We train the scorer and reader jointly, either moving gradually from a differentiable soft weighting of memories to hard retention, or with hard retention from the start.\n\nTo produce signal for the scorer, we generate supervised samples during training, a technique we call recovery. We compare SSA with recurrent models, bounded-memory attention methods, and full-attention Transformers across retrieval, variable tracking, multi-hop reasoning, and language modeling. On our retrieval and reasoning benchmarks, SSA matches or comes within a few points of full attention on most tasks, far outperforms a Transformer with the same readable budget on every long-context retrieval task we evaluate, and matches or outperforms one with about 4 times that budget, while using constant inference memory.\n\nThe largest remaining gap to full attention at small language model scale is on RULER. SSA makes a fixed number of tokens useful over a longer context, and since it reads memory with standard attention, we propose that it can be stacked with KV cache eviction methods. We also pretrain and post-train 400M-parameter models and measure how SSA's training and inference costs scale with context length and model size.\n\nTogether, these experiments examine the capabilities and limitations of learned memory retention for long-context sequence modeling.",
-   "authors": [
-    "Ege Çakar",
-    "Cengiz Pehlevan"
-   ],
-   "published": "2026-11-25T01:56:07Z",
-   "relevance": 14.4,
-   "weight": 0.85,
-   "score": 63.7,
+   "score": 66.7,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2345,7 +2415,7 @@
    "published": "2026-11-25T01:00:02Z",
    "relevance": 32.4,
    "weight": 0.85,
-   "score": 73.6,
+   "score": 72.1,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2375,7 +2445,7 @@
    "published": "2026-11-24T23:37:38Z",
    "relevance": 29.8,
    "weight": 0.85,
-   "score": 73.5,
+   "score": 72.0,
    "first_seen": "2026-11-26T08:27:34Z"
   },
   {
@@ -2400,7 +2470,7 @@
    "published": "2026-11-24T22:50:41Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 73.5,
+   "score": 72.0,
    "first_seen": "2026-12-01T02:19:34Z"
   },
   {
@@ -2429,7 +2499,7 @@
    "published": "2026-11-24T18:55:38Z",
    "relevance": 36.0,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 71.8,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2459,7 +2529,7 @@
    "published": "2026-11-24T18:41:59Z",
    "relevance": 33.8,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 71.8,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2484,7 +2554,7 @@
    "published": "2026-11-24T18:14:52Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 71.8,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2509,7 +2579,7 @@
    "published": "2026-11-24T17:43:09Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 72.6,
+   "score": 71.2,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2539,7 +2609,7 @@
    "published": "2026-11-24T16:54:37Z",
    "relevance": 36.2,
    "weight": 0.85,
-   "score": 73.1,
+   "score": 71.7,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2568,7 +2638,7 @@
    "published": "2026-11-24T16:06:53Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 73.0,
+   "score": 71.7,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2594,7 +2664,7 @@
    "published": "2026-11-24T16:06:35Z",
    "relevance": 21.6,
    "weight": 0.9,
-   "score": 74.0,
+   "score": 72.7,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2620,7 +2690,7 @@
    "published": "2026-11-24T15:54:46Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 67.2,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2647,7 +2717,7 @@
    "published": "2026-11-24T15:52:31Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 66.1,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2675,7 +2745,7 @@
    "published": "2026-11-24T15:27:06Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 67.2,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2703,7 +2773,7 @@
    "published": "2026-11-24T15:00:29Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 66.1,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2730,7 +2800,7 @@
    "published": "2026-11-24T15:00:23Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 72.9,
+   "score": 71.6,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2752,7 +2822,7 @@
    "published": "2026-11-24T13:33:45Z",
    "relevance": 43.2,
    "weight": 0.7,
-   "score": 69.9,
+   "score": 68.5,
    "first_seen": "2026-11-24T22:30:35Z"
   },
   {
@@ -2778,7 +2848,7 @@
    "published": "2026-11-24T13:15:59Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 72.8,
+   "score": 71.5,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2803,7 +2873,7 @@
    "published": "2026-11-24T13:09:43Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 65.1,
+   "score": 63.7,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2826,7 +2896,7 @@
    "published": "2026-11-24T12:23:46Z",
    "relevance": 29.4,
    "weight": 0.7,
-   "score": 69.8,
+   "score": 68.5,
    "first_seen": "2026-11-24T22:30:35Z"
   },
   {
@@ -2849,7 +2919,7 @@
    "published": "2026-11-24T12:23:06Z",
    "relevance": 18.8,
    "weight": 0.7,
-   "score": 69.8,
+   "score": 68.5,
    "first_seen": "2026-11-24T22:30:35Z"
   },
   {
@@ -2878,35 +2948,7 @@
    "published": "2026-11-24T11:53:18Z",
    "relevance": 38.2,
    "weight": 0.85,
-   "score": 72.8,
-   "first_seen": "2026-11-25T08:43:11Z"
-  },
-  {
-   "id": "dffcda0de84787a1",
-   "title": "On the Importance of Hidden-State Refinement in Masked Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2611.32416",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.CL",
-    "diffusion language models",
-    "transformer",
-    "language models"
-   ],
-   "summary": "Masked diffusion language models (MDLMs) generate text by iteratively denoising masked or corrupted token sequences, allowing token predictions to condition on bidirectional context and update multiple positions in parallel. While each denoising step produces a rich layer-wise hidden-state trajectory, prior work typically focuses only on token-level information and discards these continuous hidden states, leaving their refinement dynamics underexplored.\n\nIn this work, we analyze hidden-state dynamics in MDLMs and find clear evidence of layer-wise and cross-step refinement: smooth evolution across adjacent layers, greater predictive power in deeper layers, gradual degradation under transformer block removal, and strong final-state alignment across consecutive denoising steps. Motivated by these observations, we propose Cross-Step Recurrent Refinement (CSRR), a mechanism that carries hidden-state information across denoising steps to enhance generation.\n\nExtensive experiments show that CSRR improves text generation quality, highlighting the critical role of continuous hidden-state refinement in MDLMs. Project page: https://zhongzero.github.io/Recurrent-DLLM/",
-   "authors": [
-    "Linhao Zhong",
-    "Bozhen Fang",
-    "Xuehao Wang",
-    "Zekai Luo",
-    "et al."
-   ],
-   "published": "2026-11-24T11:20:02Z",
-   "relevance": 14.8,
-   "weight": 0.85,
-   "score": 63.8,
+   "score": 71.5,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2935,7 +2977,7 @@
    "published": "2026-11-24T10:52:54Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 72.7,
+   "score": 71.4,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2963,7 +3005,7 @@
    "published": "2026-11-24T09:39:12Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 65.8,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -2984,7 +3026,7 @@
    "published": "2026-11-24T08:43:08Z",
    "relevance": 20.6,
    "weight": 0.7,
-   "score": 69.6,
+   "score": 68.3,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3012,7 +3054,7 @@
    "published": "2026-11-24T07:42:23Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 72.5,
+   "score": 71.3,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -3039,7 +3081,7 @@
    "published": "2026-11-24T06:50:52Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 72.5,
+   "score": 71.2,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -3069,7 +3111,7 @@
    "published": "2026-11-24T00:49:10Z",
    "relevance": 32.0,
    "weight": 0.85,
-   "score": 72.1,
+   "score": 71.0,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -3089,7 +3131,7 @@
    "published": "2026-11-24T00:00:00Z",
    "relevance": 25.8,
    "weight": 1.0,
-   "score": 75.1,
+   "score": 73.9,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3108,7 +3150,7 @@
    "published": "2026-11-24T00:00:00Z",
    "relevance": 19.2,
    "weight": 1.0,
-   "score": 75.1,
+   "score": 73.9,
    "first_seen": "2026-11-24T22:30:35Z"
   },
   {
@@ -3135,31 +3177,7 @@
    "published": "2026-11-23T22:28:36Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 72.0,
-   "first_seen": "2026-11-25T08:43:11Z"
-  },
-  {
-   "id": "effede12d55d28ce",
-   "title": "Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8",
-   "url": "https://arxiv.org/abs/2611.31436",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "quantization",
-    "fp8"
-   ],
-   "summary": "Staging sleep on a wearable device keeps the raw electroencephalogram (EEG) private and saves the energy needed to transmit it. It also requires small, energy-efficient neural networks. We benchmark 13 post-training quantization (PTQ) configurations, from FP16 to the block-scaled 4-bit formats MXFP4 and NVFP4, for five-stage sleep staging from single-channel Fpz-Cz EEG.\n\nWe use Sleep-EDF-78 (78 subjects), subject-wise cross-validation, three training seeds, value-exact emulation, and per-subject paired statistics. All 8- and 16-bit formats stay within 0.45 percentage points (pp) of FP32 Macro-F1. With 4-bit weights and activations, an epoch-wise CNN loses 1.98 to 3.04 pp, and a temporal-context network loses at most 1.19 pp.\n\nA same-encoder ablation shows that temporal context explains little of this gap. At equal block size, NVFP4 outperforms MXFP4. The first layer, which quantizes the raw EEG, is the most sensitive layer in both networks.\n\nKeeping the first and last layers in FP8 brings both tested 4-bit formats within 0.48 pp of FP32. This recipe adds at most 2.1% weight storage, needs no retraining, and is equivalent to quantization-aware training (QAT) within an exploratory 1-pp margin. The 4-bit losses fall on the same subjects across architectures (Spearman correlation coefficient = 0.69 to 0.79), and they reduce N3 recall the most.\n\nOn the nested Sleep-EDF-20 subset, NVFP4 with FP8 first and last layers again stays within 0.25 pp of FP32. Under MXFP4, however, the ranking of the architectures reverses, and FP8 first and last layers do not fully recover two of the three tested models. In our emulation, NVFP4 with FP8 first and last layers thus loses little accuracy without QAT in both cohorts.",
-   "authors": [
-    "Emese Batizi",
-    "Hossein Valavi"
-   ],
-   "published": "2026-11-23T19:16:45Z",
-   "relevance": 15.0,
-   "weight": 0.85,
-   "score": 63.5,
+   "score": 70.9,
    "first_seen": "2026-11-25T08:43:11Z"
   },
   {
@@ -3182,33 +3200,8 @@
    "published": "2026-11-23T18:39:43Z",
    "relevance": 38.4,
    "weight": 0.7,
-   "score": 68.8,
+   "score": 67.7,
    "first_seen": "2026-11-23T23:58:34Z"
-  },
-  {
-   "id": "2ed0dc7506d6e600",
-   "title": "Self-guided estimation of the stabilizer fidelity with single-copy Pauli measurements",
-   "url": "https://arxiv.org/abs/2611.31186",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "stabilizer",
-    "qubits"
-   ],
-   "summary": "The stabilizer fidelity quantifies the non-stabilizerness of pure states, but it is hard to estimate because it requires optimizing over $2^{O(n^2)}$ stabilizer states for $n$ qubits.\n\nHere, we propose a self-guided estimation protocol for the stabilizer fidelity of an unknown state, pure or mixed, which requires only Pauli measurements on single copies.\n\nThe protocol moves through the graph of neighboring stabilizer states, obtains the fidelities of a whole stabilizer basis from a single direct fidelity estimation, and reuses previous outcomes, which also provide a restart point that mitigates the barren plateau of a random start.\n\nIn addition, it certifies the global optimum when the lower confidence bound of the estimated fidelity exceeds $\\cos^2(π/8)$.\n\nIn numerical simulations of up to 14 qubits, the protocol reached the optimum in all runs, with the number of iterations remaining small and increasing only slightly with $n$.",
-   "authors": [
-    "M. Torres",
-    "J. Gidi",
-    "L. Pereira"
-   ],
-   "published": "2026-11-23T18:39:21Z",
-   "relevance": 15.0,
-   "weight": 0.85,
-   "score": 63.5,
-   "first_seen": "2026-11-24T09:59:17Z"
   },
   {
    "id": "ba569ddc3752c976",
@@ -3236,7 +3229,7 @@
    "published": "2026-11-23T17:43:16Z",
    "relevance": 23.2,
    "weight": 0.85,
-   "score": 71.8,
+   "score": 70.7,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3263,7 +3256,7 @@
    "published": "2026-11-23T17:36:37Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 66.8,
+   "score": 65.7,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3292,7 +3285,7 @@
    "published": "2026-11-23T16:35:53Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 70.7,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3319,7 +3312,7 @@
    "published": "2026-11-23T15:27:20Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 70.6,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3347,7 +3340,7 @@
    "published": "2026-11-23T14:48:55Z",
    "relevance": 15.6,
    "weight": 0.85,
-   "score": 65.0,
+   "score": 63.9,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3371,7 +3364,7 @@
    "published": "2026-11-23T14:01:47Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 70.6,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3401,7 +3394,7 @@
    "published": "2026-11-23T13:29:40Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 70.5,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3430,7 +3423,7 @@
    "published": "2026-11-23T13:15:47Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 70.5,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3457,7 +3450,7 @@
    "published": "2026-11-23T11:49:19Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 70.5,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3486,7 +3479,7 @@
    "published": "2026-11-23T11:25:49Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 67.7,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3512,7 +3505,7 @@
    "published": "2026-11-23T09:15:41Z",
    "relevance": 15.6,
    "weight": 0.9,
-   "score": 65.7,
+   "score": 64.7,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3535,7 +3528,7 @@
    "published": "2026-11-23T08:57:29Z",
    "relevance": 26.0,
    "weight": 0.7,
-   "score": 68.4,
+   "score": 67.4,
    "first_seen": "2026-11-23T23:58:34Z"
   },
   {
@@ -3564,7 +3557,7 @@
    "published": "2026-11-23T08:54:02Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 71.3,
+   "score": 70.4,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3587,7 +3580,7 @@
    "published": "2026-11-23T08:40:28Z",
    "relevance": 26.0,
    "weight": 0.7,
-   "score": 68.3,
+   "score": 67.4,
    "first_seen": "2026-11-23T23:58:34Z"
   },
   {
@@ -3614,7 +3607,7 @@
    "published": "2026-11-23T08:03:39Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 71.3,
+   "score": 70.3,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3640,7 +3633,7 @@
    "published": "2026-11-23T04:29:01Z",
    "relevance": 36.4,
    "weight": 0.85,
-   "score": 71.2,
+   "score": 70.2,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3666,7 +3659,7 @@
    "published": "2026-11-23T03:48:06Z",
    "relevance": 29.6,
    "weight": 0.85,
-   "score": 71.1,
+   "score": 70.2,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3693,7 +3686,7 @@
    "published": "2026-11-22T21:50:14Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 70.9,
+   "score": 70.0,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3719,7 +3712,7 @@
    "published": "2026-11-22T21:28:54Z",
    "relevance": 19.4,
    "weight": 0.9,
-   "score": 71.9,
+   "score": 71.0,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3745,7 +3738,7 @@
    "published": "2026-11-22T19:26:48Z",
    "relevance": 18.0,
    "weight": 0.9,
-   "score": 71.8,
+   "score": 70.9,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3771,7 +3764,7 @@
    "published": "2026-11-22T18:06:09Z",
    "relevance": 37.0,
    "weight": 0.85,
-   "score": 70.7,
+   "score": 69.9,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3795,7 +3788,7 @@
    "published": "2026-11-22T15:00:07Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 68.4,
+   "score": 67.6,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3820,7 +3813,7 @@
    "published": "2026-11-22T09:31:43Z",
    "relevance": 15.6,
    "weight": 0.9,
-   "score": 64.7,
+   "score": 64.0,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3848,7 +3841,7 @@
    "published": "2026-11-21T23:32:01Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 69.5,
+   "score": 68.8,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3877,7 +3870,7 @@
    "published": "2026-11-21T12:09:36Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.1,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3901,7 +3894,7 @@
    "published": "2026-11-21T10:42:51Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.1,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3931,7 +3924,7 @@
    "published": "2026-11-21T08:50:10Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.4,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3960,7 +3953,7 @@
    "published": "2026-11-21T06:36:41Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 64.0,
+   "score": 63.4,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -3988,7 +3981,7 @@
    "published": "2026-11-21T03:18:37Z",
    "relevance": 38.2,
    "weight": 0.85,
-   "score": 69.5,
+   "score": 68.9,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -4015,7 +4008,7 @@
    "published": "2026-11-20T22:00:38Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 68.8,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -4043,7 +4036,7 @@
    "published": "2026-11-20T20:06:38Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.1,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -4068,7 +4061,7 @@
    "published": "2026-11-20T19:02:38Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 69.3,
+   "score": 68.8,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -4097,7 +4090,7 @@
    "published": "2026-11-20T18:51:29Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 64.3,
+   "score": 63.8,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4122,7 +4115,7 @@
    "published": "2026-11-20T16:34:21Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.7,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4145,7 +4138,7 @@
    "published": "2026-11-20T16:05:47Z",
    "relevance": 17.6,
    "weight": 0.7,
-   "score": 65.1,
+   "score": 64.6,
    "first_seen": "2026-11-20T20:27:13Z"
   },
   {
@@ -4171,7 +4164,7 @@
    "published": "2026-11-20T15:46:35Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.7,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4196,7 +4189,7 @@
    "published": "2026-11-20T15:25:06Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 66.4,
+   "score": 65.9,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4223,7 +4216,7 @@
    "published": "2026-11-20T13:59:06Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.1,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4248,7 +4241,7 @@
    "published": "2026-11-20T11:26:57Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 69.1,
+   "score": 68.6,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4274,7 +4267,7 @@
    "published": "2026-11-20T10:24:25Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 66.9,
+   "score": 66.4,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4302,7 +4295,7 @@
    "published": "2026-11-20T10:10:07Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 66.3,
+   "score": 65.8,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4325,7 +4318,7 @@
    "published": "2026-11-20T08:58:59Z",
    "relevance": 24.8,
    "weight": 0.7,
-   "score": 66.1,
+   "score": 65.6,
    "first_seen": "2026-11-20T20:27:13Z"
   },
   {
@@ -4351,7 +4344,7 @@
    "published": "2026-11-20T04:18:17Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 69.0,
+   "score": 68.5,
    "first_seen": "2026-11-24T09:59:17Z"
   },
   {
@@ -4379,7 +4372,7 @@
    "published": "2026-11-20T04:07:37Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 66.7,
+   "score": 66.3,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4400,7 +4393,7 @@
    "published": "2026-11-20T00:00:00Z",
    "relevance": 21.6,
    "weight": 1.0,
-   "score": 71.9,
+   "score": 71.5,
    "first_seen": "2026-11-20T20:27:13Z"
   },
   {
@@ -4430,7 +4423,7 @@
    "published": "2026-11-19T21:37:17Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.3,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4453,7 +4446,7 @@
    "published": "2026-11-19T20:31:49Z",
    "relevance": 21.8,
    "weight": 0.7,
-   "score": 65.8,
+   "score": 65.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4477,7 +4470,7 @@
    "published": "2026-11-19T19:03:02Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.4,
    "first_seen": "2026-11-23T07:45:56Z"
   },
   {
@@ -4503,7 +4496,7 @@
    "published": "2026-11-19T18:55:54Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4532,7 +4525,7 @@
    "published": "2026-11-19T18:43:32Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4560,7 +4553,7 @@
    "published": "2026-11-19T17:55:21Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4588,7 +4581,7 @@
    "published": "2026-11-19T17:16:21Z",
    "relevance": 30.6,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4613,7 +4606,7 @@
    "published": "2026-11-19T16:33:25Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4641,7 +4634,7 @@
    "published": "2026-11-19T16:31:46Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 64.3,
+   "score": 63.9,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4669,7 +4662,7 @@
    "published": "2026-11-19T16:25:45Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4690,7 +4683,7 @@
    "published": "2026-11-19T16:16:38Z",
    "relevance": 18.8,
    "weight": 0.7,
-   "score": 65.7,
+   "score": 65.3,
    "first_seen": "2026-11-19T20:42:44Z"
   },
   {
@@ -4717,7 +4710,7 @@
    "published": "2026-11-19T16:14:13Z",
    "relevance": 32.2,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4742,7 +4735,7 @@
    "published": "2026-11-19T16:10:42Z",
    "relevance": 26.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4765,7 +4758,7 @@
    "published": "2026-11-19T16:07:22Z",
    "relevance": 21.8,
    "weight": 0.7,
-   "score": 65.7,
+   "score": 65.3,
    "first_seen": "2026-11-19T20:42:44Z"
   },
   {
@@ -4795,7 +4788,7 @@
    "published": "2026-11-19T14:57:16Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4820,7 +4813,7 @@
    "published": "2026-11-19T14:24:36Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 64.2,
+   "score": 63.9,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4847,7 +4840,7 @@
    "published": "2026-11-19T13:16:58Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 64.8,
+   "score": 64.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4873,7 +4866,7 @@
    "published": "2026-11-19T12:34:25Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 66.4,
+   "score": 66.1,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4902,7 +4895,7 @@
    "published": "2026-11-19T10:54:57Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4930,7 +4923,7 @@
    "published": "2026-11-19T10:36:21Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.3,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -4951,7 +4944,7 @@
    "published": "2026-11-19T10:26:06Z",
    "relevance": 20.6,
    "weight": 0.7,
-   "score": 65.6,
+   "score": 65.3,
    "first_seen": "2026-11-19T20:42:44Z"
   },
   {
@@ -4976,7 +4969,7 @@
    "published": "2026-11-19T09:11:52Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.2,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5003,7 +4996,7 @@
    "published": "2026-11-19T09:10:09Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.2,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5032,7 +5025,7 @@
    "published": "2026-11-19T08:49:01Z",
    "relevance": 50.0,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.2,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5060,7 +5053,7 @@
    "published": "2026-11-19T08:29:39Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 65.3,
+   "score": 64.9,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5090,7 +5083,7 @@
    "published": "2026-11-19T07:47:07Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.2,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5118,7 +5111,7 @@
    "published": "2026-11-19T06:13:48Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 65.8,
+   "score": 65.4,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5148,7 +5141,7 @@
    "published": "2026-11-19T03:16:18Z",
    "relevance": 41.6,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.2,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5174,7 +5167,7 @@
    "published": "2026-11-19T02:23:25Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.2,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5201,7 +5194,7 @@
    "published": "2026-11-18T21:10:41Z",
    "relevance": 21.0,
    "weight": 0.9,
-   "score": 69.4,
+   "score": 69.1,
    "first_seen": "2026-11-20T07:24:21Z"
   },
   {
@@ -5224,7 +5217,7 @@
    "published": "2026-11-18T21:02:33Z",
    "relevance": 43.8,
    "weight": 1.0,
-   "score": 76.4,
+   "score": 76.1,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -5254,7 +5247,7 @@
    "published": "2026-11-18T18:29:52Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 63.9,
+   "score": 63.6,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5277,7 +5270,7 @@
    "published": "2026-11-18T17:03:12Z",
    "relevance": 36.2,
    "weight": 0.7,
-   "score": 65.4,
+   "score": 65.1,
    "first_seen": "2026-11-18T20:37:11Z"
   },
   {
@@ -5307,7 +5300,7 @@
    "published": "2026-11-18T16:18:37Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.0,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5337,7 +5330,7 @@
    "published": "2026-11-18T15:18:58Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 63.9,
+   "score": 63.6,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5367,7 +5360,7 @@
    "published": "2026-11-18T14:24:23Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.0,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5396,7 +5389,7 @@
    "published": "2026-11-18T13:56:37Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 64.4,
+   "score": 64.1,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5425,7 +5418,7 @@
    "published": "2026-11-18T12:30:48Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.0,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5455,7 +5448,7 @@
    "published": "2026-11-18T12:11:43Z",
    "relevance": 38.2,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.0,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5478,7 +5471,7 @@
    "published": "2026-11-18T12:03:29Z",
    "relevance": 51.4,
    "weight": 0.7,
-   "score": 65.3,
+   "score": 65.0,
    "first_seen": "2026-11-18T20:37:11Z"
   },
   {
@@ -5507,7 +5500,7 @@
    "published": "2026-11-18T09:03:03Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 64.4,
+   "score": 64.1,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5537,7 +5530,7 @@
    "published": "2026-11-18T08:31:41Z",
    "relevance": 23.4,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.0,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5563,7 +5556,7 @@
    "published": "2026-11-18T06:45:03Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.4,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5591,7 +5584,7 @@
    "published": "2026-11-18T06:09:26Z",
    "relevance": 35.4,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 67.9,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5618,7 +5611,7 @@
    "published": "2026-11-18T04:12:31Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 67.9,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5645,7 +5638,7 @@
    "published": "2026-11-18T03:16:56Z",
    "relevance": 29.8,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 67.9,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5674,7 +5667,7 @@
    "published": "2026-11-18T03:05:15Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 64.3,
+   "score": 64.0,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5700,7 +5693,7 @@
    "published": "2026-11-18T01:36:56Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 65.4,
+   "score": 65.1,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5719,7 +5712,7 @@
    "published": "2026-11-18T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 64.5,
+   "score": 64.2,
    "first_seen": "2026-11-18T20:37:11Z"
   },
   {
@@ -5742,7 +5735,7 @@
    "published": "2026-11-17T19:34:26Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 65.1,
+   "score": 64.8,
    "first_seen": "2026-11-17T20:59:44Z"
   },
   {
@@ -5771,7 +5764,7 @@
    "published": "2026-11-17T19:00:09Z",
    "relevance": 27.4,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 67.8,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -5801,7 +5794,7 @@
    "published": "2026-11-17T18:38:14Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -5831,7 +5824,7 @@
    "published": "2026-11-17T18:17:01Z",
    "relevance": 52.0,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -5857,7 +5850,7 @@
    "published": "2026-11-17T16:36:28Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -5886,7 +5879,7 @@
    "published": "2026-11-17T16:20:46Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -5908,7 +5901,7 @@
    "published": "2026-11-17T15:40:15Z",
    "relevance": 19.4,
    "weight": 0.7,
-   "score": 65.0,
+   "score": 64.8,
    "first_seen": "2026-11-17T20:59:44Z"
   },
   {
@@ -5935,7 +5928,7 @@
    "published": "2026-11-17T15:17:10Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -5965,7 +5958,7 @@
    "published": "2026-11-17T14:17:08Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -5990,7 +5983,7 @@
    "published": "2026-11-17T14:02:20Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6015,7 +6008,7 @@
    "published": "2026-11-17T13:40:59Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 64.1,
+   "score": 63.9,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6038,7 +6031,7 @@
    "published": "2026-11-17T12:42:28Z",
    "relevance": 34.4,
    "weight": 0.7,
-   "score": 65.0,
+   "score": 64.8,
    "first_seen": "2026-11-17T20:59:44Z"
   },
   {
@@ -6061,7 +6054,7 @@
    "published": "2026-11-17T12:38:47Z",
    "relevance": 35.0,
    "weight": 0.7,
-   "score": 65.0,
+   "score": 64.8,
    "first_seen": "2026-11-17T20:59:44Z"
   },
   {
@@ -6083,7 +6076,7 @@
    "published": "2026-11-17T12:31:04Z",
    "relevance": 25.0,
    "weight": 0.7,
-   "score": 65.0,
+   "score": 64.8,
    "first_seen": "2026-11-17T20:59:44Z"
   },
   {
@@ -6111,7 +6104,7 @@
    "published": "2026-11-17T11:36:12Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6137,7 +6130,7 @@
    "published": "2026-11-17T11:25:44Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6164,7 +6157,7 @@
    "published": "2026-11-17T07:33:56Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 65.2,
+   "score": 65.0,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6194,7 +6187,7 @@
    "published": "2026-11-17T07:14:52Z",
    "relevance": 26.4,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.7,
    "first_seen": "2026-11-19T07:32:28Z"
   },
   {
@@ -6222,7 +6215,7 @@
    "published": "2026-11-17T06:53:30Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6252,7 +6245,7 @@
    "published": "2026-11-17T06:32:15Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6282,7 +6275,7 @@
    "published": "2026-11-17T05:31:01Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6311,7 +6304,7 @@
    "published": "2026-11-17T04:52:41Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6336,7 +6329,7 @@
    "published": "2026-11-17T04:30:11Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6362,7 +6355,7 @@
    "published": "2026-11-17T03:02:41Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 64.0,
+   "score": 63.8,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6392,7 +6385,7 @@
    "published": "2026-11-17T03:00:51Z",
    "relevance": 28.2,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6420,7 +6413,7 @@
    "published": "2026-11-17T02:47:09Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6450,7 +6443,7 @@
    "published": "2026-11-17T02:14:54Z",
    "relevance": 25.8,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6477,7 +6470,7 @@
    "published": "2026-11-17T01:40:53Z",
    "relevance": 35.8,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6506,7 +6499,7 @@
    "published": "2026-11-17T00:56:04Z",
    "relevance": 28.4,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6532,7 +6525,7 @@
    "published": "2026-11-16T22:58:32Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6556,7 +6549,7 @@
    "published": "2026-11-16T22:26:10Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6582,7 +6575,7 @@
    "published": "2026-11-16T21:13:54Z",
    "relevance": 24.8,
    "weight": 0.9,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6609,7 +6602,7 @@
    "published": "2026-11-16T20:16:09Z",
    "relevance": 28.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6638,7 +6631,7 @@
    "published": "2026-11-16T19:57:35Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-11-18T07:36:19Z"
   },
   {
@@ -6668,7 +6661,7 @@
    "published": "2026-11-16T18:59:38Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6698,7 +6691,7 @@
    "published": "2026-11-16T18:49:49Z",
    "relevance": 29.4,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.6,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6726,7 +6719,7 @@
    "published": "2026-11-16T16:51:20Z",
    "relevance": 21.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.6,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6747,7 +6740,7 @@
    "published": "2026-11-16T16:30:50Z",
    "relevance": 20.0,
    "weight": 0.7,
-   "score": 64.8,
+   "score": 64.6,
    "first_seen": "2026-11-16T22:11:30Z"
   },
   {
@@ -6770,7 +6763,7 @@
    "published": "2026-11-16T16:24:01Z",
    "relevance": 30.8,
    "weight": 0.7,
-   "score": 64.8,
+   "score": 64.6,
    "first_seen": "2026-11-16T22:11:30Z"
   },
   {
@@ -6794,7 +6787,7 @@
    "published": "2026-11-16T15:23:24Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.1,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6822,7 +6815,7 @@
    "published": "2026-11-16T15:20:32Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 65.0,
+   "score": 64.8,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6851,32 +6844,7 @@
    "published": "2026-11-16T15:07:41Z",
    "relevance": 33.4,
    "weight": 0.85,
-   "score": 67.8,
-   "first_seen": "2026-11-17T08:00:11Z"
-  },
-  {
-   "id": "ff064e167c918bb9",
-   "title": "Stabilizer-Restricted Antidistinguishability in Quantum Computation with Magic States",
-   "url": "https://arxiv.org/abs/2611.21123",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "stabilizer",
-    "qubit",
-    "quantum computing",
-    "quantum"
-   ],
-   "summary": "An antidistinguishing measurement for a family of preparations excludes at least one preparation for every possible outcome, constraining 'classical' representations of these processes, known as ontological models.\n\nWe develop this connection within quantum computing with magic states (QCM), a universal model of quantum computation.\n\nOur constructions use adaptive Pauli measurements on tensor products of single-qubit non stabilizer states, including families associated with the Clifford hierarchy.\n\nThese constructions yield stabilizer-restricted versions of the Pusey-Barrett-Rudolph theorem: any ontological model reproducing these measurement statistics and satisfying preparation independence must assign disjoint ontic supports to the preparations considered.\n\nWe demonstrate this obstruction to preparation independence in a concrete ontological model based on convex polytopes used for the classical simulation of QCM.",
-   "authors": [
-    "Selman Ipek"
-   ],
-   "published": "2026-11-16T14:05:04Z",
-   "relevance": 16.4,
-   "weight": 0.85,
-   "score": 63.4,
+   "score": 67.6,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6898,7 +6866,7 @@
    "published": "2026-11-16T14:05:00Z",
    "relevance": 24.2,
    "weight": 0.7,
-   "score": 64.8,
+   "score": 64.6,
    "first_seen": "2026-11-16T22:11:30Z"
   },
   {
@@ -6920,7 +6888,7 @@
    "published": "2026-11-16T12:44:27Z",
    "relevance": 22.4,
    "weight": 0.7,
-   "score": 64.8,
+   "score": 64.6,
    "first_seen": "2026-11-16T22:11:30Z"
   },
   {
@@ -6947,7 +6915,7 @@
    "published": "2026-11-16T11:40:43Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.6,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6972,7 +6940,7 @@
    "published": "2026-11-16T11:06:34Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 65.6,
+   "score": 65.4,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -6996,7 +6964,7 @@
    "published": "2026-11-16T07:26:03Z",
    "relevance": 29.2,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7022,7 +6990,7 @@
    "published": "2026-11-16T05:44:21Z",
    "relevance": 35.6,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7052,7 +7020,7 @@
    "published": "2026-11-16T02:16:37Z",
    "relevance": 33.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.5,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7080,7 +7048,7 @@
    "published": "2026-11-16T02:15:03Z",
    "relevance": 36.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.5,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7107,7 +7075,7 @@
    "published": "2026-11-16T01:21:50Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.5,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7137,7 +7105,7 @@
    "published": "2026-11-15T22:37:14Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.5,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7165,7 +7133,7 @@
    "published": "2026-11-15T16:47:29Z",
    "relevance": 24.2,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7195,7 +7163,7 @@
    "published": "2026-11-15T16:14:14Z",
    "relevance": 28.8,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7218,7 +7186,7 @@
    "published": "2026-11-15T12:10:37Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-11-15T18:55:20Z"
   },
   {
@@ -7248,7 +7216,7 @@
    "published": "2026-11-15T05:20:54Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.4,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7276,7 +7244,7 @@
    "published": "2026-11-14T22:35:41Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7304,7 +7272,7 @@
    "published": "2026-11-14T13:09:50Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7334,7 +7302,7 @@
    "published": "2026-11-14T11:40:22Z",
    "relevance": 23.4,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7363,7 +7331,7 @@
    "published": "2026-11-14T03:28:05Z",
    "relevance": 24.8,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7388,7 +7356,7 @@
    "published": "2026-11-13T22:07:20Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7417,7 +7385,7 @@
    "published": "2026-11-13T21:40:06Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7444,7 +7412,7 @@
    "published": "2026-11-13T21:20:46Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-17T08:00:11Z"
   },
   {
@@ -7471,7 +7439,7 @@
    "published": "2026-11-13T18:58:59Z",
    "relevance": 23.8,
    "weight": 0.9,
-   "score": 68.4,
+   "score": 68.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7494,7 +7462,7 @@
    "published": "2026-11-13T18:36:11Z",
    "relevance": 26.4,
    "weight": 0.7,
-   "score": 64.4,
+   "score": 64.3,
    "first_seen": "2026-11-13T19:47:03Z"
   },
   {
@@ -7521,7 +7489,7 @@
    "published": "2026-11-13T18:20:23Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7547,7 +7515,7 @@
    "published": "2026-11-13T17:28:37Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7572,7 +7540,7 @@
    "published": "2026-11-13T17:15:22Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7599,7 +7567,7 @@
    "published": "2026-11-13T16:58:35Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7625,7 +7593,7 @@
    "published": "2026-11-13T15:09:22Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7648,7 +7616,7 @@
    "published": "2026-11-13T14:10:57Z",
    "relevance": 18.0,
    "weight": 0.95,
-   "score": 74.4,
+   "score": 74.3,
    "first_seen": "2026-11-13T19:47:03Z"
   },
   {
@@ -7673,7 +7641,7 @@
    "published": "2026-11-13T13:59:45Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7702,7 +7670,7 @@
    "published": "2026-11-13T12:52:16Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7731,7 +7699,7 @@
    "published": "2026-11-13T12:16:00Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 64.6,
+   "score": 64.5,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7757,7 +7725,7 @@
    "published": "2026-11-13T10:27:33Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7786,7 +7754,7 @@
    "published": "2026-11-13T07:43:04Z",
    "relevance": 27.4,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7837,7 +7805,7 @@
    "published": "2026-11-12T22:35:16Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-16T06:38:01Z"
   },
   {
@@ -7888,7 +7856,7 @@
    "published": "2026-11-12T16:04:33Z",
    "relevance": 21.6,
    "weight": 0.7,
-   "score": 64.3,
+   "score": 64.2,
    "first_seen": "2026-11-12T19:59:39Z"
   },
   {
@@ -7910,7 +7878,7 @@
    "published": "2026-11-12T15:54:57Z",
    "relevance": 27.8,
    "weight": 0.7,
-   "score": 64.3,
+   "score": 64.2,
    "first_seen": "2026-11-12T19:59:39Z"
   },
   {
@@ -7962,7 +7930,7 @@
    "published": "2026-11-12T15:22:52Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -7985,7 +7953,7 @@
    "published": "2026-11-12T14:12:15Z",
    "relevance": 32.8,
    "weight": 0.7,
-   "score": 64.3,
+   "score": 64.2,
    "first_seen": "2026-11-12T19:59:39Z"
   },
   {
@@ -8013,7 +7981,7 @@
    "published": "2026-11-12T13:04:34Z",
    "relevance": 27.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8037,7 +8005,7 @@
    "published": "2026-11-12T12:34:08Z",
    "relevance": 26.4,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8062,7 +8030,7 @@
    "published": "2026-11-12T12:32:14Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8092,7 +8060,7 @@
    "published": "2026-11-12T10:45:24Z",
    "relevance": 33.2,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8115,7 +8083,7 @@
    "published": "2026-11-12T10:02:05Z",
    "relevance": 24.6,
    "weight": 0.7,
-   "score": 64.3,
+   "score": 64.2,
    "first_seen": "2026-11-12T19:59:39Z"
   },
   {
@@ -8144,7 +8112,7 @@
    "published": "2026-11-12T07:45:46Z",
    "relevance": 27.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8168,7 +8136,7 @@
    "published": "2026-11-12T05:44:19Z",
    "relevance": 27.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8198,7 +8166,7 @@
    "published": "2026-11-12T04:17:09Z",
    "relevance": 23.4,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8225,7 +8193,7 @@
    "published": "2026-11-12T03:10:15Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 66.7,
+   "score": 66.6,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8245,7 +8213,7 @@
    "published": "2026-11-12T00:00:00Z",
    "relevance": 18.6,
    "weight": 1.0,
-   "score": 70.3,
+   "score": 70.2,
    "first_seen": "2026-11-13T06:52:12Z"
   },
   {
@@ -8264,7 +8232,7 @@
    "published": "2026-11-12T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 63.6,
+   "score": 63.5,
    "first_seen": "2026-11-26T21:38:57Z"
   },
   {
@@ -8504,7 +8472,7 @@
    "published": "2026-11-10T17:44:52Z",
    "relevance": 26.4,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8533,7 +8501,7 @@
    "published": "2026-11-10T17:42:14Z",
    "relevance": 26.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8556,7 +8524,7 @@
    "published": "2026-11-10T17:32:31Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 64.2,
+   "score": 64.1,
    "first_seen": "2026-11-10T19:47:56Z"
   },
   {
@@ -8583,7 +8551,7 @@
    "published": "2026-11-10T16:36:18Z",
    "relevance": 20.4,
    "weight": 0.9,
-   "score": 68.2,
+   "score": 68.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8613,7 +8581,7 @@
    "published": "2026-11-10T15:57:35Z",
    "relevance": 31.0,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8643,7 +8611,7 @@
    "published": "2026-11-10T14:05:45Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8666,7 +8634,7 @@
    "published": "2026-11-10T13:09:20Z",
    "relevance": 21.6,
    "weight": 0.7,
-   "score": 64.2,
+   "score": 64.1,
    "first_seen": "2026-11-10T19:47:56Z"
   },
   {
@@ -8687,7 +8655,7 @@
    "published": "2026-11-10T13:01:26Z",
    "relevance": 21.2,
    "weight": 0.7,
-   "score": 64.2,
+   "score": 64.1,
    "first_seen": "2026-11-10T19:47:56Z"
   },
   {
@@ -8710,7 +8678,7 @@
    "published": "2026-11-10T12:51:41Z",
    "relevance": 20.0,
    "weight": 0.7,
-   "score": 64.2,
+   "score": 64.1,
    "first_seen": "2026-11-10T19:47:56Z"
   },
   {
@@ -8738,7 +8706,7 @@
    "published": "2026-11-10T12:14:57Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8766,7 +8734,7 @@
    "published": "2026-11-10T09:45:02Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8795,7 +8763,7 @@
    "published": "2026-11-10T08:54:35Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8825,7 +8793,7 @@
    "published": "2026-11-10T06:18:48Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8850,7 +8818,7 @@
    "published": "2026-11-10T03:48:51Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8877,7 +8845,7 @@
    "published": "2026-11-10T03:41:59Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8907,7 +8875,7 @@
    "published": "2026-11-10T01:37:38Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8934,7 +8902,7 @@
    "published": "2026-11-10T00:46:51Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -8964,7 +8932,7 @@
    "published": "2026-11-09T23:55:02Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -9021,7 +8989,7 @@
    "published": "2026-11-09T22:08:58Z",
    "relevance": 36.0,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -9049,7 +9017,7 @@
    "published": "2026-11-09T22:01:46Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-11-11T06:33:42Z"
   },
   {
@@ -10010,7 +9978,7 @@
    "published": "2026-11-06T07:34:40Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-09T06:43:18Z"
   },
   {
@@ -10030,7 +9998,7 @@
    "published": "2026-11-06T00:00:00Z",
    "relevance": 19.8,
    "weight": 1.0,
-   "score": 70.1,
+   "score": 70.0,
    "first_seen": "2026-11-07T06:05:02Z"
   },
   {
@@ -10084,7 +10052,7 @@
    "published": "2026-11-05T20:26:25Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-09T06:43:18Z"
   },
   {
@@ -10109,7 +10077,7 @@
    "published": "2026-11-05T19:49:26Z",
    "relevance": 25.8,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-09T06:43:18Z"
   },
   {
@@ -10139,7 +10107,7 @@
    "published": "2026-11-05T19:00:06Z",
    "relevance": 26.4,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-09T06:43:18Z"
   },
   {
@@ -10168,7 +10136,7 @@
    "published": "2026-11-05T17:42:06Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-06T06:54:30Z"
   },
   {
@@ -10195,7 +10163,7 @@
    "published": "2026-11-05T17:06:17Z",
    "relevance": 25.8,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-06T06:54:30Z"
   },
   {
@@ -10222,7 +10190,7 @@
    "published": "2026-11-05T14:48:35Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-06T06:54:30Z"
   },
   {
@@ -10247,7 +10215,7 @@
    "published": "2026-11-05T14:35:08Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-11-06T06:54:30Z"
   },
   {
@@ -12115,7 +12083,7 @@
    "published": "2026-11-01T23:46:06Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 65.4,
+   "score": 65.3,
    "first_seen": "2026-11-03T14:23:54Z"
   },
   {
