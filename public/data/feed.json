@@ -1,18 +1,18 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T07:16:08Z",
+  "generated_at": "2026-12-29T20:02:05Z",
   "sample": false,
   "total": 600,
-  "new_this_run": 60,
+  "new_this_run": 26,
   "domains": {
    "math": "Mathematics (Algebra)",
    "quantum": "Quantum Computing",
    "ai": "LLMs & AI Architectures"
   },
   "counts": {
-   "math": 23,
-   "quantum": 213,
-   "ai": 364
+   "math": 21,
+   "quantum": 217,
+   "ai": 362
   },
   "sources": {
    "arXiv math.AC": "ok (30)",
@@ -20,31 +20,95 @@
    "arXiv math.GR": "ok (30)",
    "arXiv math.AG": "ok (30)",
    "arXiv math.RT": "ok (30)",
-   "arXiv quant-ph": "ok (22)",
-   "arXiv cs.CL/LG/AI": "ok (68)",
-   "SageMath Releases": "ok (10)",
-   "Terence Tao": "ok (10)",
+   "arXiv quant-ph": "ok (27)",
+   "arXiv cs.CL/LG/AI": "ok (69)",
+   "Quanta Magazine": "ok (0)",
+   "Transformers Releases": "ok (10)",
+   "Macaulay2 Releases": "ok (10)",
+   "vLLM Releases": "ok (10)",
    "Google Quantum AI": "ok (2)",
    "Ahead of AI": "ok (18)",
+   "SageMath Releases": "ok (10)",
    "Lil'Log": "ok (40)",
-   "Quanta Magazine": "ok (0)",
-   "Shtetl-Optimized": "ok (10)",
    "Hugging Face Blog": "ok (5)",
    "vLLM Blog": "ok (40)",
-   "Macaulay2 Releases": "ok (10)",
-   "The Quantum Insider": "ok (10)",
+   "Shtetl-Optimized": "ok (10)",
    "PennyLane Releases": "ok (10)",
+   "Terence Tao": "ok (10)",
    "Cirq Releases": "ok (10)",
    "SGLang Releases": "ok (10)",
-   "GAP Releases": "ok (10)",
+   "The Quantum Insider": "ok (10)",
    "Qiskit Releases": "ok (10)",
    "FlashAttention Releases": "ok (10)",
-   "Mamba Releases": "ok (10)",
-   "Transformers Releases": "ok (10)",
-   "vLLM Releases": "ok (10)"
+   "GAP Releases": "ok (10)",
+   "Mamba Releases": "ok (10)"
   }
  },
  "items": [
+  {
+   "id": "992a1b4e35c2a233",
+   "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+   "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "qubits",
+    "quantum computer",
+    "quantum"
+   ],
+   "summary": "Insider brief\n\nIn October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many.\n\nSome errors come from outside the machine: cosmic rays hit one set of test qubits about every ten minutes.\n\nBetter error correction also changes when quantum computers could threaten encryption. Estimates of the machine needed have dropped from 20 million qubits to under a million, and one team now says 10,000 could be enough.\n\nIn the new episode of The Quantum Kid, two young YouTubers ask IBM’s Olivia Lanes the question behind all this: will it ever be zero?\n\nThe error rate keeps falling, and the target keeps moving. Two young YouTubers asked IBM how this ends.\n\nFive mistakes in a million sounds almost perfect. That’s what Quantinuum reported in October for information stored on its Helios machine. Two years earlier, Google’s best result was about 1,400 in a million .",
+   "authors": [],
+   "published": "2026-12-29T17:44:02Z",
+   "relevance": 20.6,
+   "weight": 0.7,
+   "score": 93.3,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "2f43d7239c497879",
+   "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
+   "url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum computing",
+    "quantum"
+   ],
+   "summary": "Insider Brief\n\nThe Israel Innovation Authority and the Bank of Israel launched a joint regulatory sandbox to help Israeli companies test quantum computing and quantum security technologies in a controlled financial environment.\n\nPilot projects will focus on testing post-quantum cryptography and quantum key distribution to protect financial systems, as well as exploring quantum computing applications in liquidity management, payments and portfolio optimization.\n\nThe Bank of Israel will provide synthetic financial data and a secure testing platform to help companies assess technological feasibility and regulators identify potential gaps in existing regulations.\n\nPRESS RELEASE — The Israel Innovation Authority and the Bank of Israel today announced the launch of a joint Regulatory Sandbox, a controlled testing environment that will enable companies to assess the performance of the technologies they develop, identify the adaptations required for their integration into financial systems, and address regulatory issues during the development and testing stages. The initiative aims to remove a significant barrier facing technology companies, particularly startups: limited access to financial systems and Beta Sites that allow new technologies to be evaluated under operational conditions. As part of the Sandbox, the Bank of Israel will establish a platform that will provide access to data and know-how, generate high-quality synthetic financial data, and provide a secure API environment.\n\nAs part of the initiative, Israeli technology companies will be able to submit proposals to conduct pilot projects addressing one of two key challenges facing the financial system in the quantum era:\n\nProtecting the Financial System Against Quantum Computing Threats – Developing and testing post-quantum cryptography (PQC) solutions designed to withstand the future capabilities of quantum computers to break encryption, as well as quantum key distribution (QKD) mechanisms. The pilot projects may focus, among other areas, on securing payments and financial transfers, protecting digital signatures, authenticating customers’ identities, and adapting legacy banking systems to the quantum era.",
+   "authors": [],
+   "published": "2026-12-29T12:33:47Z",
+   "relevance": 9.2,
+   "weight": 0.7,
+   "score": 67.3,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "d6c2e0694c2ab853",
+   "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+   "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations",
+   "source": "The Quantum Insider",
+   "also_in": [],
+   "type": "blog",
+   "domain": "quantum",
+   "tags": [
+    "quantum error correction",
+    "surface code",
+    "logical qubit",
+    "qubits",
+    "quantum computing"
+   ],
+   "summary": "Insider Brief\n\nResearchers developed an error-correction algorithm that reduced logical error rates by up to 78 times in simulations of neutral-atom quantum computers where atom loss was the sole source of error.\n\nThe algorithm improves decoding accuracy by accounting for the physical constraint that each atom can disappear only once during its lifetime in a quantum circuit.\n\nIn smaller-scale tests, the algorithm ran roughly 100 times faster than a more computationally intensive method while achieving logical error rates within a factor of two, suggesting potential for real-time error correction.\n\nResearchers have developed an error-correction algorithm that reduced logical error rates by as much as 78 times in simulations of neutral-atom quantum computers. The approach could help quantum computers recover from the loss of individual atoms while keeping pace with the machines’ operations.\n\nIn a study posted to the preprint server arXiv , researchers from Carnegie Mellon University , QuEra Computing and the University of Michigan report that their algorithm improves the accuracy of quantum error correction while requiring considerably less conventional computing power than a more computationally demanding method.\n\nThe algorithm, called Belief-Matching with Pauli Envelopes, or BMPE, addresses a particularly troublesome feature of neutral-atom quantum computing. Scientists can often determine that an atom has disappeared from a quantum processor, but they may have little information about when it disappeared.",
+   "authors": [],
+   "published": "2026-12-29T09:22:55Z",
+   "relevance": 37.4,
+   "weight": 0.7,
+   "score": 90.8,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
   {
    "id": "aa6b5f67c1da08e2",
    "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
@@ -64,8 +128,620 @@
    "published": "2026-12-29T00:00:00Z",
    "relevance": 35.4,
    "weight": 1.0,
-   "score": 97.8,
+   "score": 94.3,
    "first_seen": "2026-12-28T22:34:32Z"
+  },
+  {
+   "id": "a4143433b9b10b55",
+   "title": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+   "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+   "source": "vLLM Blog",
+   "also_in": [],
+   "type": "blog",
+   "domain": "ai",
+   "tags": [
+    "vllm"
+   ],
+   "summary": "Follow a tool call across three input units in MiniCPM-o 5.5, from partial arguments to client execution and a spoken reply in one vLLM-Omni Realtime session.\n\nMiniCPM-o 5.5 can call a tool while it listens. If a client waits for the first audio chunk before checking for tool calls, it can miss a request entirely.\n\nIn a vLLM-Omni Realtime session , MiniCPM-o 5.5 makes two decisions for each second of input when tools are enabled. Should it speak? Should it call a tool? The model can do either, both or neither. One tool call can span several input units, and the model can keep listening as the application executes it.\n\nMiniCPM-o 4.5 introduced Omni-Flow , which interleaves input and output in time. A causal language model reads a short window of audio and video, generates part of a reply, then reads the next window. This lets new input change a reply in progress.\n\nIn 5.5, OmniAgent-Flow divides each unit’s output into two parts called slots . The model’s language backbone, the Thinker , first fills the spoken slot with text to synthesize or a Listen decision. It then uses a non-spoken slot for reasoning and tool calls. Only the spoken text and its hidden states go to the speech synthesizer.",
+   "authors": [],
+   "published": "2026-12-29T00:00:00Z",
+   "relevance": 15.6,
+   "weight": 1.0,
+   "score": 87.7,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "fa6c5a56824f8505",
+   "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+   "url": "https://arxiv.org/abs/2612.45360",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "superconducting qubit",
+    "qubit",
+    "quantum computer",
+    "quantum"
+   ],
+   "summary": "In simulating dissipative flows on a quantum computer, one may expend considerable effort suppressing dissipation in the processor only to reproduce it through unitary gates and postselection.\n\nWe show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation.\n\nExperiments on IBM Chicago, together with an analysis of the underlying Lindblad dynamics, reveal a family of discrete-velocity kinetic equations in which coherent rotations implement streaming and decoherence supplies the collisions.\n\nRemarkably, the coherence that survives each collision makes the resulting transport properties programmable.\n\nMeasurements of shear-wave decay and momentum flux support a predicted variation in viscosity exceeding an order of magnitude at fixed hardware relaxation rates.",
+   "authors": [
+    "Xiantao Li"
+   ],
+   "published": "2026-12-28T18:50:34Z",
+   "relevance": 12.6,
+   "weight": 0.85,
+   "score": 75.1,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "3a5cbf2d69ed12d2",
+   "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.45354",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.CL",
+    "cs.LG",
+    "speculative decoding",
+    "long-context"
+   ],
+   "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive.\n\nRestricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation.\n\nThis signal is available before drafting begins. Building on this observation, we introduce DSparse, a parallel speculative drafter that augments local hidden-state conditioning with sparse retrieval from the target model's existing key-value (KV) cache.\n\nFour attention heads selected offline locate contiguous KV spans. DSparse aligns the rotary positions of the retrieved keys with the upcoming draft slots, allowing each draft layer to attend jointly to its local context and at most 32 retrieved entries per round.\n\nAcross three target models, DSparse improves greedy mean acceptance length over DFlash 2 by 14.9%-21.2% and single-request decode speedup by 11.5%-19.2%, averaged over six long-context and agentic benchmarks. Our analysis on Qwen3.5-9B shows that accuracy improves most when matching continuations occur exclusively beyond the local window.",
+   "authors": [
+    "Jiakun Fan",
+    "Min Xiao",
+    "Jiahao Liu",
+    "Zhichao Liu",
+    "et al."
+   ],
+   "published": "2026-12-28T18:48:13Z",
+   "relevance": 17.8,
+   "weight": 0.85,
+   "score": 89.5,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "6b51c913fa8ee625",
+   "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+   "url": "https://arxiv.org/abs/2612.45342",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.CL",
+    "long-context",
+    "rope",
+    "large language models",
+    "language models"
+   ],
+   "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows.\n\nEffective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE frequency bands contribute to distinguishing attended keys from other keys at the same relative distance.\n\nAcross multiple LLMs, we find that low-frequency bands consistently exhibit dominant FSG at long distances, and that the boundary separating the active low-frequency and high-frequency regions can be approximately predicted from the RoPE configuration and the distance scale. Based on this observation, we propose RoPE-Filter, which exploits this frequency-dependent long-range behavior for long-context data selection.\n\nSpecifically, RoPE-Filter weakens the low-frequency contributions to attention logits only in long-range interactions and uses the resulting prediction damage relative to the original model to identify documents with stronger long-range dependencies. Experiments across widely used long-context benchmarks show that models trained on data selected by RoPE-Filter achieve better performance than those trained on data selected by existing open-source methods.",
+   "authors": [
+    "Suyu Zhang",
+    "Pengtao Ma",
+    "Jinlin Yu",
+    "Junhao Feng",
+    "et al."
+   ],
+   "published": "2026-12-28T18:43:22Z",
+   "relevance": 22.0,
+   "weight": 0.85,
+   "score": 90.0,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "4d48bbee4d547341",
+   "title": "The first nonvanishing homotopy of motivic spheres: nonabelian cases via combinatorial group theory",
+   "url": "https://arxiv.org/abs/2612.45327",
+   "source": "arXiv math.GR",
+   "also_in": [],
+   "type": "paper",
+   "domain": "math",
+   "tags": [
+    "math.AT",
+    "math.AG",
+    "group theory",
+    "sheaf"
+   ],
+   "summary": "Fabien Morel observed that the first nonvanishing $\\mathbb{A}^1$-homotopy sheaf of $Σ\\mathbb{G}_m^{\\wedge n}$ is, essentially by definition, the free strongly $\\mathbb{A}^1$-invariant sheaf of groups $\\mathbf{F}_{\\mathbb{A}^1}(n)$ on $\\mathbb{G}_m^{\\wedge n}$, and described it explicitly for $n=1,2$. Over an arbitrary field, we give explicit presentations of $\\mathbf{F}_{\\mathbb{A}^1}(n)$ for all $n$: the generators are symbols indexed by tuples of units, and the presentation is a nonabelian variant of Milnor--Witt K-theory.\n\nAs for $n=1,2$, the sheaf $\\mathbf{F}_{\\mathbb{A}^1}(n)$ is $\\mathbb{A}^1$-nilpotent: of class exactly two for even $n\\geq 4$ and exactly three for odd $n\\geq 3$. We identify the graded pieces of its lower central series as explicit quotients of the Lie powers of $\\mathbf{K}^{\\mathrm{MW}}_n$; in characteristic two and for $n\\geq 3$ the quotient maps are isomorphisms, an analogue of the Magnus--Witt theorem.\n\nFor odd $n\\geq 3$, the third term is $\\mathbf{K}^{\\mathrm{M}}_{3n}/3$. As an application, we describe pointed maps between the spheres $Σ\\mathbb{G}_m^{\\wedge n}$: unlike for higher suspensions, an endomorphism is not in general determined by its degree, and for odd $n$ the endomorphisms need not form a ring under composition.",
+   "authors": [
+    "Aravind Asok"
+   ],
+   "published": "2026-12-28T18:34:01Z",
+   "relevance": 9.6,
+   "weight": 0.9,
+   "score": 67.7,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "22f572dbc7c34cad",
+   "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+   "url": "https://arxiv.org/abs/2612.45300",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.DC",
+    "cs.LG",
+    "vllm",
+    "moe",
+    "serving",
+    "llm"
+   ],
+   "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks upstream compatibility.\n\nWe present FastRSI, a removable closed-loop optimization system for unmodified production inference engines behind a five-method adapter without forks. First, its runtime replaces an engine generation (scheduler, memory pools, and captured graphs) rather than the worker process: native constructors over resident workers, communicators, and weights (R2) rebuild generations in 4.4-8.8 s on SGLang stress suites and 13.6-30.2 s on a 511 GB MoE, while incompatible edits use worker-group replacement (R3) with pre-CUDA staging and weight-vault reuse.\n\nSecond, RevaFX, FastRSI's internal performance model, replays the engine's unmodified Python scheduler on a virtual clock, pairing FX capacity checks with candidate ranking without throughput vetoes. Third, fresh upstream processes certify promoted artifacts with zero FastRSI dependencies (R4).\n\nEvaluated with DeepSeek-V4.1-Flash on SGLang and SGLang-Diffusion across RTX PRO 5000, H20, and H800 clusters (plus SGLang/vLLM R2/R3 suites), FastRSI reaches 2.26x the trial rate of serial cold restarts in an 8-candidate replay and lifts certified online throughput by 11.7%-42.9% over cold-restart search across five standard-checkpoint ablations (+6.6% online and +47.7% obs/h on a 4 h, 511 GB MoE run). Promoted artifacts deliver 1.59-3.89x online LLM speedups (up to 5.30x Batch-128) and 1.46x faster Wan2.2 generation with exact RGB frames, beating external baselines by +20.8%-119.4% online in three matched groups and matching within +0.7% (-37.2% TPOT) in the fourth.",
+   "authors": [
+    "Yifei Wu",
+    "Luping Wang",
+    "Jiyu Luo",
+    "Weigao Chen",
+    "et al."
+   ],
+   "published": "2026-12-28T18:20:44Z",
+   "relevance": 12.6,
+   "weight": 0.85,
+   "score": 75.0,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "d203540132e94380",
+   "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+   "url": "https://arxiv.org/abs/2612.45283",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "cs.CV",
+    "fault-tolerant",
+    "qubits",
+    "noisy intermediate",
+    "nisq"
+   ],
+   "summary": "We present MonSobel, a quantum-assisted approach to edge detection that implements the Sobel operator with angle-encoded quantum circuits. This operator uses a smoothed finite difference to estimate the first-order spatial gradients of the image intensity in two orthogonal directions, and MonSobel computes either gradient for all pixels in an image region in parallel within a single circuit.\n\nThe pipeline encodes six shifted copies of the input image onto parallel data qubits in a single angle-encoded QCrank circuit, and then performs Sobel weighted-summation arithmetic directly on the encoded pixel values. To accommodate the limited circuit depth of current noisy intermediate-scale quantum (NISQ) hardware, we partition larger images into small tiles, each processed by an independent circuit.\n\nWe verify correctness via ideal statevector simulation and characterize practical performance on three IBM Heron quantum processing units (QPUs) (Marrakesh, Kingston, and Pittsburgh) across shot counts, Pauli twirling depths, and tile sizes. The reconstructed gradients of 2x2 tiles reach a residual standard deviation of ~0.05 with respect to the classical Sobel output on a gradient scale of [-1,1], compared with ~0.03 in ideal simulation.\n\nA 64x64 pixel test image reconstructed from 2x2 tiles achieves a structural similarity index measure (SSIM) of 0.82 and a peak signal-to-noise ratio (PSNR) of 24.4 dB with respect to the classical Sobel output, compared with 0.90 and 29.8 dB in ideal simulation. Although MonSobel does not yet outperform the classical operator, these results indicate a viable path toward whole-image quantum Sobel processing as fault-tolerant hardware matures.",
+   "authors": [
+    "Christian Mabasa Pestano",
+    "E. Wes Bethel",
+    "Jan Balewski",
+    "Talita Perciano"
+   ],
+   "published": "2026-12-28T18:07:10Z",
+   "relevance": 18.2,
+   "weight": 0.85,
+   "score": 89.9,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "1265225c0507d4a1",
+   "title": "Extracting a Bit More from Microscaling Formats",
+   "url": "https://arxiv.org/abs/2612.45276",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.LG",
+    "serving",
+    "quantization",
+    "gptq",
+    "llm"
+   ],
+   "summary": "LLM serving can benefit from low-precision data formats that reduce memory requirements and accelerate computation, but reducing precision can degrade model quality. To maintain model quality while capturing these benefits, we introduce MXpand(4,6), a weight format that expands the choice of codewords while preserving compact storage and native low-precision execution. The design capitalizes on two opportunities: the AMD Instinct$^{\\mathrm{TM}}$ MI355X GPU offers the same peak throughput for MXFP4 and MXFP6 arithmetic, and LLM weight groups use only part of the E8M0 scale range.\n\nMXpand uses an available scale bit to select between 4-bit codebooks drawn from the FP6 lattice, preserving the 4.25 bits-per-value (BPV) of MXFP4. The 4-bit indices are unpacked into FP6 operands and executed using native MXFP6 arithmetic. We construct codebooks through lattice-constrained search and evaluate groupwise codebook and scale selection with offline quantization methods, including GPTQ.\n\nWe explore two unpacking strategies: tile-local expansion unpacks weight tiles as they are consumed, and decode-once expansion unpacks 4-bit codewords into MXFP6 operands once for reuse across the matrix multiplication. In serving experiments on MI355X GPUs, MXpand enables single-GPU execution of Llama 3.1 405B and delivers 1.74x the output throughput per GPU of an existing optimized two-GPU FP8 reference at concurrency one. Microbenchmarks that include weight decoding achieve 1.05-1.41x speedup over MXFP8 in prefill and 1.29-1.96x in decode across the evaluated Llama 3.1 405B projection shapes.\n\nFinally, across six Llama3 and Qwen3 models quantized with GPTQ, MXpand raises mean BF16 accuracy recovery from 97.6% to 98.2% relative to MXFP4 weights at the same weight footprint and FP6 activation precision. These results establish a practical trade-off between model quality, model residency, and serving efficiency.",
+   "authors": [
+    "Ian Colbert",
+    "Ryan Swann",
+    "Vage Egiazarian",
+    "Erik Schultheis",
+    "et al."
+   ],
+   "published": "2026-12-28T18:04:44Z",
+   "relevance": 16.8,
+   "weight": 0.85,
+   "score": 86.6,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "35efa54da6d157c7",
+   "title": "Quantum thermometry, geometric quantum speed limits, and nonlinear qubits",
+   "url": "https://arxiv.org/abs/2612.45264",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "qubits",
+    "quantum"
+   ],
+   "summary": "We investigate the interplay between thermometric precision and geometric quantum speed limits (QSLs) in single-qubit and two-qubit systems governed by Gross-Pitaevskii-type nonlinear dynamics. Using QSL velocities associated with the quantum Fisher information, Wigner-Yanase skew information, and Kubo-Mori-Bogoliubov metrics, together with the trace speed approach, we characterize the geometric response of the system to nonlinear interactions.\n\nFor single-qubit equilibrium states, we identify a temperature-dependent crossover beyond which increasing the nonlinearity no longer improves thermometric precision. In coupled two-qubit systems with $XY$ interaction, the nonlinear strength, interaction anisotropy, energy-gap mismatch, and interrogation time jointly determine the thermometric performance and dynamical speed limits.\n\nRemarkably, enhanced thermometric sensitivity does not necessarily entail faster quantum evolution, revealing a nontrivial distinction between information acquisition and dynamical speed. Our results establish nonlinear interactions as tunable parameters for controlling quantum dynamics and thermometric performance, while highlighting geometric QSLs as a complementary tool for understanding the fundamental interplay between quantum evolution and parameter estimation.",
+   "authors": [
+    "Lucas Lucena da Silva",
+    "Diego Paiva Pires"
+   ],
+   "published": "2026-12-28T17:58:58Z",
+   "relevance": 15.2,
+   "weight": 0.85,
+   "score": 82.1,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "e8ed072b79eb019b",
+   "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication",
+   "url": "https://arxiv.org/abs/2612.45178",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "logical qubit",
+    "qldpc",
+    "qubit",
+    "quantum"
+   ],
+   "summary": "Quantum low-density parity-check (qLDPC) codes promise scalable, low-overhead quantum memories, yet fast and accurate decoding remains a key bottleneck. In multi-round decoding, a significant source of logical errors is the difficulty of identifying the correct logical class among available candidates.\n\nHere we introduce Pauli-frame adjudication, a general spacetime scheme for boosting decoding accuracy under circuit-level noise. Rather than requiring a more accurate underlying decoder, it refines candidate error configurations in the Pauli frame, both within and across logical classes, before comparing their costs.\n\nCombined with lightweight tiered belief propagation (BP), it yields a single training-free decoder that lowers the circuit-level logical error rate on the bivariate bicycle $[\\![144,12,12]\\!]$ code by up to $40\\times$ relative to Relay-BP, reaching $8.7\\times10^{-10}$ per cycle at $p=0.1\\%$ (0.76 ms one-shot). For recent ultrahigh-rate codes, this decoder reaches $7.9\\times10^{-10}$ per cycle on the Mitten $[\\![300,60,14]\\!]$ code ($p=0.2\\%$, 3.6 ms one-shot), a factor of $39$ below the rate reported for the telescoping decoder with integer programming, and $1.0\\times10^{-10}$ logical errors per logical qubit per round on the Kasai $[\\![1152,580]\\!]$ code under phenomenological noise ($p=1.5\\%$, 0.73 ms one-shot), below the recently reported neural triage rate.",
+   "authors": [
+    "Yuguo Shao",
+    "Zimu Li",
+    "Zhengyi Han",
+    "Zi-Wen Liu"
+   ],
+   "published": "2026-12-28T17:18:02Z",
+   "relevance": 10.4,
+   "weight": 0.85,
+   "score": 68.6,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "c65b17ff0e30db03",
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "url": "https://arxiv.org/abs/2612.45079",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.CL",
+    "kv cache",
+    "speculative decoding",
+    "long-context"
+   ],
+   "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it.\n\nWe find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target's KV cache.\n\nLEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: trained only with inputs of up to 4K tokens, they handle up to 1M tokens, over 200 times longer, with this one group as their only reader and a KV cache of fixed size. With Qwen3.5-4B, LendSpark (DSpark on LEND) averages 4.91 tokens accepted per step over 20 long-input sets from 32K to 1M tokens, against 1.87 for DSpark and 3.73 with long-context training; at about 1M, it still gets 3.97-4.31, against 1.18-1.62 for DSpark.\n\nIn SGLang, it decodes 3.1-3.4x as fast as the target alone from 32K to 1M. Our code is available at https://github.com/TUDa-HWAI/LEND.",
+   "authors": [
+    "Xiaolin Lin",
+    "Jingcun Wang",
+    "Kai-Chiang Wu",
+    "Bing Li",
+    "et al."
+   ],
+   "published": "2026-12-28T16:05:45Z",
+   "relevance": 31.6,
+   "weight": 0.85,
+   "score": 89.4,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "2858ef7d21756c81",
+   "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
+   "url": "https://arxiv.org/abs/2612.45023",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.CR",
+    "cs.LG",
+    "mixture-of-experts",
+    "transformers",
+    "language models"
+   ],
+   "summary": "Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts.\n\nThe routing makes the output of the model discontinuous, and each expert is used only on the inputs that select it. We study the extraction of a multi-layer MoE Transformer through an interface that accepts input embeddings and returns logits in float64. When the input has a large norm, all layers read the same normalized input.\n\nCrossing a routing boundary of one layer then changes the logits by the difference of two experts of that layer, and at first order all other layers cancel. We use these jumps to recover the router of every layer and the order of the layers, then the neurons of the experts from the second derivatives of each jump, and finally the attention layers. We run the attack on tiny-mixtral-30m, a public trained model with four MoE layers and eight experts per layer.\n\nWe recover all expert neurons, the routers, the attention maps and the readout. On 100,352 positions of TinyStories validation text, the extracted model predicts the same next token as the original at 99.803% of positions. The true weights are used only to score the extracted model.",
+   "authors": [
+    "Shi Tang",
+    "Zirui Chen",
+    "Jiaqi Zheng",
+    "Xiaoyang Dong"
+   ],
+   "published": "2026-12-28T15:37:26Z",
+   "relevance": 29.2,
+   "weight": 0.85,
+   "score": 89.3,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "171dfbb163c626c9",
+   "title": "Collective Modes of Expert Differentiation in Mixture-of-Experts Models",
+   "url": "https://arxiv.org/abs/2612.45011",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cond-mat.dis-nn",
+    "cs.LG",
+    "mixture-of-experts"
+   ],
+   "summary": "An important problem in the theory of deep learning is to relate the microscopic origin of a collective instability to its growth rate and observable signatures. In mixtures of experts, the router distributes the training signal among the experts, whose outputs in turn influence the router gradient.\n\nWe show that this feedback can amplify differences between initially identical experts even when the experts and the router are separately stable. For gradient descent with a fixed learning rate and preconditioner in each sector, the expert and router response times along a single critical mode add to set the time scale of growth and relaxation as its restoring force vanishes.\n\nPermutation symmetry can hide this growth from the combined output to first order. With the mean expert and router parameters fixed, we construct two tasks with identical parameter trajectories and full-batch mean losses along a split into two equal groups but different numbers of unstable groups.\n\nWe trace this difference to a cubic interaction that vanishes along the split and derive its coefficient from the training signal at duplication. If this coefficient is fixed and nonzero, its sign selects the unstable group near onset for a given direction of separation.\n\nMeasurements in a replicated language-model layer support the additive law and confirm the predicted selection. In a pretrained sparse layer, a scalar approximation to the coupling accurately predicts measured short-term distances between trajectories yet admits learning rates that a directional curvature test rules out for the linearized update at the checkpoint.",
+   "authors": [
+    "Xinyu Zhang"
+   ],
+   "published": "2026-12-28T15:29:49Z",
+   "relevance": 10.0,
+   "weight": 0.85,
+   "score": 67.1,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "313b8c9143566c0b",
+   "title": "Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems",
+   "url": "https://arxiv.org/abs/2612.44978",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "quantum error correction",
+    "logical qubits",
+    "qldpc",
+    "qubits",
+    "quantum"
+   ],
+   "summary": "Quantum error correction has been remarkably successful in protecting quantum information from noise. Of particular interest are quantum low-density parity-check (qLDPC) codes, for which each check acts on a bounded number of qubits. In asymptotically good qLDPC codes, both the number $k$ of logical qubits and the code distance $d$ grow linearly with the block length $m$.\n\nHow much space would a two-dimensional quantum memory need to achieve the same capacity and code distance? For codes defined by commuting local projectors, Bravyi, Poulin, and Terhal [Phys. Rev.\n\nLett. 104, 050503 (2010)] showed that the average number of sites required per logical qubit grows at least quadratically with $d$. In this work, we prove that $kd^2\\leq Cn$ for the entire ground space of any uniformly gapped local Hamiltonian on a two-dimensional square lattice of $n$ sites.\n\nOur result holds even for frustrated Hamiltonians with noncommuting interactions. To match the capacity and distance of an asymptotically good qLDPC code of length $m$, we therefore need $Ω(m^3)$ sites. We also show that any local circuit encoding these logical qubits requires depth $Ω(m)$.\n\nBoth bounds can be attained simultaneously up to constant factors.",
+   "authors": [
+    "Caisheng Cheng",
+    "Chenxu Li"
+   ],
+   "published": "2026-12-28T15:04:06Z",
+   "relevance": 28.4,
+   "weight": 0.85,
+   "score": 89.2,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "0550a495130fcec2",
+   "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026",
+   "url": "https://arxiv.org/abs/2612.44965",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "cs.CR",
+    "fault-tolerant",
+    "logical qubits",
+    "qubits",
+    "quantum"
+   ],
+   "summary": "Estimates of the quantum resources needed to break 256-bit elliptic curves fell sharply in 2026, but the headline figures mix logical and physical qubits, secp256k1 and NIST P-256, single-shot and expected runtimes, and different error-correction stacks. We re-cost 20 circuit variants from 11 studies (2017-2026) under one fault-tolerant model with three surface-code stacks, the most aggressive calibrated to Gidney's 2025 RSA-2048 layout.\n\n(1) Google's figure of fewer than 500,000 physical qubits at p=10^-3 is consistent with our model only with a leaner layout, looser fault budget or denser cold storage than our default (lowest in our grid: 420k for its low-qubit circuit, 505k for its low-gate circuit). Splitting the attack into 102 short runs (Guang et al.) reaches 479k at default settings if runs corrupted by hardware faults can be detected and discarded; if the 102 runs must instead share a single fault budget, it needs 813k.\n\n(2) If cultivated T states have the error reported at p=10^-3, the ten single-run 2026 circuits that use them directly have expected runtimes 1.3-2.4x their single-shot times, mostly from magic-state faults. (3) Fewer logical qubits do not mean fewer physical qubits: Chevignard et al.'s 1,193-qubit P-256 circuit ranks 3rd in logical and 13th in physical qubits, and needs about 6-11 years over its 22 runs even if faulty runs can be discarded.\n\n(4) Across two matched circuit pairs and twelve scenarios, P-256 needs the same physical qubits as secp256k1 to within 4% and 1.45-1.93x the expected runtime. (5) Khattar et al.'s 21-second primed attack needs about 7.3M physical qubits across 13 machines, and if every machine must run fault-free it succeeds with probability 0.04 per attempt.\n\nWe also correct accounting errors in the literature, including the attribution of Chevignard et al.'s P-224 figures to 256-bit curves. Code and data are provided as ancillary files.",
+   "authors": [
+    "Konstantinos Karagiannis"
+   ],
+   "published": "2026-12-28T14:54:40Z",
+   "relevance": 24.0,
+   "weight": 0.85,
+   "score": 89.1,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "3f44d5594a9ab307",
+   "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
+   "url": "https://arxiv.org/abs/2612.44958",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "cs.LG",
+    "qubit",
+    "quantum computer",
+    "quantum"
+   ],
+   "summary": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer. We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian and the connectivity of the target device.\n\nStarting from a reference encoding, we learn a probability distribution over finite-depth controlled-NOT (CNOT) circuits. Every sampled circuit defines an exact mapping and preserves the computational-basis representation of occupation-number states.\n\nUnbiased stochastic gradient estimation allows us to optimize non-differentiable mapping objectives, while bit-parallel propagation of Pauli operators enables efficient evaluation of large batches of candidate mappings. We benchmark the approach on two-dimensional Fermi-Hubbard systems with up to 1,250 fermionic modes and molecular Hamiltonians containing up to 183,029 Pauli terms.\n\nThe learned mappings reduce mean Pauli weight by 1.6-9.5% across all investigated Hubbard lattice sizes and improve upon the best available reference mapping for six of seven molecules in each of two basis sets. Optimizing a connectivity-aware routing objective reduces compiled CNOT counts by 9.3-20.6% across the four Hubbard circuit benchmarks on grid and heavy-hex layouts.\n\nThe corresponding changes in two-qubit depth depend on the hardware topology. These results demonstrate that gradient-based learning over exact discrete encodings can adapt fermion-to-qubit mappings to both Hamiltonian structure and downstream circuit requirements.",
+   "authors": [
+    "Thilo R. Müller",
+    "Patrick McClure",
+    "Sergii Strelchuk"
+   ],
+   "published": "2026-12-28T14:52:23Z",
+   "relevance": 13.8,
+   "weight": 0.85,
+   "score": 77.5,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "a549f0c30687f007",
+   "title": "TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers",
+   "url": "https://arxiv.org/abs/2612.44947",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.LG",
+    "mamba",
+    "speculative decoding",
+    "serving",
+    "long-context",
+    "language models"
+   ],
+   "summary": "Tree-structured speculative decoding can improve token acceptance over linear chains by verifying branching continuations in one pass; however, in language models with recurrent layers, in-place state updates overwrite parent states needed by sibling branches, forcing snapshot-based verifiers to clone large per-node states across layers and starve KV and prefix caches.\n\nWe present TreeStack, an exact recurrent tree verifier that eliminates per-node state snapshots and supports deterministic cross-request budgeting.\n\nFor single-pass verification under the single-working-state model, scheduling maximum-demand branches last (Ershov-Last) achieves the tight logarithmic minimum of live auxiliary state slots; TreeStack shares this stack across all recurrent layers and pairs it with snapshot-free short convolution and fused cross-layer state commit.\n\nUnder a shared batch budget, Target-Only verification makes expected token gains additive across nodes, and LexTopK selects ancestor-closed subtrees deterministically in one GPU block without host synchronization.\n\nImplemented in SGLang across four hybrid models spanning Gated DeltaNet, Kimi Delta Attention, and Mamba-2 on code, math, and long-context tasks, TreeStack cuts per-request recurrent verification memory by $28\\times$-$70\\times$, expands KV and prefix-cache capacity, consistently outperforms width-matched per-node snapshot verification across single-turn (up to $2.44\\times$) and multi-turn serving (up to $2.92\\times$ throughput), lifts sustained equal-budget throughput by up to $13.0\\%$ over uniform allocation via LexTopK, and accelerates single-request autoregressive decoding up to $6.30\\times$.",
+   "authors": [
+    "Ziyu Fei",
+    "Zhan Su",
+    "Houhong Liang",
+    "Mingxiao Ma",
+    "et al."
+   ],
+   "published": "2026-12-28T14:46:54Z",
+   "relevance": 12.8,
+   "weight": 0.85,
+   "score": 74.7,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "0ba1ee97f8673b76",
+   "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.44916",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.OS",
+    "cs.CL",
+    "kv cache",
+    "serving",
+    "llm",
+    "language model"
+   ],
+   "summary": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache.\n\nThe cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes, and apply it to three open-weight LLMs on a coding and a search benchmark.\n\nRemoving up to 81.4% of the context from the cache changes the agent's next action at least 83.7% less than removing all earlier messages and responses. When the cache is later evicted, recomputing it from only the remaining context gives the first token up to 12.7 times sooner than recomputing it from the full context.\n\nCompared with the full recomputation, the cheaper one changes the agent's next action at least 84.9% less than removing all earlier messages and responses. These results suggest that a serving system can remove these tool responses from the cache, keep the agent's messages, and recompute an evicted cache from the remaining context.\n\nWe propose the method as a protocol that future work on cache management for LLM agents can use to free GPU memory safely.",
+   "authors": [
+    "Arya Raeesi",
+    "Isak Olav Sjøberg",
+    "Einar Nævdal"
+   ],
+   "published": "2026-12-28T14:28:35Z",
+   "relevance": 21.8,
+   "weight": 0.85,
+   "score": 89.0,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "548d29407725e1cf",
+   "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
+   "url": "https://arxiv.org/abs/2612.44913",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.LG",
+    "kv-cache",
+    "quantization"
+   ],
+   "summary": "Most two-bit KV-cache key quantizers either choose rotations under a white-noise assumption, which degrades sharply on hard two-bit retrieval, or rely on vector-quantization codebooks that add decode-time table lookups. We introduce KV-Kashin, a decode-lookup-free two-bit key quantizer that represents each key as two sign vectors plus packed scalar gains in fixed randomized-DCT bases (2.125 bits/element at head dimension d=128, extending to 3-4 bits).\n\nIt combines a query-weighted sign-refinement encoder, which sharply improves over greedy encoding, with a closed-form per-head transform update fitted to the quantizer's measured attention-weighted error. In our packed SGLang server on one H200 GPU, KV-Kashin expands KV capacity by 6.9x over BF16, achieving up to 1.3x end-to-end throughput and over 1.35x (up to 2.26x) steady-state decode speedup on cold max-batch workloads (~1.5x faster decode than NOVA-KV).\n\nPaired with two-bit values, it achieves the lowest 32K WikiText-2 perplexity among two-bit methods, leads every transform baseline on 32K RULER-13 by over 7 points, and matches codebook-based NOVA-KV (90.8% vs. 90.1%).",
+   "authors": [
+    "Talgat Daulbaev",
+    "Ivan Oseledets"
+   ],
+   "published": "2026-12-28T14:27:55Z",
+   "relevance": 14.8,
+   "weight": 0.85,
+   "score": 80.2,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "52b1e186fe4967cc",
+   "title": "Simulating quantum processors at both extremes of Feynman path spreading",
+   "url": "https://arxiv.org/abs/2612.44801",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "cond-mat.str-el",
+    "qubits",
+    "quantum processor",
+    "quantum"
+   ],
+   "summary": "A quantum system evolves along all possible paths at once, as Feynman showed, and because their number grows exponentially, quantum processors with several tens of qubits can already simulate quantum dynamics beyond the reach of exact classical computation. Yet what an experiment measures is the expectation value of an observable, and most of this value is carried by only part of the paths. We introduce PathTube, which calculates it by choosing a tube that captures the important paths.\n\nPathTube works in a basis that moves along with the system, which removes the spreading of paths that a fixed basis creates. For interacting electrons on a lattice, the paths then concentrate, and PathTube follows the few paths that matter most. For circuits that scramble quantum information, they remain widely spread, and PathTube keeps a random selection, so that the errors largely average out.\n\nIn cases with exact values, PathTube is more accurate than established classical methods with the same number of parameters, often by more than an order of magnitude. It also surpasses the accuracy of Google's Willow quantum processor in two very different recent experiments. For electrons simulated on 72 qubits, it follows the exact magnetization more closely than the processor does.\n\nFor information scrambled across 65 qubits, where exact values are unavailable, its agreement with the processor implies a signal-to-noise ratio of about 3.7 or higher, given an estimated 2 to 3 for the processor and independent errors. Both experiments, at opposite extremes of path spreading, are thus within classical reach.",
+   "authors": [
+    "Hao Zhang",
+    "Matthew Otten"
+   ],
+   "published": "2026-12-28T12:59:29Z",
+   "relevance": 11.0,
+   "weight": 0.85,
+   "score": 69.3,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "06c73a9ef7c7bd99",
+   "title": "Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models",
+   "url": "https://arxiv.org/abs/2612.44796",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.LG",
+    "cs.AI",
+    "diffusion language models",
+    "language models"
+   ],
+   "summary": "Hidden states of autoregressive language models are known to be injective: different prompts almost surely produce distinct representations, enabling prompt recovery. Diffusion language models appear to offer natural protection, as bidirectional attention typically mixes noise into prompt representations, suggesting that an observed hidden state might stem from alternative prompts under different noise.\n\nResolving this ambiguity is challenging, as existing analyses are limited to fixed, noiseless inputs, whereas uniqueness must now hold across all possible noise. We address this challenge both theoretically and empirically.\n\nTheoretically, we prove that diffusion language models remain injective across both discrete models (e.g., LLaDA, Dream, SDAR, DiffusionGemma) and continuous ones (e.g., ELF): each hidden state almost surely determines a unique prompt, regardless of the noise, at every layer and denoising step. This guarantee extends to models trained with standard optimizers under suitable conditions, and is supported by empirical validation.\n\nTo demonstrate the practical risk, we further introduce two prompt recovery attacks that require no knowledge of the noise: NoiseFit, which jointly optimizes over the prompt and noise, and TokenProbe, a probe-based method that matches each hidden vector to its token in the full vocabulary. Across three continuous models, TokenProbe recovers at least 96% of prompt tokens at every tested layer and step.\n\nOverall, our results show that noise in diffusion language models does not hide the prompt in hidden states, which should be protected given their high risk of prompt leakage.",
+   "authors": [
+    "Simone Vigasio",
+    "Qiongxiu Li"
+   ],
+   "published": "2026-12-28T12:56:46Z",
+   "relevance": 19.0,
+   "weight": 0.85,
+   "score": 88.7,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "39733807a64b88b6",
+   "title": "Efficient Serving of LLM Agents on MoE Models",
+   "url": "https://arxiv.org/abs/2612.44757",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.DC",
+    "cs.LG",
+    "moe",
+    "serving",
+    "llm"
+   ],
+   "summary": "With the widespread adoption of LLM agents, cloud inference engines increasingly serve agentic workflows on Mixture-of-Experts (MoE) models. However, since prior work addresses agentic workflows and MoE serving optimization separately, serving systems typically handle their bottleneck of expert data movement without exploiting higher-level agentic workflow behavior.\n\nWe introduce the slice, an abstraction of an LLM request's role in an agentic workflow, and show that each slice prefers to activate its own block of experts. As the serving engine knows the slices of each request before generation, we propose a system that lets the slice rather than the request determine where each token is generated.\n\nSlice-aware request dispatch increases expert locality by steering each slice to a dedicated GPU pool. Since the expert working set of each pool is known before its requests arrive, the pool provisions it in advance to exploit the increased locality, both in the case of HBM backed by CPU DRAM and across HBM in a multi-GPU scenario.\n\nWe implement our system in SGLang, and, under the same time-between-tokens (TBT) budget, it improves the decode throughput by up to 1.40x under expert parallelism, 1.45x with CPU DRAM offloading and 1.39x on single-GPU instances.",
+   "authors": [
+    "Jungwoo Kim",
+    "Mirian Hipolito Garcia",
+    "Daniel Madrigal Diaz",
+    "Kunle Olukotun",
+    "et al."
+   ],
+   "published": "2026-12-28T12:28:51Z",
+   "relevance": 36.8,
+   "weight": 0.85,
+   "score": 88.6,
+   "first_seen": "2026-12-29T20:02:05Z"
+  },
+  {
+   "id": "e873d8682fe122c3",
+   "title": "Exponential hierarchy of feed-forward rounds for single-qubit measurements",
+   "url": "https://arxiv.org/abs/2612.44697",
+   "source": "arXiv quant-ph",
+   "also_in": [],
+   "type": "paper",
+   "domain": "quantum",
+   "tags": [
+    "quant-ph",
+    "physics.optics",
+    "superconducting qubits",
+    "qubit",
+    "quantum"
+   ],
+   "summary": "What is the sequential complexity of extracting classical information from a single copy of a quantum state? We show that a single additional round of feed-forward between single-qubit measurements can turn near-random guessing into perfect discrimination.\n\nThis separation occurs at every depth, even for fully separable states. We encode a string in independent chains of unentangled qubits and show that, with single-qubit measurements, reading one parity bit without error takes as many rounds as reading the whole string.\n\nWith one fewer round, the optimal advantage over random guessing decays exponentially with the number of chains, even when measurements on each chain can depend on earlier outcomes from all the others. We establish an exact product rule for the discrimination bias, showing that adaptivity across chains offers no additional advantage.\n\nOur largest readout experiment used $72$ superconducting qubits, $36$ to generate a random string and $36$ to encode it into twelve three-qubit chains. A second round of feed-forward increased the measured success probability from $56.0\\%$ to $74.52\\%$, exceeding the ideal one-round optimum of $58.90\\%$.\n\nOur results show a growing relative advantage of adaptive measurements as system size increases.",
+   "authors": [
+    "Hamid Tebyanian",
+    "Jinzhao Sun"
+   ],
+   "published": "2026-12-28T11:40:47Z",
+   "relevance": 14.4,
+   "weight": 0.85,
+   "score": 78.4,
+   "first_seen": "2026-12-29T20:02:05Z"
   },
   {
    "id": "babd155d2c563a6b",
@@ -92,7 +768,7 @@
    "published": "2026-12-28T10:07:07Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 86.1,
+   "score": 83.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -113,7 +789,7 @@
    "published": "2026-12-28T08:57:07Z",
    "relevance": 12.2,
    "weight": 0.7,
-   "score": 71.7,
+   "score": 68.7,
    "first_seen": "2026-12-28T22:34:32Z"
   },
   {
@@ -143,7 +819,7 @@
    "published": "2026-12-28T08:56:12Z",
    "relevance": 31.6,
    "weight": 0.85,
-   "score": 90.8,
+   "score": 87.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -173,35 +849,7 @@
    "published": "2026-12-28T08:35:47Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 90.7,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "96701437b24986c8",
-   "title": "A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers",
-   "url": "https://arxiv.org/abs/2612.44488",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "cond-mat.supr-con",
-    "surface code",
-    "qubit"
-   ],
-   "summary": "Integer fluxonium at zero external flux encodes a qubit in its even-parity states $|g\\rangle$ and $|f\\rangle$, suppressing single-photon charge relaxation and leaving thermally saturated $f\\to e$ decay as the main loss. We use the same parity selection rule to recover leakage passively.\n\nA 420 ns two-drive, resonator-assisted leakage reduction unit (LRU) runs during ancilla readout, leaves $\\{|g\\rangle,|f\\rangle\\}$ dark, and pumps 98.8% of $|e\\rangle$ back to $|f\\rangle$, turning each restored decay into a pure phase error. We place this LRU in a rotated fluxonium-transmon-fluxonium surface code with static zero-flux qubits and asymmetric-SQUID transmon couplers parked away from the qubits between gates and pulsed to their upper sweet spots for 95 ns CZ gates ($8.3\\times 10^{-4}$ simulated infidelity at 20 mK).\n\nExisting resonators reset excited couplers without coupler readout. With published fluxonium coherence and single-qubit errors, a 1% readout target, and assumed coupler coherence, explicit coupler-trajectory simulations with correlated matching give a logical error of $2.7\\times 10^{-5}$ per 1796 ns cycle at $d=7$ and $Λ_{5/7}=5.0$ for the XZZX code ($22\\times$ below a matched transmon simulation), and $Λ_{7/9}=5.8$ at $d=9$.\n\nWithout the LRU, leakage accumulates over successive rounds. Temperature sweeps show that the 44-46 mK limit comes from warm resonators refilling parked couplers and driving reverse LRU pumping, not from the fluxonia.\n\nBuilding this processor therefore requires resonators and couplers colder than about 40 mK, readout improved from 3.7% to 1% (or a 1996 ns cycle at measurement efficiency 0.35), and 0.5% asymmetric-SQUID annealing.",
-   "authors": [
-    "Chih-Hsun Chien",
-    "Chiang-Yuan Hu",
-    "Yu-Chi Chang",
-    "Sheng-Chieh Chiu",
-    "et al."
-   ],
-   "published": "2026-12-28T08:35:45Z",
-   "relevance": 8.4,
-   "weight": 0.85,
-   "score": 64.0,
+   "score": 87.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -225,7 +873,7 @@
    "published": "2026-12-28T08:23:10Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 76.7,
+   "score": 73.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -247,7 +895,7 @@
    "published": "2026-12-28T08:00:00Z",
    "relevance": 27.8,
    "weight": 0.7,
-   "score": 87.5,
+   "score": 84.6,
    "first_seen": "2026-12-28T22:34:32Z"
   },
   {
@@ -275,7 +923,7 @@
    "published": "2026-12-28T07:58:02Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 85.5,
+   "score": 82.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -303,7 +951,7 @@
    "published": "2026-12-28T07:23:25Z",
    "relevance": 12.4,
    "weight": 0.85,
-   "score": 74.8,
+   "score": 71.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -328,59 +976,7 @@
    "published": "2026-12-28T06:22:22Z",
    "relevance": 15.4,
    "weight": 0.85,
-   "score": 82.9,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "8adacde7aeb4d11a",
-   "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
-   "url": "https://arxiv.org/abs/2612.44287",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.AI",
-    "llm inference",
-    "llm"
-   ],
-   "summary": "LLM agents execute interdependent steps, allowing local errors to propagate through subsequent actions. Runtime detectors must identify such errors from the observed trajectory prefix. Changing tasks, tools, and policies can introduce new failure patterns, while feedback on detection errors arrives only later and cannot be used by a static detector.\n\nWe study adaptation from delayed feedback under three deployment requirements: uninterrupted detection, validated updates, and budgeted LLM inference, which caps the fraction of steps analyzed by the LLM. We propose SERAM, a self-evolving runtime detector that keeps its LLM frozen and couples an editable behavior graph with lightweight retrieval and scoring models. The graph encodes agent behaviors, transitions, and anomaly rules; the lightweight models handle most steps and escalate uncertain cases to LLM analysis within the budget.\n\nGiven delayed labels, SERAM groups errors by retrieved behavior nodes, revises their rules or adds nodes, and retrains the lightweight models to incorporate the revised knowledge. Updates are prepared asynchronously and deployed only after passing predefined validation checks on held-out feedback. We evaluate under a streaming protocol that releases labels in batches so that updates affect only subsequent predictions, on StreamAD, a new benchmark with step-level labels and measured step timings.\n\nAcross the full test stream, self-evolution improves average precision (AP) by 10.25% over the frozen counterpart. Self-evolution also reduces mean detection latency by 33% relative to the frozen counterpart. Overall, SERAM improves AP by 62% over the strongest baseline and is the only evaluated LLM-based detector whose mean latency is below the agents' mean step time.\n\nCode is available at https://github.com/ChengAoShen/SERAM.",
-   "authors": [
-    "ChengAo Shen",
-    "Wenchao Yu",
-    "Jingchao Ni",
-    "Wei Cheng",
-    "et al."
-   ],
-   "published": "2026-12-28T05:43:20Z",
-   "relevance": 9.4,
-   "weight": 0.85,
-   "score": 66.1,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "727a3963e7eeb6e4",
-   "title": "Higher Brauer invariants and birational geometry. Generic connective $K$-theory, zero-cycles and symmetric powers",
-   "url": "https://arxiv.org/abs/2612.44275",
-   "source": "arXiv math.AG",
-   "also_in": [],
-   "type": "paper",
-   "domain": "math",
-   "tags": [
-    "math.AG",
-    "math.KT",
-    "birational",
-    "algebraic"
-   ],
-   "summary": "For a smooth projective complex variety $X$ we study the image $J_p(X)$ of ${\\rm ku}^4(X;\\mathbb{Q}_p/\\mathbb{Z}_p)$ on dense Zariski opens. It is the higher summand in the generic image of oriented $K$-theory twists trivialized after inverting $p$. The other summand is the $p$-primary algebraic Brauer group.\n\nWe compare $J_p$ with ordinary coniveau quotients and give exact descriptions on fourfolds and at large primes. Cyclic actions on norm equations yield unirational sixfolds with trivial Brauer group, a parametrization of degree four and elementary abelian $J_2$ of arbitrarily large rank. We bound the cokernel of comparison from algebraic to topological $K$-theory on every stable model.\n\nFor a single such sixfold the positive symmetric powers are pairwise stably birationally inequivalent. The $n$th has at least $n+1$ independent unramified classes in degree $4n$ modulo two. Divided powers of generic classes give motivic measures under which the Kapranov series is transcendental.\n\nFor very general Ottem--Rennemo Fano varieties the unique nonzero unramified Brauer class on the $n$th symmetric power has index $2^n$ and essential dimension $2n$, even after odd-degree extensions. On products we compute the entire Brauer group. Its index distribution recovers all the sizes with multiplicity.\n\nThis gives a negative answer over $\\mathbb{C}$ to Shein's question on rationality of the stable birational zeta function of a smooth Fano variety.",
-   "authors": [
-    "Andrei V. Ershov"
-   ],
-   "published": "2026-12-28T05:30:28Z",
-   "relevance": 9.0,
-   "weight": 0.9,
-   "score": 65.9,
+   "score": 80.0,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -407,7 +1003,7 @@
    "published": "2026-12-28T04:27:59Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 89.7,
+   "score": 86.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -435,7 +1031,7 @@
    "published": "2026-12-28T04:12:22Z",
    "relevance": 29.4,
    "weight": 0.85,
-   "score": 89.6,
+   "score": 86.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -465,7 +1061,7 @@
    "published": "2026-12-28T03:28:46Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 89.5,
+   "score": 86.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -493,7 +1089,7 @@
    "published": "2026-12-28T03:08:23Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 89.4,
+   "score": 86.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -519,7 +1115,7 @@
    "published": "2026-12-28T00:44:48Z",
    "relevance": 20.4,
    "weight": 0.9,
-   "score": 89.8,
+   "score": 87.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -539,7 +1135,7 @@
    "published": "2026-12-28T00:00:00Z",
    "relevance": 22.2,
    "weight": 1.0,
-   "score": 91.7,
+   "score": 89.0,
    "first_seen": "2026-12-28T22:34:32Z"
   },
   {
@@ -558,7 +1154,7 @@
    "published": "2026-12-28T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 85.0,
+   "score": 82.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -585,7 +1181,7 @@
    "published": "2026-12-27T23:39:31Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 88.6,
+   "score": 85.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -608,7 +1204,7 @@
    "published": "2026-12-27T22:05:14Z",
    "relevance": 12.6,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 70.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -634,7 +1230,7 @@
    "published": "2026-12-27T20:20:23Z",
    "relevance": 31.2,
    "weight": 0.85,
-   "score": 87.8,
+   "score": 85.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -664,7 +1260,7 @@
    "published": "2026-12-27T19:05:35Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 87.6,
+   "score": 85.0,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -689,7 +1285,7 @@
    "published": "2026-12-27T18:22:14Z",
    "relevance": 14.2,
    "weight": 0.85,
-   "score": 76.9,
+   "score": 74.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -717,7 +1313,7 @@
    "published": "2026-12-27T16:56:32Z",
    "relevance": 30.0,
    "weight": 0.85,
-   "score": 87.1,
+   "score": 84.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -747,7 +1343,7 @@
    "published": "2026-12-27T16:10:05Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 75.3,
+   "score": 72.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -772,7 +1368,7 @@
    "published": "2026-12-27T15:38:45Z",
    "relevance": 12.0,
    "weight": 0.85,
-   "score": 70.2,
+   "score": 67.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -802,7 +1398,7 @@
    "published": "2026-12-27T15:18:11Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 86.8,
+   "score": 84.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -830,7 +1426,7 @@
    "published": "2026-12-27T14:44:07Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 81.7,
+   "score": 79.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -856,33 +1452,7 @@
    "published": "2026-12-27T10:09:21Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 85.8,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "18d1445d0dedb93f",
-   "title": "In situ probe of global magnetic field noise in cryogenic environments using a highly coherent spin qubit in silicon",
-   "url": "https://arxiv.org/abs/2612.43381",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "qubit"
-   ],
-   "summary": "Distinguishing global magnetic-field noise from device-intrinsic noise is essential for understanding coherence limitations in semiconductor spin qubits.\n\nHere, two spin qubits with distinct decoherence characteristics, including a highly coherent qubit, are used to investigate the impact of global magnetic-field noise by comparing persistent and driven operation of a superconducting magnet.\n\nAnalysis of qubit coherence, resonance-frequency noise spectra, and interqubit correlations reveals strongly correlated qubit-frequency fluctuations associated with global magnetic-field noise during driven operation.\n\nAt an applied magnetic field of 0.44 T, the measured current fluctuations from the magnet power supply limit $T_2^*$ to approximately 2 $μ$s, while Bayesian frequency feedback restores qubit coherence to 58% of its persistent-mode reference value.\n\nThese results quantitatively assess the coherence limitations imposed by magnet-current instability and demonstrate active frequency feedback as a compensation strategy to mitigate the resulting coherence degradation.",
-   "authors": [
-    "Hyoju Hwang",
-    "Shinwoo Lee",
-    "Hanseo Sohn",
-    "Hyeongyu Jang",
-    "et al."
-   ],
-   "published": "2026-12-27T09:04:47Z",
-   "relevance": 11.4,
-   "weight": 0.85,
-   "score": 67.2,
+   "score": 83.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -910,7 +1480,7 @@
    "published": "2026-12-27T08:51:11Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 75.5,
+   "score": 73.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -935,7 +1505,7 @@
    "published": "2026-12-27T08:01:41Z",
    "relevance": 17.2,
    "weight": 0.9,
-   "score": 84.1,
+   "score": 81.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -960,33 +1530,7 @@
    "published": "2026-12-26T23:40:30Z",
    "relevance": 15.8,
    "weight": 0.9,
-   "score": 78.7,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "58ac8453891ea2f3",
-   "title": "Pencils of plane curves, relative de Rham cohomology and the failure of the Dixmier conjecture for the second Weyl algebra",
-   "url": "https://arxiv.org/abs/2612.43062",
-   "source": "arXiv math.RA",
-   "also_in": [],
-   "type": "paper",
-   "domain": "math",
-   "tags": [
-    "math.RA",
-    "math.AG",
-    "cohomology",
-    "algebra",
-    "conjecture"
-   ],
-   "summary": "We construct counterexamples to the Dixmier conjecture for Weyl algebras of rank at least two over every field of characteristic zero. Our first example of a nonsurjective endomorphism of the second Weyl algebra, verified in Lean, sends $x$ to $x(2-3xq)$ in coordinates $x,q$.\n\nTwo residues, realised as periods on a punctured Fermat cubic, determine its last two coefficients. Our second example is defined over $\\mathbb Q$.\n\nIts classical limit is a symplectic polynomial map of affine four-space identifying two distinct rational points. More generally, a polynomial $F(x,q)$ without critical points is the image of $x$ under infinitely many inequivalent nonsurjective endomorphisms, if its generic fibre carries a regular unit whose logarithmic differential vanishes nowhere.\n\nIf the plane Jacobian conjecture holds over $\\mathbb C$, this condition is necessary even for one such endomorphism. Passing to division rings of fractions, we compute right indices for this family and classify intermediate division rings.\n\nMoreover, a Weyl pair commuting with $F$ extends to an endomorphism exactly when its obstruction in the relative de Rham cohomology of $F$ vanishes.",
-   "authors": [
-    "Daniil Kuptsov",
-    "Artem Khapilov"
-   ],
-   "published": "2026-12-26T22:27:51Z",
-   "relevance": 11.0,
-   "weight": 0.9,
-   "score": 65.2,
+   "score": 76.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1014,89 +1558,7 @@
    "published": "2026-12-26T22:12:12Z",
    "relevance": 30.6,
    "weight": 0.85,
-   "score": 83.6,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "1bed00710ce51d02",
-   "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
-   "url": "https://arxiv.org/abs/2612.43002",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "q-bio.BM",
-    "mixture-of-experts",
-    "language models"
-   ],
-   "summary": "Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction.\n\nHow such a model should divide its capacity, between the encoder and the decoder and between dense and sparse Mixture-of-Experts (MoE) feed-forward layers, has not been measured across model scale and training data. We train 120 encoder-decoder PLMs spanning four scales from 40M to 1B active parameters, three encoder/decoder allocations of a fixed layer budget, dense and MoE feed-forward layers, and 8B to 128B training tokens, and we evaluate them by pre-training loss, zero-shot fitness prediction on 217 ProteinGym deep mutational scanning assays, and 21 supervised tasks.\n\nTwo allocation rules follow. First, giving five-sixths of the layers to the encoder improves zero-shot fitness prediction in every matched comparison from 8B to 64B tokens, raising mean Spearman correlation by 0.068 for dense and 0.090 for MoE models while using 7-10% fewer active parameters; at the measured 8B-versus-64B endpoints for 100M-500M MoE models, a 5-of-6 model trained on 8B tokens scores at least as high as a symmetric model trained on 64B tokens.\n\nSecond, MoE lowers the pre-training loss frontier and improves fitness prediction in all five ProteinGym function categories, and encoder-heavy allocation strengthens its advantage on most supervised tasks. Used together, the two rules raise mean ProteinGym Spearman correlation by 0.125 on average over the symmetric dense design, improving every matched comparison.\n\nBecause protein sequence databases are small relative to current compute budgets, placing capacity in the encoder and in sparse experts gives a data-efficient way to scale encoder-decoder PLMs.",
-   "authors": [
-    "Mufan Qiu",
-    "Sharmi Banerjee",
-    "Athanasios Nikolakopoulos",
-    "Gherman Uritskiy",
-    "et al."
-   ],
-   "published": "2026-12-26T19:44:07Z",
-   "relevance": 11.6,
-   "weight": 0.85,
-   "score": 65.4,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "6f942ed87e464f48",
-   "title": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
-   "url": "https://arxiv.org/abs/2612.42997",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.CL",
-    "kv cache",
-    "large language models",
-    "language models"
-   ],
-   "summary": "Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory. Compressing this cache once and reusing it for every question saves memory, but it forces a hard choice: what to keep, before any question is known.\n\nCurrent methods make this choice with stand-in objectives, such as how well the model can reconstruct the document, rather than how well it can answer questions about it. We show that this choice is often miscalibrated: KVzip, the strongest such method in our tests, concentrates its memory on a few attention heads that copy text and leaves many others almost empty. We propose HAPC (History-Aware Probe Correction), a simple, training-free fix.\n\nBefore compressing, the model reads the document with five generic questions, such as \"What is this document mainly about?\", whose attention shows where the model looks when it answers questions. HAPC uses this signal to correct an existing compression method at exactly the same memory. Across five open models (3B-12B parameters) and four benchmarks, HAPC raises KVzip's average accuracy at 20% of the original memory from 80.4% to 89.2%, for about 10% extra one-time compute per document.\n\nIt raises average accuracy for every model we test, with the largest gains on long documents, where compression is hardest. Our analysis also yields a simple lesson: giving every head a small minimum share fixes much of the budget problem, and the probe questions add most by choosing which parts of the document each head keeps.",
-   "authors": [
-    "Shesadree Priyadarshani",
-    "Jessica Sena",
-    "Parisa Rashidi",
-    "Andrea Ramirez Salgado"
-   ],
-   "published": "2026-12-26T19:22:59Z",
-   "relevance": 11.8,
-   "weight": 0.85,
-   "score": 65.9,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "fce48d2988abfc04",
-   "title": "Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models",
-   "url": "https://arxiv.org/abs/2612.42882",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.AI",
-    "quantized",
-    "large language models",
-    "language models"
-   ],
-   "summary": "Cryptocurrency forecasting studies increasingly incorporate sentiment information, assuming that textual signals improve predictive performance. However, the independent predictive value of news-derived sentiment remains insufficiently understood. This study examines the predictive utility and limitations of LLM-derived news sentiment for Bitcoin price forecasting.\n\nWe construct a large-scale cryptocurrency news corpus and use two independent large language models (LLMs), DeepSeek-R1 and a quantized LLaMA 3 8B Instruct model, to generate structured sentiment representations capturing directional impact, expected timeframe, and impact intensity. These representations support qualitative analysis, quantitative classification, source-level reliability assessment, and forecasting experiments. Processed datasets and implementation code are publicly released to support reproducibility.\n\nResults show weak predictive utility for short-term Bitcoin price direction. Across 1- to 24-hour horizons, classification performance remains close to chance, with weighted F1-scores of approximately 50-51% and Cohen's kappa values near zero. Predictive reliability varies substantially across news providers, indicating that source identity matters more than model architecture or temporal filtering. Although news-informed adjustments produce modest numerical improvements in Chronos, a pretrained time-series forecasting model, Diebold-Mariano tests reveal no statistically significant forecasting gains.\n\nThese findings challenge optimistic assumptions about the predictive power of news-derived sentiment in cryptocurrency markets and underscore the need for rigorous statistical validation, reproducibility, and source-aware evaluation.",
-   "authors": [
-    "Maryam Fakhari",
-    "Mehran Safayani"
-   ],
-   "published": "2026-12-26T15:24:25Z",
-   "relevance": 12.0,
-   "weight": 0.85,
-   "score": 65.8,
+   "score": 81.5,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1122,7 +1584,7 @@
    "published": "2026-12-26T14:32:00Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 82.3,
+   "score": 80.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1151,7 +1613,7 @@
    "published": "2026-12-26T13:43:21Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 66.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1180,7 +1642,7 @@
    "published": "2026-12-26T13:19:40Z",
    "relevance": 14.2,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 69.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1200,7 +1662,7 @@
    "published": "2026-12-26T13:04:10Z",
    "relevance": 15.2,
    "weight": 0.7,
-   "score": 71.3,
+   "score": 69.4,
    "first_seen": "2026-12-26T21:56:38Z"
   },
   {
@@ -1228,7 +1690,7 @@
    "published": "2026-12-26T12:25:42Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 76.4,
+   "score": 74.5,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1255,7 +1717,7 @@
    "published": "2026-12-26T12:14:11Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 81.9,
+   "score": 80.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1283,7 +1745,7 @@
    "published": "2026-12-26T10:52:22Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 70.0,
+   "score": 68.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1311,7 +1773,7 @@
    "published": "2026-12-26T10:14:00Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 81.1,
+   "score": 79.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1339,7 +1801,7 @@
    "published": "2026-12-26T09:59:29Z",
    "relevance": 14.2,
    "weight": 0.85,
-   "score": 71.0,
+   "score": 69.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1368,7 +1830,7 @@
    "published": "2026-12-26T07:17:25Z",
    "relevance": 33.2,
    "weight": 0.85,
-   "score": 81.2,
+   "score": 79.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1393,7 +1855,7 @@
    "published": "2026-12-26T06:27:38Z",
    "relevance": 15.0,
    "weight": 0.9,
-   "score": 73.7,
+   "score": 72.0,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1422,7 +1884,7 @@
    "published": "2026-12-26T04:46:54Z",
    "relevance": 43.6,
    "weight": 0.85,
-   "score": 80.8,
+   "score": 79.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1451,7 +1913,7 @@
    "published": "2026-12-25T21:30:34Z",
    "relevance": 15.0,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 69.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1478,33 +1940,7 @@
    "published": "2026-12-25T17:10:36Z",
    "relevance": 14.8,
    "weight": 0.85,
-   "score": 70.3,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "71507f2ca27e96d8",
-   "title": "From Model Points to Capability Surfaces: Efficient Training-Free Interpolation via Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.42267",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.AI",
-    "speculative decoding"
-   ],
-   "summary": "Existing model families typically consist of a small number of discrete pretrained models. Users seek flexible trade-offs between inference speed and model performance to suit their applications, but the available model variants offer limited choices.\n\nTraining additional models to expand these choices is costly, constraining further expansion of model families. We therefore seek to broaden the speed-performance trade-offs attainable from frozen models, which together form the model family's capability surface.\n\nSuch an expansion poses two questions that existing interpolation methods do not adequately address in a training-free setting: how can tolerated quality loss accelerate inference, and toward which generation behavior should fidelity be relaxed? Speculative decoding verifies draft proposals in parallel while preserving the larger model's distribution.\n\nMoving the sampling distribution toward the smaller model increases acceptance, amortizing verification over more output tokens and enabling faster inference. We propose SpecInterp, a training-free distribution-interpolation method that expands the speed-quality choices available from frozen model families through a KL-TV objective balancing target fidelity against draft acceptance.\n\nSpecInterp expands the capability surface, achieving 12.51% larger speed-quality coverage area on LlamaGen and 7.81% on FlexAR in pairwise comparisons against each task's strongest baseline. Our code is available at https://github.com/FastFwdAI/SpecInterp.",
-   "authors": [
-    "Zhi-Kai Chen",
-    "Mohan Ding",
-    "Wei-Xiang Mao",
-    "Jian-Dong Liu",
-    "et al."
-   ],
-   "published": "2026-12-25T16:32:54Z",
-   "relevance": 13.0,
-   "weight": 0.85,
-   "score": 65.3,
+   "score": 68.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1531,7 +1967,7 @@
    "published": "2026-12-25T11:57:04Z",
    "relevance": 15.4,
    "weight": 0.85,
-   "score": 71.4,
+   "score": 69.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1554,7 +1990,7 @@
    "published": "2026-12-25T10:21:27Z",
    "relevance": 48.6,
    "weight": 1.0,
-   "score": 86.4,
+   "score": 85.0,
    "first_seen": "2026-12-25T13:57:20Z"
   },
   {
@@ -1582,7 +2018,7 @@
    "published": "2026-12-25T09:36:40Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 78.3,
+   "score": 76.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1611,7 +2047,7 @@
    "published": "2026-12-25T09:02:38Z",
    "relevance": 38.8,
    "weight": 0.85,
-   "score": 78.2,
+   "score": 76.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1639,7 +2075,7 @@
    "published": "2026-12-25T08:51:49Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 72.7,
+   "score": 71.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1669,58 +2105,7 @@
    "published": "2026-12-25T06:17:58Z",
    "relevance": 31.6,
    "weight": 0.85,
-   "score": 77.9,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "0a3336b2670deb5d",
-   "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2612.41789",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.CL",
-    "diffusion language models",
-    "language models"
-   ],
-   "summary": "Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously.\n\nUsing the Efron-Stein interaction decomposition, we prove that parallel distortion equals to second order the energy of token groups whose latest-revealed members tie in the same round, and that merging rounds in time creates those exact spatial ties.\n\nOn a switching-edge family with state-dependent conditioning, every static schedule suffers a linear round gap against adaptive last-touch reservation, while unguarded early self-fills cross a sharp Brier reliability threshold even as raw predictive KL stays strictly positive.\n\nCounterfactual probing on Dream-7B and LLaDA-8B uncovers a matching raw-KL versus Brier inversion across split policies, showing why dependency signals must pair with reliability gating.\n\nGuided by these principles, we introduce LastTouch, a training-free decoder combining reliability-gated value-sensitive influence with last-touch reservation that advances the quality-latency frontier across mathematical reasoning and code generation.",
-   "authors": [
-    "Chiwun Yang",
-    "Xiaoyu Li"
-   ],
-   "published": "2026-12-25T05:30:14Z",
-   "relevance": 13.0,
-   "weight": 0.85,
-   "score": 63.9,
-   "first_seen": "2026-12-29T07:16:08Z"
-  },
-  {
-   "id": "45595ca2de1f3782",
-   "title": "The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2612.41707",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "diffusion language models",
-    "language models"
-   ],
-   "summary": "Discrete diffusion language models (dLLMs) decode tokens in parallel, but lose accuracy under few-step generation. Recent reinforcement learning (RL) and self-distillation recover strong parallel accuracy. We uncover a sharp cross-decoding reversal: under sequential decoding, post-trained models lose distinct solutions and trail base models at large budgets.\n\nWe provide the first formal proof of a Speed-Accuracy-Diversity Trilemma in factorized dLLMs. Independent parallel sampling makes competing solutions collide, yielding a closed-form capacity inequality linking speed, accuracy, diversity, and coordination. This bound unifies diverse phenomena, explaining sequential reversal and why KL anchoring preserves diversity at the cost of collisions.\n\nWe introduce a pass-rate-free coverage metric cDV@m and evaluate ten checkpoints plus controlled code and math runs. Both unregularized RL and entropy-penalized self-distillation raise single-shot Pass@1 by pruning diversity, cutting cDV@m by up to 57.5%. To break this barrier without pruning, our bound yields two criteria: architectural cross-token coordination, or establishing conditional independence before parallel unmasking.\n\nTo realize the latter on frozen bases, we propose training-free serial-early parallel-terminal (SE-PT) scheduling and online entropy-gated H-Gated. With explicit boundaries across six code models, SE-PT recovers 76.5%-92.1% of the parallel-sequential gap. In free generation on DiffuCoder-7B, H-Gated reaches near-sequential accuracy at 1.61x speedup with 95% base diversity.",
-   "authors": [
-    "Rongyao Cai",
-    "Tian Zhou",
-    "Linxiao Yang",
-    "Wenwei Wang",
-    "et al."
-   ],
-   "published": "2026-12-25T03:22:06Z",
-   "relevance": 13.0,
-   "weight": 0.85,
-   "score": 63.7,
+   "score": 76.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1750,7 +2135,7 @@
    "published": "2026-12-25T02:24:04Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 77.5,
+   "score": 76.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1779,7 +2164,7 @@
    "published": "2026-12-24T19:10:12Z",
    "relevance": 25.2,
    "weight": 0.85,
-   "score": 76.7,
+   "score": 75.5,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -1807,35 +2192,7 @@
    "published": "2026-12-24T18:45:31Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 76.7,
-   "first_seen": "2026-12-25T06:13:04Z"
-  },
-  {
-   "id": "f7d5d07e7cf3cf4b",
-   "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
-   "url": "https://arxiv.org/abs/2612.41338",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.AI",
-    "diffusion language models",
-    "llm",
-    "language models"
-   ],
-   "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence.\n\nWe introduce CDLM-Solver, a training-free sampler that produces significantly better text from the same pretrained models with far fewer function evaluations (NFEs). By extrapolating changes in the model's predictions, CDLM-Solver strengthens feedback between positions. In a simple two-token model, we show how this feedback exploits learned dependencies.\n\nWhen the model is still undecided, feedback can strengthen a preference for a compatible pair while weakening one for a mismatched pair. By measuring how strongly positions influence one another, we identify a narrow range of noise levels in which to concentrate network evaluations for few-step generation. On LangFlow-OpenWebText, CDLM-Solver generates 1024-token passages in just 16 NFEs, running 45 times faster than 1024-step native sampling while more than halving generative perplexity at higher within-sample entropy.\n\nBlind LLM evaluations also favor CDLM-Solver over native sampling on both OpenWebText and LM1B. CDLM-Solver further transfers to FLM and two additional in-house CDLMs.",
-   "authors": [
-    "Mingzhi Zhang",
-    "Weijian Luo",
-    "Tianyang Hu",
-    "Jun S. Liu"
-   ],
-   "published": "2026-12-24T17:59:09Z",
-   "relevance": 14.2,
-   "weight": 0.85,
-   "score": 66.1,
+   "score": 75.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -1862,7 +2219,7 @@
    "published": "2026-12-24T17:49:04Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 75.5,
+   "score": 74.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -1886,7 +2243,7 @@
    "published": "2026-12-24T17:41:08Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 74.4,
+   "score": 73.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -1916,7 +2273,7 @@
    "published": "2026-12-24T17:16:04Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 67.6,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -1943,7 +2300,7 @@
    "published": "2026-12-24T17:07:56Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 72.0,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -1972,7 +2329,7 @@
    "published": "2026-12-24T16:45:16Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 76.5,
+   "score": 75.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -1999,7 +2356,7 @@
    "published": "2026-12-24T15:39:52Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 76.4,
+   "score": 75.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2023,7 +2380,7 @@
    "published": "2026-12-24T14:30:06Z",
    "relevance": 15.6,
    "weight": 0.85,
-   "score": 69.6,
+   "score": 68.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2049,7 +2406,7 @@
    "published": "2026-12-24T13:56:37Z",
    "relevance": 22.2,
    "weight": 0.85,
-   "score": 76.2,
+   "score": 75.1,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2077,7 +2434,7 @@
    "published": "2026-12-24T13:40:31Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 76.2,
+   "score": 75.0,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2100,7 +2457,7 @@
    "published": "2026-12-24T12:00:52Z",
    "relevance": 23.0,
    "weight": 0.7,
-   "score": 73.0,
+   "score": 71.9,
    "first_seen": "2026-12-24T14:06:43Z"
   },
   {
@@ -2127,7 +2484,7 @@
    "published": "2026-12-24T11:48:51Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 76.0,
+   "score": 74.9,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2157,7 +2514,7 @@
    "published": "2026-12-24T10:42:24Z",
    "relevance": 20.4,
    "weight": 0.85,
-   "score": 75.9,
+   "score": 74.8,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2185,7 +2542,7 @@
    "published": "2026-12-24T10:40:26Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 72.6,
+   "score": 71.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2215,7 +2572,7 @@
    "published": "2026-12-24T07:54:18Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 75.7,
+   "score": 74.6,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2241,7 +2598,7 @@
    "published": "2026-12-24T07:40:39Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 74.6,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2269,7 +2626,7 @@
    "published": "2026-12-24T07:28:56Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 74.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2298,7 +2655,7 @@
    "published": "2026-12-24T07:27:01Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 70.7,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2326,7 +2683,7 @@
    "published": "2026-12-24T07:24:49Z",
    "relevance": 30.8,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 74.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2355,7 +2712,7 @@
    "published": "2026-12-24T07:12:50Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 74.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2383,7 +2740,7 @@
    "published": "2026-12-24T07:03:56Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 66.7,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2413,7 +2770,7 @@
    "published": "2026-12-24T05:45:26Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 75.5,
+   "score": 74.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2439,7 +2796,7 @@
    "published": "2026-12-24T05:02:20Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 70.4,
+   "score": 69.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2466,7 +2823,7 @@
    "published": "2026-12-24T04:21:15Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 75.3,
+   "score": 74.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2494,7 +2851,7 @@
    "published": "2026-12-24T03:45:17Z",
    "relevance": 47.0,
    "weight": 0.85,
-   "score": 75.3,
+   "score": 74.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2520,7 +2877,7 @@
    "published": "2026-12-24T02:15:27Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 75.2,
+   "score": 74.1,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2548,7 +2905,7 @@
    "published": "2026-12-24T02:05:51Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 66.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2578,7 +2935,7 @@
    "published": "2026-12-24T01:08:38Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 75.1,
+   "score": 74.1,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2605,7 +2962,7 @@
    "published": "2026-12-23T23:28:25Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 70.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -2634,7 +2991,7 @@
    "published": "2026-12-23T23:10:58Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 74.9,
+   "score": 73.9,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2659,7 +3016,7 @@
    "published": "2026-12-23T23:06:31Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 73.8,
+   "score": 72.8,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2686,7 +3043,7 @@
    "published": "2026-12-23T20:49:59Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 74.7,
+   "score": 73.7,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2713,7 +3070,7 @@
    "published": "2026-12-23T19:29:45Z",
    "relevance": 18.6,
    "weight": 0.9,
-   "score": 75.6,
+   "score": 74.7,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -2740,7 +3097,7 @@
    "published": "2026-12-23T18:48:25Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 74.5,
+   "score": 73.6,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2768,7 +3125,7 @@
    "published": "2026-12-23T17:23:19Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 74.4,
+   "score": 73.5,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2796,7 +3153,7 @@
    "published": "2026-12-23T15:46:40Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 67.8,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2820,7 +3177,7 @@
    "published": "2026-12-23T13:30:18Z",
    "relevance": 15.4,
    "weight": 0.85,
-   "score": 66.9,
+   "score": 66.0,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2846,7 +3203,7 @@
    "published": "2026-12-23T13:12:48Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 73.6,
+   "score": 72.7,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2875,7 +3232,7 @@
    "published": "2026-12-23T12:01:04Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 74.0,
+   "score": 73.2,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2903,7 +3260,7 @@
    "published": "2026-12-23T11:53:49Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 70.1,
+   "score": 69.3,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2927,7 +3284,7 @@
    "published": "2026-12-23T11:53:33Z",
    "relevance": 28.6,
    "weight": 0.85,
-   "score": 74.0,
+   "score": 73.1,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2956,7 +3313,7 @@
    "published": "2026-12-23T10:42:00Z",
    "relevance": 15.6,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 66.4,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -2985,7 +3342,7 @@
    "published": "2026-12-23T10:36:50Z",
    "relevance": 23.2,
    "weight": 0.85,
-   "score": 73.9,
+   "score": 73.1,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3015,7 +3372,7 @@
    "published": "2026-12-23T10:36:34Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 73.9,
+   "score": 73.1,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3045,7 +3402,7 @@
    "published": "2026-12-23T09:52:22Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 72.8,
+   "score": 71.9,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3068,7 +3425,7 @@
    "published": "2026-12-23T09:42:37Z",
    "relevance": 23.6,
    "weight": 0.7,
-   "score": 70.9,
+   "score": 70.0,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3094,7 +3451,7 @@
    "published": "2026-12-23T09:01:33Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 73.8,
+   "score": 73.0,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3123,7 +3480,7 @@
    "published": "2026-12-23T08:46:12Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 73.8,
+   "score": 73.0,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3149,7 +3506,7 @@
    "published": "2026-12-23T08:04:56Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 73.8,
+   "score": 72.9,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3176,7 +3533,7 @@
    "published": "2026-12-23T07:25:04Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 73.1,
+   "score": 72.3,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3205,7 +3562,7 @@
    "published": "2026-12-23T07:20:30Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 65.9,
+   "score": 65.1,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3234,7 +3591,7 @@
    "published": "2026-12-23T03:26:28Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 73.4,
+   "score": 72.6,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -3254,7 +3611,7 @@
    "published": "2026-12-23T00:00:00Z",
    "relevance": 18.6,
    "weight": 1.0,
-   "score": 76.2,
+   "score": 75.4,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3278,7 +3635,7 @@
    "published": "2026-12-22T23:22:44Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 72.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -3306,7 +3663,7 @@
    "published": "2026-12-22T18:59:11Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 72.9,
+   "score": 72.2,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3335,7 +3692,7 @@
    "published": "2026-12-22T18:58:18Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 66.6,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3362,7 +3719,7 @@
    "published": "2026-12-22T18:51:19Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 69.0,
+   "score": 68.3,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3390,65 +3747,7 @@
    "published": "2026-12-22T18:20:53Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 72.9,
-   "first_seen": "2026-12-23T13:56:06Z"
-  },
-  {
-   "id": "c492da2d99605d49",
-   "title": "Single-shot universal computation with high-rate codes in the gigaquop regime",
-   "url": "https://arxiv.org/abs/2612.37575",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "quantum error correction",
-    "fault-tolerant",
-    "qldpc",
-    "magic state",
-    "quantum"
-   ],
-   "summary": "Quantum error correction is required for large-scale computation but comes with substantial overheads in both space and time. High-rate quantum low-density parity-check (qLDPC) codes reduce space overhead, but practical constructions for universal logic typically require O($d$) syndrome extraction rounds per gate, where $d$ is the code distance.\n\nHere, we use new finite instances of univariate quadracycle (UQ) codes to develop a high-rate fault-tolerant architecture supporting universal single-shot logic in which each required surgery and magic state injection may be performed in at most two syndrome extraction rounds. These new instances include codes with weight-$12$ checks and parameters $[[210,24,15]]$, $[[306,54,18]]$, and $[[510,54,24]]$, with the $[[306,54,18]]$ code obtaining a per-round memory error rate below $10^{-10}$ under circuit-level noise at a physical error rate of $p=0.1\\%$.\n\nFor universal Clifford operations, we present path-graph surgery, a novel fast surgery technique well suited to single-shot codes, with which weight-one and weight-two logical Pauli measurements for the $[[306,54,18]]$ code achieve error rates of $\\lesssim 10^{-9}$ at $p=0.1\\%$. For non-Clifford gates, we construct single-shot magic state factories by concatenating the $[[8,3,2]]$ color code with novel tricycle codes supporting intra- or inter-code logical CCZ circuits.\n\nUnder exact simulation, these factories prepare logical CCZ states of infidelity $\\sim 10^{-10}$ using physical $T$ gates. These states are transferred to high-distance UQ codes via a dimension-jump CNOT and can then be directly injected into target high-rate UQ codes via three $ZZ$ measurements implemented by path-graph surgery.\n\nWe observe no failures in $10^9$ simulation shots of one such $ZZ$ measurement. Together, these results establish a practical route to fast universal quantum computation with high-rate codes.",
-   "authors": [
-    "Ian Gill",
-    "Muzhou Ma",
-    "Hsin-Yuan Huang",
-    "John Preskill",
-    "et al."
-   ],
-   "published": "2026-12-22T17:46:56Z",
-   "relevance": 15.0,
-   "weight": 0.85,
-   "score": 64.5,
-   "first_seen": "2026-12-23T13:56:06Z"
-  },
-  {
-   "id": "edd59242f234395c",
-   "title": "Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories",
-   "url": "https://arxiv.org/abs/2612.37571",
-   "source": "arXiv math.RT",
-   "also_in": [],
-   "type": "paper",
-   "domain": "math",
-   "tags": [
-    "math-ph",
-    "hep-th",
-    "hopf algebra",
-    "quiver",
-    "algebra"
-   ],
-   "summary": "Motivated by the planar spectral problem of supersymmetric quiver gauge theories obtained as abelian orbifolds of $\\mathcal{N} = 4$ super Yang-Mills theory, we study Hopf algebras graded by the arrow groupoid $\\mathcal{G}^2$ of a groupoid $\\mathcal{G}$, in the sense of Anić and Felder. These are the natural symmetry algebras of the spin chains governing this spectral problem, whose state spaces are $\\mathcal{G}$-graded vector spaces.\n\nOrbifolding breaks part of the symmetry algebra of $\\mathcal{N} = 4$ super Yang-Mills theory, which is however recovered in the groupoid graded setting. For an abelian group $Γ$ acting on a finite set $I$ and a $(Γ\\times Γ)$-graded Hopf algebra $A$, we construct a $\\mathcal{G}^2$-graded Hopf algebra $A_{\\mathcal{G}/Γ}$ for $\\mathcal{G} = Γ\\ltimes I$.\n\nFor $A = U(\\mathfrak{sl}_2(\\mathbb{C}))$ and $Γ= \\mathbb{Z}_2$ acting on $I = \\{1,2\\}$, this gives a mathematical formulation of (a subalgebra of) the symmetry algebra of the $\\mathbb{Z}_2$ orbifold spin chain, which was previously found on physical grounds. We then study deformations of this Hopf algebra, aiming to describe the marginal deformation of the gauge theory away from the orbifold point (where the two gauge couplings coincide).\n\nThe natural coassociative candidate turns out to describe a doubled XXZ spin chain and not the gauge theory. We therefore propose a $\\mathcal{G}^2$-graded quasi-Hopf algebra, obtained from $U_κ(\\mathfrak{sl}_2(\\mathbb{C}))_{\\mathcal{G}/Γ}$ by a twist, whose coproduct commutes with the two-site Hamiltonian.\n\nIt is the symmetry algebra of a twisted XXZ Hamiltonian which differs from the spin chain Hamiltonian of the gauge theory by an explicit nilpotent operator. We regard this as a first step towards the full symmetry algebra away from the orbifold point.",
-   "authors": [
-    "Raschid Abedin",
-    "Elli Pomoni",
-    "Ana L. Retore",
-    "Paul Ryan"
-   ],
-   "published": "2026-12-22T17:43:40Z",
-   "relevance": 15.0,
-   "weight": 0.9,
-   "score": 65.5,
+   "score": 72.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3478,7 +3777,7 @@
    "published": "2026-12-22T17:32:39Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 72.8,
+   "score": 72.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3507,7 +3806,7 @@
    "published": "2026-12-22T17:14:24Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 72.8,
+   "score": 72.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3535,7 +3834,7 @@
    "published": "2026-12-22T16:18:46Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 72.7,
+   "score": 72.0,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3560,31 +3859,7 @@
    "published": "2026-12-22T15:45:29Z",
    "relevance": 15.8,
    "weight": 0.85,
-   "score": 66.6,
-   "first_seen": "2026-12-23T13:56:06Z"
-  },
-  {
-   "id": "162d8227f21f890f",
-   "title": "Superconducting GHZ states beyond 100 qubits without post-selection",
-   "url": "https://arxiv.org/abs/2612.37127",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "superconducting qubits",
-    "qubits",
-    "entanglement"
-   ],
-   "summary": "Greenberger-Horne-Zeilinger states of more than 60 superconducting qubits have been certified only on post-selected shots. We prepare and certify them on the 120-qubit processor ibm_phoenix with every shot kept.\n\nWith readout mitigation, a 100-qubit state has fidelity 0.643(10), and states of up to 114 qubits exceed the 1/2 entanglement threshold. Without readout mitigation, a 76-qubit state reaches 0.5358(17), compared to the previous superconducting result of 45 qubits.\n\nThe states are prepared by trees of CNOT gates, which expose each qubit to decoherence from the moment it is entangled until readout. We therefore choose the trees and the gate timing together so that each qubit joins as late as possible.\n\nProbes of the processor identify the noisiest qubits and couplers, which the trees avoid.",
-   "authors": [
-    "Paul Gauthier"
-   ],
-   "published": "2026-12-22T14:11:10Z",
-   "relevance": 15.0,
-   "weight": 0.85,
-   "score": 64.3,
+   "score": 65.9,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3611,7 +3886,7 @@
    "published": "2026-12-22T13:50:52Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 72.6,
+   "score": 71.9,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3632,7 +3907,7 @@
    "published": "2026-12-22T13:28:47Z",
    "relevance": 18.2,
    "weight": 0.7,
-   "score": 69.6,
+   "score": 68.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -3653,7 +3928,7 @@
    "published": "2026-12-22T12:55:10Z",
    "relevance": 18.2,
    "weight": 0.7,
-   "score": 69.5,
+   "score": 68.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -3676,7 +3951,7 @@
    "published": "2026-12-22T12:43:40Z",
    "relevance": 22.4,
    "weight": 0.7,
-   "score": 69.5,
+   "score": 68.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -3704,7 +3979,7 @@
    "published": "2026-12-22T11:45:38Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 72.5,
+   "score": 71.8,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3731,7 +4006,7 @@
    "published": "2026-12-22T10:37:28Z",
    "relevance": 15.8,
    "weight": 0.9,
-   "score": 67.3,
+   "score": 66.6,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3754,7 +4029,7 @@
    "published": "2026-12-22T07:54:02Z",
    "relevance": 19.8,
    "weight": 0.8,
-   "score": 76.2,
+   "score": 75.6,
    "first_seen": "2026-12-05T07:55:44Z"
   },
   {
@@ -3783,7 +4058,7 @@
    "published": "2026-12-22T07:31:08Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 72.2,
+   "score": 71.6,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3810,7 +4085,7 @@
    "published": "2026-12-22T06:39:08Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 71.0,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3839,7 +4114,7 @@
    "published": "2026-12-22T05:28:14Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 72.1,
+   "score": 71.5,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3862,7 +4137,7 @@
    "published": "2026-12-22T05:08:06Z",
    "relevance": 34.8,
    "weight": 0.8,
-   "score": 76.1,
+   "score": 75.5,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -3885,7 +4160,7 @@
    "published": "2026-12-21T22:53:28Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 71.8,
+   "score": 71.2,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -3915,7 +4190,7 @@
    "published": "2026-12-21T22:13:16Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 71.2,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3943,7 +4218,7 @@
    "published": "2026-12-21T20:37:13Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 66.7,
+   "score": 66.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3969,7 +4244,7 @@
    "published": "2026-12-21T19:58:37Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 71.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -3996,35 +4271,7 @@
    "published": "2026-12-21T19:57:16Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 71.6,
-   "first_seen": "2026-12-23T13:56:06Z"
-  },
-  {
-   "id": "98fc35f6606b6852",
-   "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-   "url": "https://arxiv.org/abs/2612.35695",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.AI",
-    "cs.DC",
-    "vllm",
-    "quantized",
-    "long-context",
-    "llm"
-   ],
-   "summary": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state.\n\nThird, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O. Under memory pressure, CoPack-Agents merges only dirty 4 KiB guest pages into a sparse NVMe delta file and exits the idle VM process completely.\n\nA quantized ETA eviction policy (auto_belady) uses observed queue-wait and tool-duration EWMAs, while Virtual Finish Time (VFT) deadlines bound arrival cut-in. Because GCP L4 instances lack nested /dev/kvm, we evaluate Firecracker KVM density and live NVIDIA L4 GPU co-location on separate GCP hosts. CoPack-Agents packs 1,024/1,024 calibrated C microVMs and 512/512 Python 3.14 microVMs in 5.0 GiB RAM with zero OOMs and zero swap.\n\nOn live vLLM 0.35.0, auto_belady+Pri reduces makespan by 5.9% and median TTFT by 17.1% vs. same-priority ARC+Pri. On a randomized mixed coding fleet at N=48, the combined CoPack-Agents scheduler improves makespan by 13.2% and NVMe reads by 28.3% over LRU+FCFS, trading slower cold Complex Turn-0 (67.1 vs. 33.1 s) for faster warm turns (9.19 vs.\n\n11.5 s). At N=96, VFT completes 96/96 agents with zero timeouts while revealing a structural limit: because stock vLLM pins its 3.0 GiB CPU KV buffer statically at startup, KV hits drop to 28.7% once live KV reaches about 15 GiB.",
-   "authors": [
-    "Avinash Patnala",
-    "Sai Srinivas Somarouthu",
-    "Reetu Singh"
-   ],
-   "published": "2026-12-21T19:21:25Z",
-   "relevance": 15.6,
-   "weight": 0.85,
-   "score": 64.9,
+   "score": 71.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -4052,7 +4299,7 @@
    "published": "2026-12-21T18:59:57Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 71.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4082,35 +4329,7 @@
    "published": "2026-12-21T18:59:27Z",
    "relevance": 18.8,
    "weight": 0.85,
-   "score": 71.6,
-   "first_seen": "2026-12-22T14:11:35Z"
-  },
-  {
-   "id": "0d27f6b834c73637",
-   "title": "Quantum capacity of qubit channels in Gaussian-land",
-   "url": "https://arxiv.org/abs/2612.35474",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "cs.IT",
-    "qubit",
-    "quantum"
-   ],
-   "summary": "This paper is concerned with quantum capacity for qubit channels, focusing on whether the capacity is positive or zero. We provide a simple criterion for positive quantum capacity for many qubit channels which vastly extends the previously known region, narrows down the gap to the antidegradable region, and entirely eliminates it for two important channel families. More specifically, we derive analytic lower bounds for the quantum capacity in two steps, each of independent interest.\n\nFirst, we go from qubit-land to Gaussian-land. We show that a (single mode) Gaussian channel always emerges in the limit of asymptotically many uses of a qubit channel if the joint input is restricted to the symmetric subspace of the qubit channel inputs. We further characterize all possible Gaussian channels that can emerge from an arbitrary qubit channel.\n\nSecond, we show that the coherent information is positive for any Gaussian channel that is not antidegradable, using a new code construction based on state discrimination. These two steps can be composed seamlessly, by controlling the convergence and optimizing the emerging Gaussian channel, to certify positive quantum capacity. We highlight our expanded positive capacity region by the improvement of the best known approximate lower bounds for noise thresholds: from 0.2029161 to 0.2196699 for the depolarizing channel, from 0.1180673 to 0.1464466 for the two-Pauli channel, from 0.1183711 to 0.1464466 for the independent XZ channel, and from the range 0.4040-0.4534 to 0.5 for the generalized amplitude-damping channel.\n\nFor the last two channel families, the positive capacity region ends at the antidegradable point, closing the gap. Finally, we extend the Gaussian emergence phenomenon to qubit channels followed by an erasure channel. Our correspondence provides new rates for the dephrasure channel even though its positive capacity zone is known.",
-   "authors": [
-    "Rabsan Galib Ahmed",
-    "Sujeet Bhalerao",
-    "Sungjai Lee",
-    "Felix Leditzky",
-    "et al."
-   ],
-   "published": "2026-12-21T18:49:06Z",
-   "relevance": 15.2,
-   "weight": 0.85,
-   "score": 63.8,
+   "score": 71.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4140,7 +4359,7 @@
    "published": "2026-12-21T18:48:48Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 71.6,
+   "score": 71.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4170,7 +4389,7 @@
    "published": "2026-12-21T17:57:44Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 71.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4195,7 +4414,7 @@
    "published": "2026-12-21T17:51:41Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 66.5,
+   "score": 66.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4221,7 +4440,7 @@
    "published": "2026-12-21T16:53:49Z",
    "relevance": 16.0,
    "weight": 0.9,
-   "score": 66.9,
+   "score": 66.4,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -4250,7 +4469,7 @@
    "published": "2026-12-21T16:27:22Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 70.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4280,7 +4499,7 @@
    "published": "2026-12-21T15:54:47Z",
    "relevance": 31.8,
    "weight": 0.85,
-   "score": 71.4,
+   "score": 70.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4306,7 +4525,7 @@
    "published": "2026-12-21T15:37:55Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 71.4,
+   "score": 70.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4336,7 +4555,7 @@
    "published": "2026-12-21T15:26:13Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 71.4,
+   "score": 70.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4363,7 +4582,7 @@
    "published": "2026-12-21T13:03:44Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 71.3,
+   "score": 70.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4384,7 +4603,7 @@
    "published": "2026-12-21T12:55:21Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 68.3,
+   "score": 67.8,
    "first_seen": "2026-12-21T15:35:02Z"
   },
   {
@@ -4413,7 +4632,7 @@
    "published": "2026-12-21T12:47:06Z",
    "relevance": 27.4,
    "weight": 0.85,
-   "score": 71.3,
+   "score": 70.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4436,7 +4655,7 @@
    "published": "2026-12-21T11:52:46Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 68.3,
+   "score": 67.7,
    "first_seen": "2026-12-21T15:35:02Z"
   },
   {
@@ -4464,7 +4683,7 @@
    "published": "2026-12-21T10:52:41Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 71.2,
+   "score": 70.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4489,7 +4708,7 @@
    "published": "2026-12-21T10:06:38Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 71.2,
+   "score": 70.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4517,7 +4736,7 @@
    "published": "2026-12-21T09:53:11Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 65.6,
+   "score": 65.1,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4547,7 +4766,7 @@
    "published": "2026-12-21T09:22:26Z",
    "relevance": 23.6,
    "weight": 0.85,
-   "score": 71.2,
+   "score": 70.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4573,7 +4792,7 @@
    "published": "2026-12-21T05:52:35Z",
    "relevance": 23.0,
    "weight": 0.85,
-   "score": 71.0,
+   "score": 70.5,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4598,7 +4817,7 @@
    "published": "2026-12-21T03:04:36Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 70.9,
+   "score": 70.4,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4617,7 +4836,7 @@
    "published": "2026-12-21T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 67.1,
+   "score": 66.6,
    "first_seen": "2026-12-22T00:42:25Z"
   },
   {
@@ -4636,35 +4855,8 @@
    "published": "2026-12-21T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 67.1,
+   "score": 66.6,
    "first_seen": "2026-12-21T15:35:02Z"
-  },
-  {
-   "id": "3cd91c288f134922",
-   "title": "DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models",
-   "url": "https://arxiv.org/abs/2612.33609",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.CR",
-    "cs.AI",
-    "diffusion language models",
-    "language models"
-   ],
-   "summary": "Sensitive text is increasingly processed by external models and services. The common safeguard, removing Personally Identifiable Information (PII), leaves surrounding tokens that can still reveal what was removed, and removing more of them destroys utility.\n\nParaphrasing with a local language model preserves utility but gives no control over how much private information reaches the output. Differentially private inference (DPI) provides this control: the sensitivity of the paraphrase to the private input is bounded by a budget ε that the data owner sets.\n\nIts cost is compute and latency, since a model must generate every document and autoregressive models emit one token per forward pass. Masked diffusion language models such as LLaDA and Dream commit multiple tokens per pass, but DPI has not been developed for them.\n\nWe introduce DP-Diffuse, which makes both decisions of each denoising step differentially private and composes them into one document-level guarantee: each token is sampled from a mixture of public and private predictions with bounded Rényi divergence from the public prediction, and the positions to commit are selected by an exponential mechanism anchored to the public model's confidence. Because diffusion models denoise a canvas step by step from placeholder tokens into text, an adversary may observe the intermediate canvases, so our guarantee covers the release of this entire trajectory.\n\nInference attacks on the PII that observe the final text, an intermediate canvas, or the full trajectory remain near chance at budgets that yield useful text, and at matched budgets DP-Diffuse achieves a five times lower negative ELBO than adapted baselines.",
-   "authors": [
-    "Rushil Thareja",
-    "Yulian Wu",
-    "Praneeth Vepakomma",
-    "Nils Lukas"
-   ],
-   "published": "2026-12-20T20:03:16Z",
-   "relevance": 16.0,
-   "weight": 0.85,
-   "score": 65.1,
-   "first_seen": "2026-12-22T14:11:35Z"
   },
   {
    "id": "922f1aeab47b5917",
@@ -4690,7 +4882,7 @@
    "published": "2026-12-20T19:32:35Z",
    "relevance": 16.2,
    "weight": 0.9,
-   "score": 66.6,
+   "score": 66.1,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4719,7 +4911,7 @@
    "published": "2026-12-20T16:00:08Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 70.5,
+   "score": 70.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4748,7 +4940,7 @@
    "published": "2026-12-20T15:19:41Z",
    "relevance": 23.2,
    "weight": 0.85,
-   "score": 70.4,
+   "score": 70.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4776,7 +4968,7 @@
    "published": "2026-12-20T12:33:42Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 69.8,
+   "score": 69.4,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4803,7 +4995,7 @@
    "published": "2026-12-20T06:45:31Z",
    "relevance": 16.4,
    "weight": 0.85,
-   "score": 65.7,
+   "score": 65.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4832,7 +5024,7 @@
    "published": "2026-12-20T01:38:37Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 70.0,
+   "score": 69.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4859,37 +5051,7 @@
    "published": "2026-12-20T01:21:15Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 70.0,
-   "first_seen": "2026-12-22T14:11:35Z"
-  },
-  {
-   "id": "c57914f8b093904e",
-   "title": "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse",
-   "url": "https://arxiv.org/abs/2612.32638",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.CL",
-    "cs.DC",
-    "kv cache",
-    "prefix caching",
-    "serving",
-    "large language model"
-   ],
-   "summary": "Large language model serving increasingly reuses previously computed KV caches to avoid repeatedly prefilling long or retrieved contexts. While prefix caching is exact, more flexible reuse requires cached text chunks to be composed under different future contexts, creating a mismatch between offline cache construction and online use.\n\nExisting approaches typically encode each chunk in isolation and repair the resulting cache through online selective recomputation, effectively treating unknown future context as empty. We revisit this default and introduce SurroKV, a training-free surrogate-context cache construction method that encodes each reusable chunk behind a fixed, request-independent surrogate context and stores only the resulting chunk KV caches.\n\nThe surrogate is discarded after construction and never appears at inference time, preserving both cache size and the online execution path. Our analysis shows that independent construction introduces substantial attention-routing mismatch and that surrogate conditioning can reduce this mismatch without knowing the realized future context.\n\nAcross RULER, LongBench, and HELMET on multiple models, SurroKV improves accuracy by 2.1%-12.7% relative to existing methods, most notably under limited recomputation budgets and longer contexts, with no additional online latency. These results highlight cache construction itself as an important design dimension for position-independent caching.",
-   "authors": [
-    "Yi Zhong",
-    "Jinlong Pang",
-    "Cheng-Wei Ching",
-    "Chaeeun Kim",
-    "et al."
-   ],
-   "published": "2026-12-19T22:47:19Z",
-   "relevance": 16.0,
-   "weight": 0.85,
-   "score": 64.3,
+   "score": 69.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4918,36 +5080,7 @@
    "published": "2026-12-19T22:46:22Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 69.9,
-   "first_seen": "2026-12-22T14:11:35Z"
-  },
-  {
-   "id": "fda87cd54867dcba",
-   "title": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
-   "url": "https://arxiv.org/abs/2612.32523",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.LG",
-    "cs.AR",
-    "quantized",
-    "fp8",
-    "large language model",
-    "language model"
-   ],
-   "summary": "Microscaling (MX) data format is an emerging quantized precision representation in deep neural networks (DNNs) through block-wise shared scaling and low-bit element representations. While demonstrated to reduce memory and computation cost of DNNs, there is little study on the impact of soft errors on MX-quantized models.\n\nIn this paper, we present MXEI, a soft error evaluation framework that enables systematic fault injection and resilience analysis for DNN models quantized with MX data formats. Using MXEI, we conduct large-scale bit flip fault injection experiments across six MX formats and twenty-one models spanning image classification, semantic segmentation, object detection, natural language understanding, and large language model workloads.\n\nOur results show that soft error resilience is strongly dependent on the numerical format. While MXFP8 can exhibit substantial degradation under increasing bit error rates, MXFP6 and MXINT8 consistently provide significantly stronger resilience than conventional FP16, BF16, and FP8 formats while maintaining competitive error-free performance.\n\nWe further observe that numerical format has a stronger impact on resilience than model scale for the evaluated LLMs, and that component-level sensitivity becomes pronounced under vulnerable formats such as MXFP8. These findings demonstrate that numerical format selection is an important design dimension for jointly improving efficiency and reliability in quantized AI systems.",
-   "authors": [
-    "Jinghao Wen",
-    "Ruixuan Wang",
-    "Xianglong Yu",
-    "Xun Jiao"
-   ],
-   "published": "2026-12-19T19:19:17Z",
-   "relevance": 16.2,
-   "weight": 0.85,
-   "score": 64.8,
+   "score": 69.5,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -4976,7 +5109,7 @@
    "published": "2026-12-19T17:45:26Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.4,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5005,7 +5138,7 @@
    "published": "2026-12-19T15:17:26Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5032,7 +5165,7 @@
    "published": "2026-12-19T14:35:11Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5060,7 +5193,7 @@
    "published": "2026-12-19T14:32:06Z",
    "relevance": 28.6,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5090,35 +5223,7 @@
    "published": "2026-12-19T14:02:57Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 69.1,
-   "first_seen": "2026-12-22T14:11:35Z"
-  },
-  {
-   "id": "cc681477720180ca",
-   "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
-   "url": "https://arxiv.org/abs/2612.31856",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.CR",
-    "cs.CL",
-    "kv cache",
-    "quantized"
-   ],
-   "summary": "Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and values for reads whose attention error already meets the tolerance.\n\nOur method, KeyWi, stores signed coefficients along directions selected from prefill queries. It bounds rounding and omitted components separately to obtain logit-error intervals valid for any current query in real arithmetic.\n\nIn free generation on LongBench and RULER, KeyWi certifies more reads than the band-norm witness under the same quantizer and certificate. Both models restore substantially less data and finish sooner on average.\n\nMost answer scores remain close to the baseline, but both models score lower on common-word extraction at the longest RULER context. The execution gains and the quality loss illustrate what a tighter local certificate can accomplish and where answer quality must be measured separately.",
-   "authors": [
-    "Yubo Gao",
-    "Junyan Zhang",
-    "Hong Chen",
-    "Yujie Bai",
-    "et al."
-   ],
-   "published": "2026-12-19T02:41:41Z",
-   "relevance": 16.0,
-   "weight": 0.85,
-   "score": 63.8,
+   "score": 68.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5144,7 +5249,7 @@
    "published": "2026-12-19T01:57:36Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 69.3,
+   "score": 69.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5173,7 +5278,7 @@
    "published": "2026-12-19T00:43:38Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 69.3,
+   "score": 69.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5199,7 +5304,7 @@
    "published": "2026-12-18T22:35:49Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 69.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5225,7 +5330,7 @@
    "published": "2026-12-18T21:25:04Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5251,7 +5356,7 @@
    "published": "2026-12-18T21:11:46Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5279,7 +5384,7 @@
    "published": "2026-12-18T19:00:01Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -5308,7 +5413,7 @@
    "published": "2026-12-18T18:53:17Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.9,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5335,35 +5440,7 @@
    "published": "2026-12-18T18:20:50Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 65.3,
-   "first_seen": "2026-12-21T05:47:46Z"
-  },
-  {
-   "id": "aea7e3918bdbf1fa",
-   "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
-   "url": "https://arxiv.org/abs/2612.31117",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.AI",
-    "mixture-of-experts",
-    "quantization",
-    "language model"
-   ],
-   "summary": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must increasingly come from the algorithmic side: pushing out the Pareto frontier of accuracy, memory footprint, and throughput within the constraints of hardware already in the field.\n\nGiven the extensive work on post-training quantization, we choose it as the primary compression lever and treat it as a full inference-stack optimization problem, jointly optimizing accuracy, storage, and throughput rather than minimizing quantization error alone. We account for hardware features such as supported data formats, computational units, and the instruction set architecture, alongside structural constraints imposed by the runtime and compiler.\n\nBeyond the formats natively supported by the hardware, we treat the format design space itself -- element and scale datatypes, group size, and hierarchical scales -- as part of the optimization process, covering standardized block formats such as MXFP and NVFP as well as non-standard constructions. Algorithmically, we evaluate mixed-precision allocation and codebook-based quantization across dense and mixture-of-experts models from 4B to 35B parameters.\n\nWe share insights on what works well on paper and what actually improves the Pareto frontier for models deployed on edge silicon. We demonstrate our hardware-aware quantization methodology on a many-core edge accelerator with over a thousand RISC-V cores, achieving 38%, 67%, and 24% decode speedups over the llama.cpp K-quant of equal storage at 4.3x, 3.7x and 3.3x weight-memory reduction over BF16, within one point of its mean accuracy, on Qwen3.5-35B-A3B, Qwen3.5-4B, and Llama-3.1-8B respectively.",
-   "authors": [
-    "Muhammad Ahmad",
-    "Khurram Usman Mazher",
-    "Taimur Ahmad",
-    "Nouman Amir",
-    "et al."
-   ],
-   "published": "2026-12-18T16:39:06Z",
-   "relevance": 16.4,
-   "weight": 0.85,
-   "score": 64.7,
+   "score": 65.0,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5391,7 +5468,7 @@
    "published": "2026-12-18T16:31:32Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 69.1,
+   "score": 68.8,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5413,7 +5490,7 @@
    "published": "2026-12-18T14:38:59Z",
    "relevance": 21.8,
    "weight": 0.7,
-   "score": 66.1,
+   "score": 65.8,
    "first_seen": "2026-12-18T22:05:11Z"
   },
   {
@@ -5436,7 +5513,7 @@
    "published": "2026-12-18T14:15:00Z",
    "relevance": 51.4,
    "weight": 0.7,
-   "score": 66.1,
+   "score": 65.8,
    "first_seen": "2026-12-18T22:05:11Z"
   },
   {
@@ -5464,7 +5541,7 @@
    "published": "2026-12-18T11:06:14Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 66.2,
+   "score": 66.0,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5490,7 +5567,7 @@
    "published": "2026-12-18T10:31:15Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 69.0,
+   "score": 68.7,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5516,34 +5593,7 @@
    "published": "2026-12-18T09:01:51Z",
    "relevance": 39.8,
    "weight": 0.85,
-   "score": 69.0,
-   "first_seen": "2026-12-21T05:47:46Z"
-  },
-  {
-   "id": "c6030003de226095",
-   "title": "Self-testing all two-qubit Pauli observables from fully nonlocal correlations, with applications to randomness and entanglement certification",
-   "url": "https://arxiv.org/abs/2612.30208",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "qubit",
-    "entanglement",
-    "quantum"
-   ],
-   "summary": "Self-testing allows a user to certify the quantum state and measurements inside untrusted devices from the observed input--output statistics alone. Here we show that the fully nonlocal correlations of the Peres--Mermin square self-test all fifteen two-qubit Pauli observables in a bipartite Bell scenario.\n\nWe first give an alternative proof that the fully nonlocal correlations of the Peres--Mermin game self-test two maximally entangled qubit pairs together with the real Pauli observables. We then combine three Peres--Mermin squares, which share one context on each side, and show that the maximal violation of the three associated Bell inequalities also certifies every Pauli observable up to a single global complex conjugation.\n\nOur protocol requires only six and seven four-outcome measurements, relies solely on fully nonlocal correlations, and needs no additional measurement to align the two qubits. We then exploit this tomographically complete set of certified measurements in three applications.\n\nFirst, we self-test any extremal rank-one POVM on $\\mathbb{C}^4$ up to complex conjugation, and certify the maximal $4$ bits of local randomness from a pair of entangled ququarts. Second, we construct non-projective measurements that certify $\\log_2 52\\approx5.70$ bits of global randomness, well beyond the $4$ bits attainable with projective measurements.\n\nThird, we show that every entangled state of local dimension four, including states admitting a local hidden-variable model, can be certified device-independently in a quantum network, with substantially fewer measurement settings than previous protocols.",
-   "authors": [
-    "Barnik Bhaumik",
-    "Abhijith S",
-    "Anil Shaji",
-    "Debashis Saha"
-   ],
-   "published": "2026-12-18T07:23:51Z",
-   "relevance": 16.6,
-   "weight": 0.85,
-   "score": 65.0,
+   "score": 68.7,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5573,7 +5623,7 @@
    "published": "2026-12-18T01:24:24Z",
    "relevance": 34.0,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.6,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5593,7 +5643,7 @@
    "published": "2026-12-18T00:00:00Z",
    "relevance": 28.6,
    "weight": 1.0,
-   "score": 71.8,
+   "score": 71.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5623,7 +5673,7 @@
    "published": "2026-12-17T23:00:57Z",
    "relevance": 34.0,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.5,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5650,7 +5700,7 @@
    "published": "2026-12-17T19:38:38Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5680,7 +5730,7 @@
    "published": "2026-12-17T19:21:01Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -5708,7 +5758,7 @@
    "published": "2026-12-17T18:50:32Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5738,7 +5788,7 @@
    "published": "2026-12-17T18:45:24Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 66.5,
+   "score": 66.3,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5765,7 +5815,7 @@
    "published": "2026-12-17T18:12:57Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5791,7 +5841,7 @@
    "published": "2026-12-17T18:02:36Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5819,7 +5869,7 @@
    "published": "2026-12-17T17:56:37Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5849,7 +5899,7 @@
    "published": "2026-12-17T17:24:57Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5875,31 +5925,8 @@
    "published": "2026-12-17T16:13:45Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.4,
    "first_seen": "2026-12-18T05:30:19Z"
-  },
-  {
-   "id": "d3966ff32c7f6903",
-   "title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
-   "url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board",
-   "source": "The Quantum Insider",
-   "also_in": [],
-   "type": "blog",
-   "domain": "quantum",
-   "tags": [
-    "quantum error correction",
-    "quantum algorithms",
-    "qubits",
-    "quantum computing",
-    "quantum"
-   ],
-   "summary": "Insider Brief\n\nQuSecure has appointed MIT mathematician Peter Shor, known for Shor’s algorithm, to its newly formed Scientific Advisory Board.\n\nShor will advise the company on developments in quantum computing and cryptanalysis, including quantum error correction, fault tolerance and advances that could affect the resources needed to break current cryptography.\n\nThe appointment comes as the NSA calls for an accelerated transition to post-quantum cryptography, with CNSA 2.0 requirements for new National Security Systems acquisitions taking effect on January 1, 2027.\n\nPRESS RELEASE — QuSecure , Inc., the leader in full-stack crypto-agility and post-quantum cryptography (PQC) trusted by government agencies and global Fortune 500 companies, today announced that Dr. Peter Shor has joined its newly formed Scientific Advisory Board, making QuSecure the first and only PQC company Shor advises. With his namesake algorithm (Shor’s algorithm), the MIT mathematician first showed in 1994 that quantum computers would be capable of threatening the public-key encryption responsible for protecting most the world’s connected data.\n\nShor joins QuSecure at a turning point for the field he helped pioneer. On Dec. 2, the National Security Agency (NSA) told owners, operators and vendors of National Security Systems (NSS) to immediately accelerate their move to PQC , citing new cryptographic discoveries that frontier AI companies had disclosed to the U.S. government. Three days later, Anthropic and OpenAI said in a joint statement they will migrate their own systems to PQC in the first half of 2027, with critical systems finishing sooner.\n\nIn about two weeks, the rules change for agencies buying NSS and the vendors who supply them. Starting Jan. 1, 2027, all new NSS acquisitions must comply with the NSA’s Commercial National Security Algorithm Suite 2.0 (CNSA 2.0) , which QuSecure ’s PQC solution QuProtect R3 supports today.",
-   "authors": [],
-   "published": "2026-12-17T14:21:47Z",
-   "relevance": 17.4,
-   "weight": 0.7,
-   "score": 63.9,
-   "first_seen": "2026-12-17T22:10:03Z"
   },
   {
    "id": "9c4decd9f706a769",
@@ -5928,7 +5955,7 @@
    "published": "2026-12-17T13:58:43Z",
    "relevance": 32.8,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.4,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5953,7 +5980,7 @@
    "published": "2026-12-17T13:58:30Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 65.3,
+   "score": 65.1,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -5983,7 +6010,7 @@
    "published": "2026-12-17T13:18:19Z",
    "relevance": 35.8,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.4,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6010,7 +6037,7 @@
    "published": "2026-12-17T12:46:41Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.4,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6033,7 +6060,7 @@
    "published": "2026-12-17T11:56:50Z",
    "relevance": 27.8,
    "weight": 0.7,
-   "score": 65.6,
+   "score": 65.4,
    "first_seen": "2026-12-17T13:16:11Z"
   },
   {
@@ -6061,7 +6088,7 @@
    "published": "2026-12-17T10:44:20Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.4,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6082,7 +6109,7 @@
    "published": "2026-12-17T10:21:20Z",
    "relevance": 18.6,
    "weight": 0.7,
-   "score": 65.5,
+   "score": 65.4,
    "first_seen": "2026-12-17T13:16:11Z"
   },
   {
@@ -6108,7 +6135,7 @@
    "published": "2026-12-17T10:17:04Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.3,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6133,7 +6160,7 @@
    "published": "2026-12-17T09:33:39Z",
    "relevance": 24.2,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.3,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6156,7 +6183,7 @@
    "published": "2026-12-17T08:56:10Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.3,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -6185,7 +6212,7 @@
    "published": "2026-12-17T06:03:48Z",
    "relevance": 32.0,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 68.3,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6208,7 +6235,7 @@
    "published": "2026-12-17T01:08:00Z",
    "relevance": 24.0,
    "weight": 0.7,
-   "score": 65.4,
+   "score": 65.2,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6236,7 +6263,7 @@
    "published": "2026-12-17T00:25:08Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 68.4,
+   "score": 68.2,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6264,7 +6291,7 @@
    "published": "2026-12-16T23:47:58Z",
    "relevance": 38.6,
    "weight": 0.85,
-   "score": 68.4,
+   "score": 68.2,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6288,7 +6315,7 @@
    "published": "2026-12-16T23:15:06Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6318,7 +6345,7 @@
    "published": "2026-12-16T18:58:22Z",
    "relevance": 20.4,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.2,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6346,7 +6373,7 @@
    "published": "2026-12-16T17:14:26Z",
    "relevance": 23.0,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.1,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6374,7 +6401,7 @@
    "published": "2026-12-16T16:59:02Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.1,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6402,7 +6429,7 @@
    "published": "2026-12-16T16:54:08Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.1,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6431,7 +6458,7 @@
    "published": "2026-12-16T16:47:52Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.1,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -6460,7 +6487,7 @@
    "published": "2026-12-16T16:23:04Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6487,7 +6514,7 @@
    "published": "2026-12-16T15:07:05Z",
    "relevance": 32.0,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.1,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6511,7 +6538,7 @@
    "published": "2026-12-16T14:50:16Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 66.6,
+   "score": 66.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6537,7 +6564,7 @@
    "published": "2026-12-16T14:29:26Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.5,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6567,7 +6594,7 @@
    "published": "2026-12-16T14:22:35Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 68.3,
+   "score": 68.1,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6592,7 +6619,7 @@
    "published": "2026-12-16T13:29:37Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.1,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6615,7 +6642,7 @@
    "published": "2026-12-16T13:19:28Z",
    "relevance": 57.0,
    "weight": 0.7,
-   "score": 65.2,
+   "score": 65.1,
    "first_seen": "2026-12-16T21:09:01Z"
   },
   {
@@ -6638,7 +6665,7 @@
    "published": "2026-12-16T13:14:07Z",
    "relevance": 29.0,
    "weight": 0.7,
-   "score": 65.2,
+   "score": 65.1,
    "first_seen": "2026-12-16T21:09:01Z"
   },
   {
@@ -6660,7 +6687,7 @@
    "published": "2026-12-16T13:05:00Z",
    "relevance": 20.0,
    "weight": 0.7,
-   "score": 65.2,
+   "score": 65.1,
    "first_seen": "2026-12-16T21:09:01Z"
   },
   {
@@ -6686,7 +6713,7 @@
    "published": "2026-12-16T09:47:58Z",
    "relevance": 26.6,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6709,7 +6736,7 @@
    "published": "2026-12-16T09:46:36Z",
    "relevance": 18.8,
    "weight": 0.7,
-   "score": 65.2,
+   "score": 65.0,
    "first_seen": "2026-12-16T21:09:01Z"
   },
   {
@@ -6738,7 +6765,7 @@
    "published": "2026-12-16T09:40:05Z",
    "relevance": 27.0,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6768,7 +6795,7 @@
    "published": "2026-12-16T08:47:27Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6787,7 +6814,7 @@
    "published": "2026-12-16T07:44:31Z",
    "relevance": 19.2,
    "weight": 1.0,
-   "score": 76.2,
+   "score": 76.0,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -6816,7 +6843,7 @@
    "published": "2026-12-16T07:15:47Z",
    "relevance": 24.8,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6839,7 +6866,7 @@
    "published": "2026-12-16T06:42:56Z",
    "relevance": 19.2,
    "weight": 0.75,
-   "score": 71.2,
+   "score": 71.0,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -6865,7 +6892,7 @@
    "published": "2026-12-16T05:15:54Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6890,7 +6917,7 @@
    "published": "2026-12-16T03:04:06Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6917,7 +6944,7 @@
    "published": "2026-12-16T00:36:30Z",
    "relevance": 17.4,
    "weight": 0.9,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -6937,27 +6964,8 @@
    "published": "2026-12-16T00:00:00Z",
    "relevance": 23.4,
    "weight": 1.0,
-   "score": 71.1,
+   "score": 70.9,
    "first_seen": "2026-12-16T21:09:01Z"
-  },
-  {
-   "id": "ef4a7b41035e3f12",
-   "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
-   "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
-   "source": "vLLM Blog",
-   "also_in": [],
-   "type": "blog",
-   "domain": "ai",
-   "tags": [
-    "vllm"
-   ],
-   "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.\n\nMulti-turn agentic workloads like AgentX are fundamentally a total-cost-of-ownership (TCO) challenge. Coding agents replay 100K+ token histories across dozens of tool-use turns while expecting fast token streaming once generation begins. Serving cost per token comes down to one ratio: usable tokens produced per GPU-hour divided by chip-hour cost .\n\nOn a 2.8T hybrid model like Kimi K3.1 Pro , every active session couples sparse-attention KV pages, linear recurrent checkpoints, and speculative-drafter sliding-window KV. Our Day-0 Kimi K3.1 Pro release established single-node MI355X support, but coupling prefill and decode on one 8-GPU node forces both phases to share a single parallelism layout and HBM pool—stranding compute at low concurrency and exhausting KV capacity under heavy multi-turn load.\n\nMoving to multi-node Disaggregated Inference (DI) in vLLM unlocks four system-level TCO levers on AMD Instinct™ MI355X ( 288 GB HBM3E ): (1) right-sizing prefill-to-decode GPU ratios and parallelism per regime, (2) offloading evicted KV history to ~1.8 TB/node host DRAM instead of burning GPU-hours on recomputation, (3) pairing TP-collective-free prefill EP8 with deep HBM KV pools, and (4) matching narrow-batch and wide-batch decode to specialized FlyDSL kernels.\n\nThroughout this post, x P y D denotes x prefill and y decode 8-GPU nodes at client concurrency c N , and P90 Interactivity ( 1 / p90 ITL ) measures post-first-token generation speed per user. Figure 1 and Table 1 compare all five MI355X multi-node DI recipes against Single-Node MI355X (linearly interpolated between adjacent interactivity points) and our Day-0 Single-Node baseline on SemiAnalysis InferenceX .",
-   "authors": [],
-   "published": "2026-12-16T00:00:00Z",
-   "relevance": 15.6,
-   "weight": 1.0,
-   "score": 64.4,
-   "first_seen": "2026-12-25T13:57:20Z"
   },
   {
    "id": "cf6d7a25d4f65299",
@@ -6986,7 +6994,7 @@
    "published": "2026-12-15T22:33:56Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 67.9,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -7010,7 +7018,7 @@
    "published": "2026-12-15T21:32:31Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 67.9,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -7036,7 +7044,7 @@
    "published": "2026-12-15T18:44:36Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 65.2,
+   "score": 65.1,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7063,7 +7071,7 @@
    "published": "2026-12-15T18:09:06Z",
    "relevance": 46.8,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.9,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7089,7 +7097,7 @@
    "published": "2026-12-15T16:30:56Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.9,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -7117,7 +7125,7 @@
    "published": "2026-12-15T16:30:27Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 65.8,
+   "score": 65.7,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7147,31 +7155,8 @@
    "published": "2026-12-15T14:34:52Z",
    "relevance": 24.8,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.9,
    "first_seen": "2026-12-16T08:39:17Z"
-  },
-  {
-   "id": "ad5025652a92759a",
-   "title": "Quantinuum Invests $40 Million in Monarch Quantum",
-   "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum",
-   "source": "The Quantum Insider",
-   "also_in": [],
-   "type": "blog",
-   "domain": "quantum",
-   "tags": [
-    "fault-tolerant",
-    "quantum hardware",
-    "trapped-ion",
-    "quantum computing",
-    "quantum"
-   ],
-   "summary": "Insider Brief\n\nMonarch Quantum has secured $40 million in convertible note financing from Quantinuum , with an option for an additional $20 million to support its growth.\n\nThe financing brings Monarch Quantum ‘s total growth capital to $95 million, potentially reaching $115 million, and expands its strategic partnership with Quantinuum .\n\nMonarch Quantum plans to use the funding to scale production of its Quantum Light Engines, integrated photonics systems designed for quantum computing, sensing and networking.\n\nPRESS RELEASE — Monarch Quantum , Inc., a U.S.-based quantum photonics company that develops and manufactures integrated photonics systems for quantum computing, quantum sensing and quantum networking, today announced $40 million in convertible note financing from Quantinuum (NASDAQ: QNT ), a leading full-stack quantum computing company, with an option for an additional $20 million to support further market acceleration.\n\nThe financing brings Monarch Quantum ‘s total growth capital to $95 million, with the potential to reach $115 million, and expands the companies’ strategic partnership to strengthen the U.S. photonics supply chain for fault-tolerant quantum computing.\n\nMonarch Quantum ‘s $95 million in growth capital combines the $55 million growth round the company announced in March 2026, led by Serendipity Capital with participation from 55 North and Global Innovation Labs, and the new $40 million convertible note financing from Quantinuum . An additional $20 million financing option could increase Monarch Quantum’s total growth capital to $115 million. These figures reflect equity and convertible note financing and exclude customer contracts. The announcement comes less than a year after Monarch Quantum’s public launch on Jan. 6, 2026.",
-   "authors": [],
-   "published": "2026-12-15T13:26:14Z",
-   "relevance": 25.4,
-   "weight": 0.7,
-   "score": 65.0,
-   "first_seen": "2026-12-15T14:00:53Z"
   },
   {
    "id": "43fdfbced84f1d2e",
@@ -7197,7 +7182,7 @@
    "published": "2026-12-15T12:34:17Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7221,7 +7206,7 @@
    "published": "2026-12-15T11:43:31Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7251,7 +7236,7 @@
    "published": "2026-12-15T11:26:50Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7275,7 +7260,7 @@
    "published": "2026-12-15T09:44:39Z",
    "relevance": 21.8,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7300,7 +7285,7 @@
    "published": "2026-12-15T08:35:54Z",
    "relevance": 28.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7328,7 +7313,7 @@
    "published": "2026-12-15T08:33:57Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7357,7 +7342,7 @@
    "published": "2026-12-15T05:23:52Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7386,7 +7371,7 @@
    "published": "2026-12-15T04:15:28Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7406,7 +7391,7 @@
    "published": "2026-12-15T00:00:00Z",
    "relevance": 18.6,
    "weight": 1.0,
-   "score": 70.8,
+   "score": 70.7,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -7429,7 +7414,7 @@
    "published": "2026-12-14T21:53:53Z",
    "relevance": 18.6,
    "weight": 0.7,
-   "score": 69.8,
+   "score": 69.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7458,7 +7443,7 @@
    "published": "2026-12-14T18:57:31Z",
    "relevance": 31.0,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7488,7 +7473,7 @@
    "published": "2026-12-14T17:14:39Z",
    "relevance": 50.0,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7518,7 +7503,7 @@
    "published": "2026-12-14T16:59:20Z",
    "relevance": 57.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7547,7 +7532,7 @@
    "published": "2026-12-14T16:37:00Z",
    "relevance": 46.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7577,7 +7562,7 @@
    "published": "2026-12-14T15:43:22Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7607,7 +7592,7 @@
    "published": "2026-12-14T15:40:25Z",
    "relevance": 25.2,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7635,7 +7620,7 @@
    "published": "2026-12-14T14:16:48Z",
    "relevance": 31.0,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7660,7 +7645,7 @@
    "published": "2026-12-14T13:57:42Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7690,7 +7675,7 @@
    "published": "2026-12-14T13:44:21Z",
    "relevance": 39.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7716,7 +7701,7 @@
    "published": "2026-12-14T13:41:10Z",
    "relevance": 22.2,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7796,7 +7781,7 @@
    "published": "2026-12-14T11:19:55Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7822,7 +7807,7 @@
    "published": "2026-12-14T10:02:52Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7847,7 +7832,7 @@
    "published": "2026-12-14T09:42:27Z",
    "relevance": 23.4,
    "weight": 0.9,
-   "score": 68.7,
+   "score": 68.6,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7874,7 +7859,7 @@
    "published": "2026-12-14T09:24:43Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7902,7 +7887,7 @@
    "published": "2026-12-14T06:38:15Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7931,7 +7916,7 @@
    "published": "2026-12-14T05:48:57Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7959,7 +7944,7 @@
    "published": "2026-12-14T05:00:43Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -7979,7 +7964,7 @@
    "published": "2026-12-14T00:00:00Z",
    "relevance": 21.6,
    "weight": 1.0,
-   "score": 70.7,
+   "score": 70.6,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -7999,7 +7984,7 @@
    "published": "2026-12-14T00:00:00Z",
    "relevance": 25.6,
    "weight": 1.0,
-   "score": 70.7,
+   "score": 70.6,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -8024,7 +8009,7 @@
    "published": "2026-12-13T13:21:10Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 66.5,
+   "score": 66.4,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -8052,7 +8037,7 @@
    "published": "2026-12-13T08:46:07Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -8082,7 +8067,7 @@
    "published": "2026-12-13T07:23:08Z",
    "relevance": 26.0,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -8159,7 +8144,7 @@
    "published": "2026-12-12T17:23:43Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-15T14:00:53Z"
   },
   {
@@ -8208,7 +8193,7 @@
    "published": "2026-12-12T12:21:28Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-13T04:33:38Z"
   },
   {
@@ -8285,7 +8270,7 @@
    "published": "2026-12-12T00:00:00Z",
    "relevance": 31.0,
    "weight": 1.0,
-   "score": 70.4,
+   "score": 70.3,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -8312,7 +8297,7 @@
    "published": "2026-12-11T17:26:45Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -8339,7 +8324,7 @@
    "published": "2026-12-11T15:36:53Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -8365,7 +8350,7 @@
    "published": "2026-12-11T15:07:06Z",
    "relevance": 27.4,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -8389,7 +8374,7 @@
    "published": "2026-12-11T14:54:18Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -8415,7 +8400,7 @@
    "published": "2026-12-11T14:34:17Z",
    "relevance": 23.4,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -9005,7 +8990,7 @@
    "published": "2026-12-10T16:52:27Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 66.2,
+   "score": 66.1,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9035,7 +9020,7 @@
    "published": "2026-12-10T16:11:56Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9062,7 +9047,7 @@
    "published": "2026-12-10T16:03:00Z",
    "relevance": 41.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9092,7 +9077,7 @@
    "published": "2026-12-10T14:35:54Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9122,7 +9107,7 @@
    "published": "2026-12-10T13:07:15Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9152,7 +9137,7 @@
    "published": "2026-12-10T12:42:34Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9178,7 +9163,7 @@
    "published": "2026-12-10T11:42:53Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9208,7 +9193,7 @@
    "published": "2026-12-10T11:04:05Z",
    "relevance": 37.2,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9234,7 +9219,7 @@
    "published": "2026-12-10T10:57:25Z",
    "relevance": 24.2,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9260,7 +9245,7 @@
    "published": "2026-12-10T10:08:13Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9289,7 +9274,7 @@
    "published": "2026-12-10T09:19:58Z",
    "relevance": 32.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9313,7 +9298,7 @@
    "published": "2026-12-10T09:12:16Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9342,7 +9327,7 @@
    "published": "2026-12-10T07:06:27Z",
    "relevance": 33.4,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9372,7 +9357,7 @@
    "published": "2026-12-10T06:26:35Z",
    "relevance": 26.6,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9398,7 +9383,7 @@
    "published": "2026-12-10T04:36:13Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9426,7 +9411,7 @@
    "published": "2026-12-10T04:13:41Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-11T15:15:21Z"
   },
   {
@@ -9998,7 +9983,7 @@
    "published": "2026-12-08T14:26:19Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10028,7 +10013,7 @@
    "published": "2026-12-08T11:47:30Z",
    "relevance": 42.8,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-10T03:12:24Z"
   },
   {
@@ -10056,7 +10041,7 @@
    "published": "2026-12-08T11:40:47Z",
    "relevance": 29.4,
    "weight": 0.9,
-   "score": 68.2,
+   "score": 68.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10085,7 +10070,7 @@
    "published": "2026-12-08T11:18:05Z",
    "relevance": 31.0,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10108,7 +10093,7 @@
    "published": "2026-12-08T11:07:57Z",
    "relevance": 28.8,
    "weight": 1.0,
-   "score": 75.2,
+   "score": 75.1,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -10137,7 +10122,7 @@
    "published": "2026-12-08T11:03:15Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10163,7 +10148,7 @@
    "published": "2026-12-08T06:06:13Z",
    "relevance": 28.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10189,7 +10174,7 @@
    "published": "2026-12-08T04:58:07Z",
    "relevance": 37.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10218,7 +10203,7 @@
    "published": "2026-12-08T04:48:16Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10243,7 +10228,7 @@
    "published": "2026-12-08T04:40:17Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -10272,7 +10257,7 @@
    "published": "2026-12-08T03:55:40Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-09T11:33:51Z"
   },
   {
@@ -11411,7 +11396,7 @@
    "published": "2026-12-04T02:23:58Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-07T08:23:22Z"
   },
   {
@@ -11431,7 +11416,7 @@
    "published": "2026-12-04T00:00:00Z",
    "relevance": 18.6,
    "weight": 1.0,
-   "score": 70.1,
+   "score": 70.0,
    "first_seen": "2026-12-04T08:05:05Z"
   },
   {
@@ -11456,7 +11441,7 @@
    "published": "2026-12-03T21:24:58Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-07T08:23:22Z"
   },
   {
@@ -11486,7 +11471,7 @@
    "published": "2026-12-03T18:47:42Z",
    "relevance": 18.8,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-04T08:05:05Z"
   },
   {
