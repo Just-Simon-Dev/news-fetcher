@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T19:56:29Z",
+  "generated_at": "2027-01-02T06:33:24Z",
   "sample": false,
   "total": 600,
-  "new_this_run": 11,
+  "new_this_run": 4,
   "domains": {
    "math": "Mathematics (Algebra)",
    "quantum": "Quantum Computing",
@@ -11,8 +11,8 @@
   },
   "counts": {
    "math": 27,
-   "quantum": 196,
-   "ai": 377
+   "quantum": 194,
+   "ai": 379
   },
   "sources": {
    "arXiv math.AC": "ok (30)",
@@ -22,29 +22,49 @@
    "arXiv math.RT": "ok (30)",
    "arXiv quant-ph": "ok (25)",
    "arXiv cs.CL/LG/AI": "ok (66)",
-   "Shtetl-Optimized": "ok (10)",
-   "SageMath Releases": "ok (10)",
-   "vLLM Blog": "ok (40)",
-   "Terence Tao": "ok (10)",
    "Quanta Magazine": "ok (0)",
+   "vLLM Releases": "ok (10)",
+   "Google Quantum AI": "ok (2)",
+   "Macaulay2 Releases": "ok (10)",
+   "Ahead of AI": "ok (18)",
+   "Lil'Log": "ok (40)",
+   "Hugging Face Blog": "ok (4)",
+   "SageMath Releases": "ok (10)",
+   "Shtetl-Optimized": "ok (10)",
+   "vLLM Blog": "ok (40)",
    "PennyLane Releases": "ok (10)",
-   "Qiskit Releases": "ok (10)",
+   "The Quantum Insider": "ok (8)",
    "Cirq Releases": "ok (10)",
+   "Terence Tao": "ok (10)",
    "SGLang Releases": "ok (10)",
+   "Qiskit Releases": "ok (10)",
    "FlashAttention Releases": "ok (10)",
    "GAP Releases": "ok (10)",
    "Mamba Releases": "ok (10)",
-   "Macaulay2 Releases": "ok (10)",
-   "The Quantum Insider": "ok (8)",
-   "Transformers Releases": "ok (10)",
-   "vLLM Releases": "ok (10)",
-   "Google Quantum AI": "ok (2)",
-   "Ahead of AI": "ok (18)",
-   "Lil'Log": "ok (40)",
-   "Hugging Face Blog": "ok (4)"
+   "Transformers Releases": "ok (10)"
   }
  },
  "items": [
+  {
+   "id": "83307abb14b368f8",
+   "title": "My AI Predictions for 2027",
+   "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+   "source": "Ahead of AI",
+   "also_in": [],
+   "type": "blog",
+   "domain": "ai",
+   "tags": [
+    "transformers",
+    "llms"
+   ],
+   "summary": "Happy New Year!\n\nMy annual State of LLMs 2026 article got a bit out of hand this time. I ended up with 12,000 words and 48 figures, and I could probably spend several hours talking about all the technical developments from last year.\n\nSo, for this 20-minute episode, I thought it would be more fun to focus on the predictions.\n\nI spend the first few minutes grading my 5 predictions for 2026 (I was fairly generous with the partial credit) and the remainder of the episode on my 5 predictions for 2027.\n\nThese range from fairly specific predictions about LLM architectures and the open-weight gap to some more speculative ones about software development, robotics, and AI fatigue.\n\nResources mentioned in this episode\n\nThe State of LLMs 2026 (full article)",
+   "authors": [],
+   "published": "2027-01-02T05:12:57Z",
+   "relevance": 5.4,
+   "weight": 0.85,
+   "score": 61.6,
+   "first_seen": "2027-01-02T06:33:24Z"
+  },
   {
    "id": "a78e6bb3475c4a39",
    "title": "Activation of Network Steering for Two Qubits",
@@ -68,7 +88,7 @@
    "published": "2026-12-31T18:54:03Z",
    "relevance": 11.4,
    "weight": 0.85,
-   "score": 71.8,
+   "score": 69.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -93,7 +113,7 @@
    "published": "2026-12-31T18:50:20Z",
    "relevance": 12.0,
    "weight": 0.85,
-   "score": 73.4,
+   "score": 71.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -122,7 +142,7 @@
    "published": "2026-12-31T18:44:49Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 78.4,
+   "score": 76.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -148,7 +168,7 @@
    "published": "2026-12-31T18:32:32Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 80.0,
+   "score": 77.6,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -175,7 +195,7 @@
    "published": "2026-12-31T18:28:11Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 86.1,
+   "score": 83.7,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -202,7 +222,7 @@
    "published": "2026-12-31T18:18:27Z",
    "relevance": 10.4,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 66.5,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -228,7 +248,7 @@
    "published": "2026-12-31T18:15:46Z",
    "relevance": 12.8,
    "weight": 0.9,
-   "score": 76.5,
+   "score": 74.1,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -255,7 +275,7 @@
    "published": "2026-12-31T18:02:23Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 89.9,
+   "score": 87.5,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -284,7 +304,7 @@
    "published": "2026-12-31T17:52:12Z",
    "relevance": 11.0,
    "weight": 0.85,
-   "score": 70.4,
+   "score": 68.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -313,7 +333,7 @@
    "published": "2026-12-31T17:30:56Z",
    "relevance": 34.0,
    "weight": 0.85,
-   "score": 89.8,
+   "score": 87.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -337,7 +357,7 @@
    "published": "2026-12-31T17:28:38Z",
    "relevance": 8.8,
    "weight": 0.9,
-   "score": 65.2,
+   "score": 62.8,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -366,7 +386,7 @@
    "published": "2026-12-31T17:18:35Z",
    "relevance": 11.8,
    "weight": 0.85,
-   "score": 72.5,
+   "score": 70.1,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -391,7 +411,7 @@
    "published": "2026-12-31T16:58:18Z",
    "relevance": 13.4,
    "weight": 0.85,
-   "score": 76.9,
+   "score": 74.5,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -420,7 +440,7 @@
    "published": "2026-12-31T16:51:37Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 89.6,
+   "score": 87.3,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -447,7 +467,7 @@
    "published": "2026-12-31T16:43:17Z",
    "relevance": 9.8,
    "weight": 0.85,
-   "score": 66.8,
+   "score": 64.5,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -476,7 +496,7 @@
    "published": "2026-12-31T16:40:22Z",
    "relevance": 10.2,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 65.6,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -503,7 +523,7 @@
    "published": "2026-12-31T16:36:30Z",
    "relevance": 12.2,
    "weight": 0.85,
-   "score": 73.5,
+   "score": 71.1,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -528,7 +548,7 @@
    "published": "2026-12-31T16:24:28Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 85.6,
+   "score": 83.3,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -556,7 +576,7 @@
    "published": "2026-12-31T16:22:22Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 89.5,
+   "score": 87.2,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -585,7 +605,7 @@
    "published": "2026-12-31T16:22:09Z",
    "relevance": 28.6,
    "weight": 0.85,
-   "score": 89.5,
+   "score": 87.2,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -611,7 +631,7 @@
    "published": "2026-12-31T15:57:18Z",
    "relevance": 13.6,
    "weight": 0.85,
-   "score": 77.2,
+   "score": 74.8,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -638,7 +658,7 @@
    "published": "2026-12-31T15:43:44Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 85.5,
+   "score": 83.1,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -666,7 +686,7 @@
    "published": "2026-12-31T15:42:28Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 89.4,
+   "score": 87.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -690,7 +710,7 @@
    "published": "2026-12-31T15:16:37Z",
    "relevance": 21.4,
    "weight": 0.9,
-   "score": 90.3,
+   "score": 87.9,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -717,7 +737,7 @@
    "published": "2026-12-31T14:22:23Z",
    "relevance": 35.8,
    "weight": 0.85,
-   "score": 89.0,
+   "score": 86.7,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -743,7 +763,7 @@
    "published": "2026-12-31T14:19:39Z",
    "relevance": 11.4,
    "weight": 0.85,
-   "score": 70.7,
+   "score": 68.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -770,7 +790,7 @@
    "published": "2026-12-31T14:11:04Z",
    "relevance": 10.8,
    "weight": 0.85,
-   "score": 69.0,
+   "score": 66.7,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -798,7 +818,7 @@
    "published": "2026-12-31T12:43:18Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 88.7,
+   "score": 86.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -822,7 +842,7 @@
    "published": "2026-12-31T12:31:44Z",
    "relevance": 10.4,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 65.3,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -846,7 +866,7 @@
    "published": "2026-12-31T12:11:02Z",
    "relevance": 9.6,
    "weight": 0.85,
-   "score": 65.2,
+   "score": 63.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -866,7 +886,7 @@
    "published": "2026-12-31T12:06:14Z",
    "relevance": 10.6,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 65.7,
    "first_seen": "2026-12-31T19:55:29Z"
   },
   {
@@ -893,7 +913,7 @@
    "published": "2026-12-31T12:01:56Z",
    "relevance": 15.4,
    "weight": 0.85,
-   "score": 81.3,
+   "score": 79.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -921,7 +941,7 @@
    "published": "2026-12-31T11:44:52Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 87.3,
+   "score": 85.1,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -947,7 +967,7 @@
    "published": "2026-12-31T11:44:10Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 88.4,
+   "score": 86.2,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -971,7 +991,7 @@
    "published": "2026-12-31T11:29:10Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 74.5,
+   "score": 72.3,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1001,7 +1021,7 @@
    "published": "2026-12-31T10:52:44Z",
    "relevance": 11.4,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 67.7,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1026,7 +1046,7 @@
    "published": "2026-12-31T10:49:32Z",
    "relevance": 10.2,
    "weight": 0.9,
-   "score": 67.6,
+   "score": 65.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1053,7 +1073,7 @@
    "published": "2026-12-31T10:44:53Z",
    "relevance": 11.0,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 66.6,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1076,7 +1096,7 @@
    "published": "2026-12-31T10:01:14Z",
    "relevance": 26.6,
    "weight": 0.7,
-   "score": 85.1,
+   "score": 82.9,
    "first_seen": "2026-12-31T19:55:29Z"
   },
   {
@@ -1105,7 +1125,7 @@
    "published": "2026-12-31T09:08:20Z",
    "relevance": 26.4,
    "weight": 0.85,
-   "score": 87.9,
+   "score": 85.7,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1132,7 +1152,7 @@
    "published": "2026-12-31T08:36:04Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 73.9,
+   "score": 71.7,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1162,7 +1182,7 @@
    "published": "2026-12-31T08:07:32Z",
    "relevance": 15.0,
    "weight": 0.85,
-   "score": 79.3,
+   "score": 77.2,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1189,7 +1209,7 @@
    "published": "2026-12-31T07:53:04Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 87.6,
+   "score": 85.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1216,7 +1236,7 @@
    "published": "2026-12-31T07:47:53Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 87.6,
+   "score": 85.4,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1245,7 +1265,7 @@
    "published": "2026-12-31T07:22:56Z",
    "relevance": 13.2,
    "weight": 0.85,
-   "score": 74.2,
+   "score": 72.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1274,7 +1294,7 @@
    "published": "2026-12-31T07:12:05Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 87.5,
+   "score": 85.3,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1302,7 +1322,7 @@
    "published": "2026-12-31T06:13:56Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 81.7,
+   "score": 79.6,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1329,7 +1349,7 @@
    "published": "2026-12-31T05:14:45Z",
    "relevance": 9.6,
    "weight": 0.85,
-   "score": 63.7,
+   "score": 61.6,
    "first_seen": "2027-01-01T19:56:29Z"
   },
   {
@@ -1358,7 +1378,7 @@
    "published": "2026-12-31T05:12:24Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 87.0,
+   "score": 84.9,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1381,7 +1401,7 @@
    "published": "2026-12-31T04:54:57Z",
    "relevance": 9.6,
    "weight": 0.85,
-   "score": 63.6,
+   "score": 61.6,
    "first_seen": "2027-01-01T19:56:29Z"
   },
   {
@@ -1410,7 +1430,7 @@
    "published": "2026-12-31T04:32:49Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 86.9,
+   "score": 84.8,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1434,7 +1454,7 @@
    "published": "2026-12-31T03:48:04Z",
    "relevance": 12.0,
    "weight": 0.9,
-   "score": 71.1,
+   "score": 69.0,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1464,7 +1484,7 @@
    "published": "2026-12-31T02:32:17Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 74.8,
+   "score": 72.8,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1493,7 +1513,7 @@
    "published": "2026-12-30T23:47:23Z",
    "relevance": 14.0,
    "weight": 0.85,
-   "score": 74.8,
+   "score": 72.8,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1523,7 +1543,7 @@
    "published": "2026-12-30T19:08:12Z",
    "relevance": 22.2,
    "weight": 0.85,
-   "score": 85.0,
+   "score": 83.2,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1548,7 +1568,7 @@
    "published": "2026-12-30T18:49:58Z",
    "relevance": 11.4,
    "weight": 0.85,
-   "score": 66.7,
+   "score": 64.8,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1575,7 +1595,7 @@
    "published": "2026-12-30T18:40:38Z",
    "relevance": 12.8,
    "weight": 0.85,
-   "score": 70.5,
+   "score": 68.6,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1602,7 +1622,7 @@
    "published": "2026-12-30T18:19:56Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 84.9,
+   "score": 83.0,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1626,7 +1646,7 @@
    "published": "2026-12-30T18:02:41Z",
    "relevance": 12.2,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 66.9,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1655,7 +1675,7 @@
    "published": "2026-12-30T17:57:22Z",
    "relevance": 17.2,
    "weight": 0.9,
-   "score": 83.6,
+   "score": 81.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1680,7 +1700,7 @@
    "published": "2026-12-30T17:54:58Z",
    "relevance": 11.8,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 65.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1707,7 +1727,7 @@
    "published": "2026-12-30T17:47:58Z",
    "relevance": 11.6,
    "weight": 0.85,
-   "score": 67.0,
+   "score": 65.2,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1733,7 +1753,7 @@
    "published": "2026-12-30T17:43:57Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 84.8,
+   "score": 82.9,
    "first_seen": "2027-01-01T07:03:05Z"
   },
   {
@@ -1758,7 +1778,7 @@
    "published": "2026-12-30T16:53:06Z",
    "relevance": 11.6,
    "weight": 0.85,
-   "score": 66.8,
+   "score": 65.0,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1787,7 +1807,7 @@
    "published": "2026-12-30T16:48:42Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 82.9,
+   "score": 81.1,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1813,7 +1833,7 @@
    "published": "2026-12-30T16:30:10Z",
    "relevance": 13.0,
    "weight": 0.9,
-   "score": 71.7,
+   "score": 69.8,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1842,7 +1862,7 @@
    "published": "2026-12-30T16:09:42Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 84.5,
+   "score": 82.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1868,7 +1888,7 @@
    "published": "2026-12-30T16:02:18Z",
    "relevance": 18.8,
    "weight": 0.85,
-   "score": 84.5,
+   "score": 82.6,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1895,7 +1915,7 @@
    "published": "2026-12-30T15:57:52Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 70.6,
+   "score": 68.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1921,7 +1941,7 @@
    "published": "2026-12-30T15:40:13Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 84.4,
+   "score": 82.6,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1947,7 +1967,7 @@
    "published": "2026-12-30T15:09:45Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 79.3,
+   "score": 77.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -1975,7 +1995,7 @@
    "published": "2026-12-30T14:53:54Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 84.3,
+   "score": 82.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2004,7 +2024,7 @@
    "published": "2026-12-30T14:48:27Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 70.4,
+   "score": 68.6,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2029,7 +2049,7 @@
    "published": "2026-12-30T14:22:14Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 70.3,
+   "score": 68.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2053,7 +2073,7 @@
    "published": "2026-12-30T14:04:51Z",
    "relevance": 13.6,
    "weight": 0.85,
-   "score": 71.9,
+   "score": 70.1,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2080,7 +2100,7 @@
    "published": "2026-12-30T13:25:01Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 78.4,
+   "score": 76.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2104,7 +2124,7 @@
    "published": "2026-12-30T13:21:03Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 84.0,
+   "score": 82.2,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2127,7 +2147,7 @@
    "published": "2026-12-30T13:14:38Z",
    "relevance": 23.0,
    "weight": 0.7,
-   "score": 81.0,
+   "score": 79.2,
    "first_seen": "2026-12-30T19:38:12Z"
   },
   {
@@ -2152,7 +2172,7 @@
    "published": "2026-12-30T12:09:20Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 78.2,
+   "score": 76.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2177,7 +2197,7 @@
    "published": "2026-12-30T11:46:32Z",
    "relevance": 13.4,
    "weight": 0.85,
-   "score": 70.9,
+   "score": 69.2,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2206,7 +2226,7 @@
    "published": "2026-12-30T11:09:06Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 83.6,
+   "score": 81.9,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2233,7 +2253,7 @@
    "published": "2026-12-30T10:28:00Z",
    "relevance": 12.4,
    "weight": 0.9,
-   "score": 68.9,
+   "score": 67.2,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2253,7 +2273,7 @@
    "published": "2026-12-30T09:30:12Z",
    "relevance": 15.2,
    "weight": 0.7,
-   "score": 72.5,
+   "score": 70.8,
    "first_seen": "2026-12-30T19:38:12Z"
   },
   {
@@ -2280,7 +2300,7 @@
    "published": "2026-12-30T08:57:38Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 83.2,
+   "score": 81.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2310,7 +2330,7 @@
    "published": "2026-12-30T08:17:42Z",
    "relevance": 17.0,
    "weight": 0.85,
-   "score": 80.3,
+   "score": 78.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2337,7 +2357,7 @@
    "published": "2026-12-30T06:50:54Z",
    "relevance": 12.0,
    "weight": 0.85,
-   "score": 66.2,
+   "score": 64.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2363,7 +2383,7 @@
    "published": "2026-12-30T05:57:09Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 77.2,
+   "score": 75.5,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2390,7 +2410,7 @@
    "published": "2026-12-30T04:31:11Z",
    "relevance": 32.0,
    "weight": 0.85,
-   "score": 82.5,
+   "score": 80.9,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2418,7 +2438,7 @@
    "published": "2026-12-30T03:34:54Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 82.3,
+   "score": 80.7,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2444,7 +2464,7 @@
    "published": "2026-12-30T03:29:35Z",
    "relevance": 17.4,
    "weight": 0.85,
-   "score": 80.7,
+   "score": 79.1,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2473,7 +2493,7 @@
    "published": "2026-12-30T00:25:59Z",
    "relevance": 12.0,
    "weight": 0.85,
-   "score": 65.2,
+   "score": 63.6,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2492,7 +2512,7 @@
    "published": "2026-12-30T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 78.1,
+   "score": 76.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2518,7 +2538,7 @@
    "published": "2026-12-29T23:34:00Z",
    "relevance": 13.6,
    "weight": 0.85,
-   "score": 69.5,
+   "score": 68.0,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2546,7 +2566,7 @@
    "published": "2026-12-29T21:58:51Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 70.0,
    "first_seen": "2026-12-31T06:34:23Z"
   },
   {
@@ -2576,7 +2596,7 @@
    "published": "2026-12-29T18:59:14Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 81.0,
+   "score": 79.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2604,7 +2624,7 @@
    "published": "2026-12-29T18:36:58Z",
    "relevance": 37.6,
    "weight": 0.85,
-   "score": 81.0,
+   "score": 79.5,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2633,8 +2653,35 @@
    "published": "2026-12-29T17:56:38Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 80.9,
+   "score": 79.4,
    "first_seen": "2026-12-30T06:39:14Z"
+  },
+  {
+   "id": "a9839d635ad4ccaa",
+   "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+   "url": "https://arxiv.org/abs/2612.47041",
+   "source": "arXiv cs.CL/LG/AI",
+   "also_in": [],
+   "type": "paper",
+   "domain": "ai",
+   "tags": [
+    "cs.NE",
+    "cs.CL",
+    "kv-cache",
+    "mixture-of-experts",
+    "language model"
+   ],
+   "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s.\n\nYet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap.\n\nIt combines mixed-precision compression with two-stream execution, fast vocabulary screening, 2-bit sparse KV compression backed by Linux hugepage and NVMe tiers, and a compressed speculative drafter with exact recurrent rollback. On stock clocks, ZeroLattice reaches 320-333 tok/s raw decode (1.58-1.64x vs. llama.cpp), 10k tok/s prefill, 1,830 tok/s bit-exact code edits, and 2M-token single-GPU context residency.\n\nAcross public benchmarks it scores 93.33% on AIME 2025, 89.33% on LiveCodeBench v6, resolves 39/50 first-pass (41/50 post-retry) on SWE-bench Verified faster than llama.cpp, and completes 3,382 zero-error requests in a 25-minute soak. We release the open v1.0.0 engine, kernels, weights, and reproducible benchmarks.",
+   "authors": [
+    "Chafik Moucharaf",
+    "Ashish Gupta",
+    "Prayush Adhikari"
+   ],
+   "published": "2026-12-29T17:50:29Z",
+   "relevance": 11.6,
+   "weight": 0.85,
+   "score": 61.6,
+   "first_seen": "2027-01-02T06:33:24Z"
   },
   {
    "id": "74320cc8d1c89c03",
@@ -2657,7 +2704,7 @@
    "published": "2026-12-29T17:49:21Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 77.0,
+   "score": 75.5,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2682,7 +2729,7 @@
    "published": "2026-12-29T17:44:34Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 80.9,
+   "score": 79.4,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2703,7 +2750,7 @@
    "published": "2026-12-29T17:44:02Z",
    "relevance": 20.6,
    "weight": 0.7,
-   "score": 77.8,
+   "score": 76.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -2732,7 +2779,7 @@
    "published": "2026-12-29T16:50:55Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 80.7,
+   "score": 79.3,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2761,7 +2808,7 @@
    "published": "2026-12-29T14:54:13Z",
    "relevance": 12.0,
    "weight": 0.85,
-   "score": 63.8,
+   "score": 62.4,
    "first_seen": "2027-01-01T19:56:29Z"
   },
   {
@@ -2790,7 +2837,7 @@
    "published": "2026-12-29T14:05:02Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 78.1,
+   "score": 76.7,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2816,7 +2863,7 @@
    "published": "2026-12-29T13:44:07Z",
    "relevance": 14.0,
    "weight": 0.9,
-   "score": 70.2,
+   "score": 68.8,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2842,7 +2889,7 @@
    "published": "2026-12-29T13:36:29Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 74.7,
+   "score": 73.3,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2867,7 +2914,7 @@
    "published": "2026-12-29T12:32:08Z",
    "relevance": 12.6,
    "weight": 0.85,
-   "score": 65.1,
+   "score": 63.7,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2896,7 +2943,7 @@
    "published": "2026-12-29T12:30:55Z",
    "relevance": 14.8,
    "weight": 0.85,
-   "score": 71.2,
+   "score": 69.9,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2920,7 +2967,7 @@
    "published": "2026-12-29T12:22:34Z",
    "relevance": 20.4,
    "weight": 0.85,
-   "score": 80.1,
+   "score": 78.7,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2950,7 +2997,7 @@
    "published": "2026-12-29T11:48:28Z",
    "relevance": 15.0,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 70.3,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -2979,7 +3026,7 @@
    "published": "2026-12-29T11:18:16Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 80.0,
+   "score": 78.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3003,7 +3050,7 @@
    "published": "2026-12-29T11:16:31Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 79.9,
+   "score": 78.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3031,7 +3078,7 @@
    "published": "2026-12-29T11:01:29Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 79.9,
+   "score": 78.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3057,7 +3104,7 @@
    "published": "2026-12-29T09:55:26Z",
    "relevance": 18.6,
    "weight": 0.9,
-   "score": 80.8,
+   "score": 79.4,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3080,7 +3127,7 @@
    "published": "2026-12-29T09:22:55Z",
    "relevance": 37.4,
    "weight": 0.7,
-   "score": 76.7,
+   "score": 75.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3108,7 +3155,7 @@
    "published": "2026-12-29T09:04:44Z",
    "relevance": 17.4,
    "weight": 0.9,
-   "score": 79.0,
+   "score": 77.7,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3134,7 +3181,7 @@
    "published": "2026-12-29T08:28:21Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 65.7,
+   "score": 64.4,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3161,7 +3208,7 @@
    "published": "2026-12-29T08:16:53Z",
    "relevance": 13.0,
    "weight": 0.85,
-   "score": 65.7,
+   "score": 64.3,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3190,7 +3237,7 @@
    "published": "2026-12-29T07:58:11Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 70.4,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3215,7 +3262,7 @@
    "published": "2026-12-29T06:41:14Z",
    "relevance": 15.4,
    "weight": 0.85,
-   "score": 72.1,
+   "score": 70.8,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3244,7 +3291,7 @@
    "published": "2026-12-29T04:55:20Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 66.2,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3271,7 +3318,7 @@
    "published": "2026-12-29T03:00:18Z",
    "relevance": 14.8,
    "weight": 0.85,
-   "score": 70.0,
+   "score": 68.7,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3295,7 +3342,7 @@
    "published": "2026-12-29T02:59:12Z",
    "relevance": 28.2,
    "weight": 0.85,
-   "score": 78.9,
+   "score": 77.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3320,7 +3367,7 @@
    "published": "2026-12-29T02:51:40Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 78.9,
+   "score": 77.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3350,7 +3397,7 @@
    "published": "2026-12-29T02:18:24Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 78.8,
+   "score": 77.6,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3372,7 +3419,7 @@
    "published": "2026-12-29T00:00:00Z",
    "relevance": 35.4,
    "weight": 1.0,
-   "score": 81.5,
+   "score": 80.3,
    "first_seen": "2026-12-28T22:34:32Z"
   },
   {
@@ -3391,7 +3438,7 @@
    "published": "2026-12-29T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 74.8,
+   "score": 73.6,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3418,7 +3465,7 @@
    "published": "2026-12-28T22:12:46Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 78.3,
+   "score": 77.1,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3446,7 +3493,7 @@
    "published": "2026-12-28T22:04:19Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 78.3,
+   "score": 77.1,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3475,7 +3522,7 @@
    "published": "2026-12-28T21:32:48Z",
    "relevance": 33.0,
    "weight": 0.85,
-   "score": 78.2,
+   "score": 77.0,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3504,7 +3551,7 @@
    "published": "2026-12-28T21:18:03Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 78.2,
+   "score": 77.0,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3528,7 +3575,7 @@
    "published": "2026-12-28T20:30:37Z",
    "relevance": 14.6,
    "weight": 0.9,
-   "score": 69.7,
+   "score": 68.5,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3554,7 +3601,7 @@
    "published": "2026-12-28T20:11:23Z",
    "relevance": 17.6,
    "weight": 0.9,
-   "score": 78.0,
+   "score": 76.8,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3583,7 +3630,7 @@
    "published": "2026-12-28T19:04:17Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 66.8,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3611,7 +3658,7 @@
    "published": "2026-12-28T18:48:13Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 77.4,
+   "score": 76.2,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3640,7 +3687,7 @@
    "published": "2026-12-28T18:43:22Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 77.9,
+   "score": 76.8,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3664,7 +3711,7 @@
    "published": "2026-12-28T18:26:33Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 77.9,
+   "score": 76.7,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -3693,7 +3740,7 @@
    "published": "2026-12-28T18:07:10Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 77.8,
+   "score": 76.7,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3722,7 +3769,7 @@
    "published": "2026-12-28T18:04:44Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 74.5,
+   "score": 73.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3746,7 +3793,7 @@
    "published": "2026-12-28T17:58:58Z",
    "relevance": 15.2,
    "weight": 0.85,
-   "score": 70.0,
+   "score": 68.9,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3774,7 +3821,7 @@
    "published": "2026-12-28T16:05:45Z",
    "relevance": 31.6,
    "weight": 0.85,
-   "score": 77.6,
+   "score": 76.5,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3802,7 +3849,7 @@
    "published": "2026-12-28T15:37:26Z",
    "relevance": 29.2,
    "weight": 0.85,
-   "score": 77.6,
+   "score": 76.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3829,7 +3876,7 @@
    "published": "2026-12-28T15:04:06Z",
    "relevance": 28.4,
    "weight": 0.85,
-   "score": 77.5,
+   "score": 76.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3855,7 +3902,7 @@
    "published": "2026-12-28T14:54:40Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 77.5,
+   "score": 76.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3882,7 +3929,7 @@
    "published": "2026-12-28T14:52:23Z",
    "relevance": 13.8,
    "weight": 0.85,
-   "score": 65.8,
+   "score": 64.7,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3910,7 +3957,7 @@
    "published": "2026-12-28T14:28:35Z",
    "relevance": 21.8,
    "weight": 0.85,
-   "score": 77.4,
+   "score": 76.3,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3934,7 +3981,7 @@
    "published": "2026-12-28T14:27:55Z",
    "relevance": 14.8,
    "weight": 0.85,
-   "score": 68.5,
+   "score": 67.4,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3959,7 +4006,7 @@
    "published": "2026-12-28T12:56:46Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 77.3,
+   "score": 76.2,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -3988,7 +4035,7 @@
    "published": "2026-12-28T12:28:51Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 77.2,
+   "score": 76.1,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -4014,7 +4061,7 @@
    "published": "2026-12-28T11:40:47Z",
    "relevance": 14.4,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 66.1,
    "first_seen": "2026-12-29T20:02:05Z"
   },
   {
@@ -4042,7 +4089,7 @@
    "published": "2026-12-28T10:07:07Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 72.0,
+   "score": 70.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4072,7 +4119,7 @@
    "published": "2026-12-28T08:56:12Z",
    "relevance": 31.6,
    "weight": 0.85,
-   "score": 76.8,
+   "score": 75.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4102,7 +4149,7 @@
    "published": "2026-12-28T08:35:47Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 76.8,
+   "score": 75.8,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4124,7 +4171,7 @@
    "published": "2026-12-28T08:00:00Z",
    "relevance": 27.8,
    "weight": 0.7,
-   "score": 73.7,
+   "score": 72.7,
    "first_seen": "2026-12-28T22:34:32Z"
   },
   {
@@ -4152,7 +4199,7 @@
    "published": "2026-12-28T07:58:02Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 70.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4177,7 +4224,7 @@
    "published": "2026-12-28T06:22:22Z",
    "relevance": 15.4,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 68.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4204,7 +4251,7 @@
    "published": "2026-12-28T04:27:59Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 76.4,
+   "score": 75.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4232,7 +4279,7 @@
    "published": "2026-12-28T04:12:22Z",
    "relevance": 29.4,
    "weight": 0.85,
-   "score": 76.4,
+   "score": 75.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4262,7 +4309,7 @@
    "published": "2026-12-28T03:28:46Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 76.3,
+   "score": 75.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4290,7 +4337,7 @@
    "published": "2026-12-28T03:08:23Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 76.3,
+   "score": 75.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4316,7 +4363,7 @@
    "published": "2026-12-28T00:44:48Z",
    "relevance": 20.4,
    "weight": 0.9,
-   "score": 77.0,
+   "score": 76.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4336,7 +4383,7 @@
    "published": "2026-12-28T00:00:00Z",
    "relevance": 22.2,
    "weight": 1.0,
-   "score": 79.0,
+   "score": 78.0,
    "first_seen": "2026-12-28T22:34:32Z"
   },
   {
@@ -4355,7 +4402,7 @@
    "published": "2026-12-28T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 72.3,
+   "score": 71.4,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4382,7 +4429,7 @@
    "published": "2026-12-27T23:39:31Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 75.9,
+   "score": 75.0,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4408,7 +4455,7 @@
    "published": "2026-12-27T20:20:23Z",
    "relevance": 31.2,
    "weight": 0.85,
-   "score": 75.6,
+   "score": 74.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4438,7 +4485,7 @@
    "published": "2026-12-27T19:05:35Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 75.5,
+   "score": 74.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4466,7 +4513,7 @@
    "published": "2026-12-27T16:56:32Z",
    "relevance": 30.0,
    "weight": 0.85,
-   "score": 75.3,
+   "score": 74.5,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4496,7 +4543,7 @@
    "published": "2026-12-27T15:18:11Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 75.2,
+   "score": 74.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4524,7 +4571,7 @@
    "published": "2026-12-27T14:44:07Z",
    "relevance": 16.2,
    "weight": 0.85,
-   "score": 70.1,
+   "score": 69.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4550,7 +4597,7 @@
    "published": "2026-12-27T10:09:21Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 74.8,
+   "score": 73.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4575,7 +4622,7 @@
    "published": "2026-12-27T08:01:41Z",
    "relevance": 17.2,
    "weight": 0.9,
-   "score": 73.4,
+   "score": 72.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4599,7 +4646,7 @@
    "published": "2026-12-27T03:08:46Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 74.2,
+   "score": 73.5,
    "first_seen": "2026-12-30T06:39:14Z"
   },
   {
@@ -4624,7 +4671,7 @@
    "published": "2026-12-26T23:40:30Z",
    "relevance": 15.8,
    "weight": 0.9,
-   "score": 68.8,
+   "score": 68.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4652,7 +4699,7 @@
    "published": "2026-12-26T22:12:12Z",
    "relevance": 30.6,
    "weight": 0.85,
-   "score": 73.9,
+   "score": 73.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4678,7 +4725,7 @@
    "published": "2026-12-26T14:32:00Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 73.3,
+   "score": 72.7,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4706,7 +4753,7 @@
    "published": "2026-12-26T12:25:42Z",
    "relevance": 16.0,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.0,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4733,7 +4780,7 @@
    "published": "2026-12-26T12:14:11Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 73.2,
+   "score": 72.5,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4761,7 +4808,7 @@
    "published": "2026-12-26T10:14:00Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 72.5,
+   "score": 71.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4790,7 +4837,7 @@
    "published": "2026-12-26T07:17:25Z",
    "relevance": 33.2,
    "weight": 0.85,
-   "score": 72.9,
+   "score": 72.3,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4819,7 +4866,7 @@
    "published": "2026-12-26T04:46:54Z",
    "relevance": 43.6,
    "weight": 0.85,
-   "score": 72.7,
+   "score": 72.1,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4842,7 +4889,7 @@
    "published": "2026-12-25T10:21:27Z",
    "relevance": 48.6,
    "weight": 1.0,
-   "score": 79.7,
+   "score": 79.2,
    "first_seen": "2026-12-25T13:57:20Z"
   },
   {
@@ -4870,7 +4917,7 @@
    "published": "2026-12-25T09:36:40Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 71.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4899,7 +4946,7 @@
    "published": "2026-12-25T09:02:38Z",
    "relevance": 38.8,
    "weight": 0.85,
-   "score": 71.7,
+   "score": 71.2,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4929,7 +4976,7 @@
    "published": "2026-12-25T06:17:58Z",
    "relevance": 31.6,
    "weight": 0.85,
-   "score": 71.5,
+   "score": 71.0,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4959,7 +5006,7 @@
    "published": "2026-12-25T02:24:04Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 71.3,
+   "score": 70.9,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -4988,7 +5035,7 @@
    "published": "2026-12-24T19:10:12Z",
    "relevance": 25.2,
    "weight": 0.85,
-   "score": 71.0,
+   "score": 70.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -5016,7 +5063,7 @@
    "published": "2026-12-24T18:45:31Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 71.0,
+   "score": 70.6,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5043,7 +5090,7 @@
    "published": "2026-12-24T17:49:04Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 69.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5067,7 +5114,7 @@
    "published": "2026-12-24T17:41:08Z",
    "relevance": 17.2,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5094,7 +5141,7 @@
    "published": "2026-12-24T17:07:56Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5123,7 +5170,7 @@
    "published": "2026-12-24T16:45:16Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 70.9,
+   "score": 70.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5150,7 +5197,7 @@
    "published": "2026-12-24T15:39:52Z",
    "relevance": 19.2,
    "weight": 0.85,
-   "score": 70.9,
+   "score": 70.5,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5176,7 +5223,7 @@
    "published": "2026-12-24T13:56:37Z",
    "relevance": 22.2,
    "weight": 0.85,
-   "score": 70.8,
+   "score": 70.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5204,7 +5251,7 @@
    "published": "2026-12-24T13:40:31Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 70.8,
+   "score": 70.4,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5227,7 +5274,7 @@
    "published": "2026-12-24T12:00:52Z",
    "relevance": 23.0,
    "weight": 0.7,
-   "score": 67.7,
+   "score": 67.3,
    "first_seen": "2026-12-24T14:06:43Z"
   },
   {
@@ -5254,7 +5301,7 @@
    "published": "2026-12-24T11:48:51Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 70.7,
+   "score": 70.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5284,7 +5331,7 @@
    "published": "2026-12-24T10:42:24Z",
    "relevance": 20.4,
    "weight": 0.85,
-   "score": 70.7,
+   "score": 70.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5312,7 +5359,7 @@
    "published": "2026-12-24T10:40:26Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.0,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5342,7 +5389,7 @@
    "published": "2026-12-24T07:54:18Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 70.6,
+   "score": 70.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5368,7 +5415,7 @@
    "published": "2026-12-24T07:40:39Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 70.6,
+   "score": 70.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5396,7 +5443,7 @@
    "published": "2026-12-24T07:28:56Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 70.6,
+   "score": 70.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5425,7 +5472,7 @@
    "published": "2026-12-24T07:27:01Z",
    "relevance": 16.6,
    "weight": 0.85,
-   "score": 66.7,
+   "score": 66.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5453,7 +5500,7 @@
    "published": "2026-12-24T07:24:49Z",
    "relevance": 30.8,
    "weight": 0.85,
-   "score": 70.6,
+   "score": 70.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5482,7 +5529,7 @@
    "published": "2026-12-24T07:12:50Z",
    "relevance": 25.6,
    "weight": 0.85,
-   "score": 70.6,
+   "score": 70.2,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5512,7 +5559,7 @@
    "published": "2026-12-24T05:45:26Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 70.5,
+   "score": 70.1,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5539,7 +5586,7 @@
    "published": "2026-12-24T04:21:15Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 70.5,
+   "score": 70.1,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5567,7 +5614,7 @@
    "published": "2026-12-24T03:45:17Z",
    "relevance": 47.0,
    "weight": 0.85,
-   "score": 70.4,
+   "score": 70.1,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5593,7 +5640,7 @@
    "published": "2026-12-24T02:15:27Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 70.4,
+   "score": 70.0,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5623,7 +5670,7 @@
    "published": "2026-12-24T01:08:38Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 70.3,
+   "score": 70.0,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5650,7 +5697,7 @@
    "published": "2026-12-23T23:28:25Z",
    "relevance": 16.8,
    "weight": 0.85,
-   "score": 66.9,
+   "score": 66.6,
    "first_seen": "2026-12-29T07:16:08Z"
   },
   {
@@ -5679,7 +5726,7 @@
    "published": "2026-12-23T23:10:58Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 70.3,
+   "score": 69.9,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5704,7 +5751,7 @@
    "published": "2026-12-23T23:06:31Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.8,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5731,7 +5778,7 @@
    "published": "2026-12-23T20:49:59Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 70.2,
+   "score": 69.9,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5758,7 +5805,7 @@
    "published": "2026-12-23T19:29:45Z",
    "relevance": 18.6,
    "weight": 0.9,
-   "score": 71.1,
+   "score": 70.8,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -5785,7 +5832,7 @@
    "published": "2026-12-23T18:48:25Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 70.1,
+   "score": 69.8,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5813,7 +5860,7 @@
    "published": "2026-12-23T17:23:19Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 70.1,
+   "score": 69.8,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5839,7 +5886,7 @@
    "published": "2026-12-23T13:12:48Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 69.1,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5868,7 +5915,7 @@
    "published": "2026-12-23T12:01:04Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 69.6,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5892,7 +5939,7 @@
    "published": "2026-12-23T11:53:33Z",
    "relevance": 28.6,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 69.6,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5921,7 +5968,7 @@
    "published": "2026-12-23T10:36:50Z",
    "relevance": 23.2,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 69.6,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5951,7 +5998,7 @@
    "published": "2026-12-23T10:36:34Z",
    "relevance": 26.8,
    "weight": 0.85,
-   "score": 69.9,
+   "score": 69.6,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -5981,7 +6028,7 @@
    "published": "2026-12-23T09:52:22Z",
    "relevance": 17.6,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.4,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -6004,7 +6051,7 @@
    "published": "2026-12-23T09:42:37Z",
    "relevance": 23.6,
    "weight": 0.7,
-   "score": 66.8,
+   "score": 66.5,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6030,7 +6077,7 @@
    "published": "2026-12-23T09:01:33Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 69.8,
+   "score": 69.5,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -6059,7 +6106,7 @@
    "published": "2026-12-23T08:46:12Z",
    "relevance": 25.0,
    "weight": 0.85,
-   "score": 69.8,
+   "score": 69.5,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -6085,7 +6132,7 @@
    "published": "2026-12-23T08:04:56Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 69.8,
+   "score": 69.5,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -6112,7 +6159,7 @@
    "published": "2026-12-23T07:25:04Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.9,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -6141,7 +6188,7 @@
    "published": "2026-12-23T03:26:28Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 69.7,
+   "score": 69.4,
    "first_seen": "2026-12-24T06:15:00Z"
   },
   {
@@ -6161,7 +6208,7 @@
    "published": "2026-12-23T00:00:00Z",
    "relevance": 18.6,
    "weight": 1.0,
-   "score": 72.6,
+   "score": 72.3,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6185,7 +6232,7 @@
    "published": "2026-12-22T23:22:44Z",
    "relevance": 18.6,
    "weight": 0.85,
-   "score": 69.6,
+   "score": 69.3,
    "first_seen": "2026-12-25T06:13:04Z"
   },
   {
@@ -6213,7 +6260,7 @@
    "published": "2026-12-22T18:59:11Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 69.2,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6241,7 +6288,7 @@
    "published": "2026-12-22T18:20:53Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 69.2,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6271,7 +6318,7 @@
    "published": "2026-12-22T17:32:39Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 69.2,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6300,7 +6347,7 @@
    "published": "2026-12-22T17:14:24Z",
    "relevance": 18.2,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 69.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6328,7 +6375,7 @@
    "published": "2026-12-22T16:18:46Z",
    "relevance": 22.6,
    "weight": 0.85,
-   "score": 69.4,
+   "score": 69.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6355,7 +6402,7 @@
    "published": "2026-12-22T13:50:52Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 69.3,
+   "score": 69.1,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6383,7 +6430,7 @@
    "published": "2026-12-22T11:45:38Z",
    "relevance": 27.6,
    "weight": 0.85,
-   "score": 69.3,
+   "score": 69.0,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6406,7 +6453,7 @@
    "published": "2026-12-22T07:54:02Z",
    "relevance": 19.8,
    "weight": 0.8,
-   "score": 73.2,
+   "score": 72.9,
    "first_seen": "2026-12-05T07:55:44Z"
   },
   {
@@ -6435,7 +6482,7 @@
    "published": "2026-12-22T07:31:08Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 69.2,
+   "score": 68.9,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6462,7 +6509,7 @@
    "published": "2026-12-22T06:39:08Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.4,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6491,7 +6538,7 @@
    "published": "2026-12-22T05:28:14Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 69.1,
+   "score": 68.9,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6514,7 +6561,7 @@
    "published": "2026-12-22T05:08:06Z",
    "relevance": 34.8,
    "weight": 0.8,
-   "score": 73.1,
+   "score": 72.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6537,7 +6584,7 @@
    "published": "2026-12-21T22:53:28Z",
    "relevance": 18.0,
    "weight": 0.85,
-   "score": 69.0,
+   "score": 68.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6567,7 +6614,7 @@
    "published": "2026-12-21T22:13:16Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 69.0,
+   "score": 68.8,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6593,7 +6640,7 @@
    "published": "2026-12-21T19:58:37Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6620,7 +6667,7 @@
    "published": "2026-12-21T19:57:16Z",
    "relevance": 20.2,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-12-23T13:56:06Z"
   },
   {
@@ -6648,7 +6695,7 @@
    "published": "2026-12-21T18:59:57Z",
    "relevance": 23.8,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6678,7 +6725,7 @@
    "published": "2026-12-21T18:59:27Z",
    "relevance": 18.8,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6708,7 +6755,7 @@
    "published": "2026-12-21T18:48:48Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6738,7 +6785,7 @@
    "published": "2026-12-21T17:57:44Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 68.9,
+   "score": 68.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6767,7 +6814,7 @@
    "published": "2026-12-21T16:27:22Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6797,7 +6844,7 @@
    "published": "2026-12-21T15:54:47Z",
    "relevance": 31.8,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6823,7 +6870,7 @@
    "published": "2026-12-21T15:37:55Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6853,7 +6900,7 @@
    "published": "2026-12-21T15:26:13Z",
    "relevance": 19.4,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6880,7 +6927,7 @@
    "published": "2026-12-21T13:03:44Z",
    "relevance": 20.6,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6909,7 +6956,7 @@
    "published": "2026-12-21T12:47:06Z",
    "relevance": 27.4,
    "weight": 0.85,
-   "score": 68.8,
+   "score": 68.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6937,7 +6984,7 @@
    "published": "2026-12-21T10:52:41Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.6,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6962,7 +7009,7 @@
    "published": "2026-12-21T10:06:38Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -6992,7 +7039,7 @@
    "published": "2026-12-21T09:22:26Z",
    "relevance": 23.6,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7018,7 +7065,7 @@
    "published": "2026-12-21T05:52:35Z",
    "relevance": 23.0,
    "weight": 0.85,
-   "score": 68.7,
+   "score": 68.5,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7043,7 +7090,7 @@
    "published": "2026-12-21T03:04:36Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 68.6,
+   "score": 68.4,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7062,7 +7109,7 @@
    "published": "2026-12-21T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 64.9,
+   "score": 64.7,
    "first_seen": "2027-01-01T19:56:29Z"
   },
   {
@@ -7081,7 +7128,7 @@
    "published": "2026-12-21T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 64.9,
+   "score": 64.7,
    "first_seen": "2027-01-01T19:56:29Z"
   },
   {
@@ -7110,7 +7157,7 @@
    "published": "2026-12-20T16:00:08Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 68.4,
+   "score": 68.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7139,7 +7186,7 @@
    "published": "2026-12-20T15:19:41Z",
    "relevance": 23.2,
    "weight": 0.85,
-   "score": 68.4,
+   "score": 68.3,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7167,7 +7214,7 @@
    "published": "2026-12-20T12:33:42Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7196,7 +7243,7 @@
    "published": "2026-12-20T01:38:37Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.1,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7223,7 +7270,7 @@
    "published": "2026-12-20T01:21:15Z",
    "relevance": 25.4,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.1,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7252,7 +7299,7 @@
    "published": "2026-12-19T22:46:22Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 68.2,
+   "score": 68.1,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7281,7 +7328,7 @@
    "published": "2026-12-19T17:45:26Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7310,7 +7357,7 @@
    "published": "2026-12-19T15:17:26Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7337,7 +7384,7 @@
    "published": "2026-12-19T14:35:11Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7365,7 +7412,7 @@
    "published": "2026-12-19T14:32:06Z",
    "relevance": 28.6,
    "weight": 0.85,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7395,7 +7442,7 @@
    "published": "2026-12-19T14:02:57Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7421,7 +7468,7 @@
    "published": "2026-12-19T01:57:36Z",
    "relevance": 26.2,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7450,7 +7497,7 @@
    "published": "2026-12-19T00:43:38Z",
    "relevance": 24.6,
    "weight": 0.85,
-   "score": 68.0,
+   "score": 67.9,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7476,7 +7523,7 @@
    "published": "2026-12-18T22:35:49Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7502,7 +7549,7 @@
    "published": "2026-12-18T21:25:04Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7528,7 +7575,7 @@
    "published": "2026-12-18T21:11:46Z",
    "relevance": 21.2,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7556,7 +7603,7 @@
    "published": "2026-12-18T19:00:01Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.3,
+   "score": 67.2,
    "first_seen": "2026-12-22T14:11:35Z"
   },
   {
@@ -7585,7 +7632,7 @@
    "published": "2026-12-18T18:53:17Z",
    "relevance": 24.0,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -7613,7 +7660,7 @@
    "published": "2026-12-18T16:31:32Z",
    "relevance": 24.4,
    "weight": 0.85,
-   "score": 67.9,
+   "score": 67.8,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -7639,7 +7686,7 @@
    "published": "2026-12-18T10:31:15Z",
    "relevance": 39.0,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -7665,7 +7712,7 @@
    "published": "2026-12-18T09:01:51Z",
    "relevance": 39.8,
    "weight": 0.85,
-   "score": 67.8,
+   "score": 67.7,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -7772,7 +7819,7 @@
    "published": "2026-12-17T19:38:38Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -7802,7 +7849,7 @@
    "published": "2026-12-17T19:21:01Z",
    "relevance": 19.6,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-21T05:47:46Z"
   },
   {
@@ -7830,7 +7877,7 @@
    "published": "2026-12-17T18:50:32Z",
    "relevance": 20.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -7857,7 +7904,7 @@
    "published": "2026-12-17T18:12:57Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -7883,7 +7930,7 @@
    "published": "2026-12-17T18:02:36Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -7911,7 +7958,7 @@
    "published": "2026-12-17T17:56:37Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -7941,7 +7988,7 @@
    "published": "2026-12-17T17:24:57Z",
    "relevance": 22.4,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -7967,7 +8014,7 @@
    "published": "2026-12-17T16:13:45Z",
    "relevance": 22.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -7997,7 +8044,7 @@
    "published": "2026-12-17T13:58:43Z",
    "relevance": 32.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -8027,7 +8074,7 @@
    "published": "2026-12-17T13:18:19Z",
    "relevance": 35.8,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -8054,7 +8101,7 @@
    "published": "2026-12-17T12:46:41Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.7,
+   "score": 67.6,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -8185,7 +8232,7 @@
    "published": "2026-12-17T06:03:48Z",
    "relevance": 32.0,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -8213,7 +8260,7 @@
    "published": "2026-12-17T00:25:08Z",
    "relevance": 19.8,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -8241,7 +8288,7 @@
    "published": "2026-12-16T23:47:58Z",
    "relevance": 38.6,
    "weight": 0.85,
-   "score": 67.6,
+   "score": 67.5,
    "first_seen": "2026-12-18T05:30:19Z"
   },
   {
@@ -8461,7 +8508,7 @@
    "published": "2026-12-16T14:29:26Z",
    "relevance": 17.8,
    "weight": 0.85,
-   "score": 67.0,
+   "score": 66.9,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8542,7 +8589,7 @@
    "published": "2026-12-16T09:47:58Z",
    "relevance": 26.6,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8571,7 +8618,7 @@
    "published": "2026-12-16T09:40:05Z",
    "relevance": 27.0,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8601,7 +8648,7 @@
    "published": "2026-12-16T08:47:27Z",
    "relevance": 18.4,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8620,7 +8667,7 @@
    "published": "2026-12-16T07:44:31Z",
    "relevance": 19.2,
    "weight": 1.0,
-   "score": 75.5,
+   "score": 75.4,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -8649,7 +8696,7 @@
    "published": "2026-12-16T07:15:47Z",
    "relevance": 24.8,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8672,7 +8719,7 @@
    "published": "2026-12-16T06:42:56Z",
    "relevance": 19.2,
    "weight": 0.75,
-   "score": 70.5,
+   "score": 70.4,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -8698,7 +8745,7 @@
    "published": "2026-12-16T05:15:54Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8723,7 +8770,7 @@
    "published": "2026-12-16T03:04:06Z",
    "relevance": 36.8,
    "weight": 0.85,
-   "score": 67.5,
+   "score": 67.4,
    "first_seen": "2026-12-17T05:59:06Z"
   },
   {
@@ -8762,7 +8809,7 @@
    "published": "2026-12-16T00:00:00Z",
    "relevance": 15.6,
    "weight": 1.0,
-   "score": 63.8,
+   "score": 63.7,
    "first_seen": "2027-01-01T19:56:29Z"
   },
   {
@@ -9004,7 +9051,7 @@
    "published": "2026-12-15T09:44:39Z",
    "relevance": 21.8,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9029,7 +9076,7 @@
    "published": "2026-12-15T08:35:54Z",
    "relevance": 28.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9057,7 +9104,7 @@
    "published": "2026-12-15T08:33:57Z",
    "relevance": 22.8,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9086,7 +9133,7 @@
    "published": "2026-12-15T05:23:52Z",
    "relevance": 20.0,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9115,7 +9162,7 @@
    "published": "2026-12-15T04:15:28Z",
    "relevance": 21.4,
    "weight": 0.85,
-   "score": 67.4,
+   "score": 67.3,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9655,7 +9702,7 @@
    "published": "2026-12-14T00:00:00Z",
    "relevance": 21.6,
    "weight": 1.0,
-   "score": 70.3,
+   "score": 70.2,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -9675,7 +9722,7 @@
    "published": "2026-12-14T00:00:00Z",
    "relevance": 25.6,
    "weight": 1.0,
-   "score": 70.3,
+   "score": 70.2,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9910,7 +9957,7 @@
    "published": "2026-12-12T00:00:00Z",
    "relevance": 31.0,
    "weight": 1.0,
-   "score": 70.2,
+   "score": 70.1,
    "first_seen": "2026-12-16T08:39:17Z"
   },
   {
@@ -9937,7 +9984,7 @@
    "published": "2026-12-11T17:26:45Z",
    "relevance": 19.0,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -9964,7 +10011,7 @@
    "published": "2026-12-11T15:36:53Z",
    "relevance": 21.6,
    "weight": 0.85,
-   "score": 67.2,
+   "score": 67.1,
    "first_seen": "2026-12-14T14:18:22Z"
   },
   {
@@ -12160,7 +12207,7 @@
    "published": "2026-12-07T14:34:07Z",
    "relevance": 31.0,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -12190,7 +12237,7 @@
    "published": "2026-12-07T13:08:44Z",
    "relevance": 30.6,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -12216,7 +12263,7 @@
    "published": "2026-12-07T10:30:09Z",
    "relevance": 20.4,
    "weight": 0.9,
-   "score": 68.1,
+   "score": 68.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -12246,7 +12293,7 @@
    "published": "2026-12-07T09:51:58Z",
    "relevance": 39.6,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -12271,7 +12318,7 @@
    "published": "2026-12-07T07:33:33Z",
    "relevance": 21.0,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -12300,7 +12347,7 @@
    "published": "2026-12-07T06:59:02Z",
    "relevance": 44.4,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -12330,7 +12377,7 @@
    "published": "2026-12-07T06:58:43Z",
    "relevance": 34.2,
    "weight": 0.85,
-   "score": 67.1,
+   "score": 67.0,
    "first_seen": "2026-12-08T18:38:16Z"
   },
   {
@@ -13246,6 +13293,25 @@
    "first_seen": "2026-12-03T07:34:45Z"
   },
   {
+   "id": "b00d77f3769fe672",
+   "title": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
+   "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+   "source": "vLLM Blog",
+   "also_in": [],
+   "type": "blog",
+   "domain": "ai",
+   "tags": [
+    "vllm"
+   ],
+   "summary": "vLLM Semantic Router v0.5 Ariadne: one decision model answers every routing judgment, the Router serves the API without Envoy, coding agents connect in one command, and every route leaves evidence you can read.\n\nEvery answer starts with a decision: which model answers, how hard it thinks, and what it may do. v0.5 Ariadne puts that decision in one model , serves it from the Router itself , and keeps a record of every route , from a single prompt to the hundredth tool call of a coding agent.\n\nTip: Try it in a minute: curl -fsSL https://vllm-sr.ai/install.sh | bash , finish setup in the Dashboard, then vllm-sr connect claude-code .\n\nIn the labyrinth, Ariadne's thread is what lets you find the way back. A routed request needs the same thread : which question the Router asked, which model answered, what it cost, and whether another route would have been better. Since v0.4, 1,339 commits from 137 contributors went into four moves toward it.\n\nImportant: Ariadne is a breaking release . See Upgrade from v0.4 .",
+   "authors": [],
+   "published": "2026-12-02T00:00:00Z",
+   "relevance": 15.6,
+   "weight": 1.0,
+   "score": 63.3,
+   "first_seen": "2027-01-02T06:33:24Z"
+  },
+  {
    "id": "64930e995c457e41",
    "title": "Release v5.25.0",
    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
@@ -13721,6 +13787,25 @@
    "weight": 0.85,
    "score": 67.0,
    "first_seen": "2026-12-03T07:34:45Z"
+  },
+  {
+   "id": "222abe03b3cd9517",
+   "title": "Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2",
+   "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
+   "source": "vLLM Blog",
+   "also_in": [],
+   "type": "blog",
+   "domain": "ai",
+   "tags": [
+    "vllm"
+   ],
+   "summary": "vLLM v0.34.0 runs suffix decoding on the GPU in Model Runner V2: a hash-indexed corpus of past responses, frequency voting, no host sync and adaptive verification. Architecture, trade-offs, benchmarks and usage.\n\nvLLM v0.34.0 ships a new implementation of suffix decoding: a speculator that runs entirely on the GPU inside Model Runner V2 (MRV2), works with async scheduling, and no longer depends on the Arctic Inference package. With adaptive verification it beats the previous implementation at every concurrency we measured, by 1.05–1.22× in offline throughput up to 64 concurrent requests and 1.19–1.33× at 128–256 on the same attention backend. At high load it stays faster than running without speculation, where the previous implementation fell behind it.\n\nThis post explains how it works, the trade-offs we made, how it performs, and how to use it.\n\nSpeculative decoding proposes several tokens ahead and lets the target model verify them in a single forward pass. Most speculators need a draft model. SuffixDecoding needs none: it looks for the longest earlier occurrence of the text the model just produced, both in the request's own prompt and output and in responses to earlier requests, and proposes what followed it, choosing the continuation by how often each next token appears across matches. That is cheap, and very effective whenever outputs repeat: agent loops, code editing, RL rollouts, structured JSON, templated reports. The technique was introduced by the SuffixDecoding authors and Snowflake's Arctic Inference , whose CPU suffix tree powered method=\"suffix\" in vLLM until now.\n\nvLLM's previous suffix decoding called Arctic Inference's suffix tree on the CPU for every request at every step. That needs the latest sampled tokens on the host each step, so it only ran on the V1 model runner, with async scheduling turned off. MRV2 overlaps CPU scheduling with GPU execution and never waits on the GPU in the decode loop, so a host-side drafter doesn't fit. With V1 removed in v0.34.0, suffix decoding needed a GPU-native design.",
+   "authors": [],
+   "published": "2026-11-30T00:00:00Z",
+   "relevance": 15.6,
+   "weight": 1.0,
+   "score": 63.3,
+   "first_seen": "2027-01-02T06:33:24Z"
   },
   {
    "id": "6f9fc3cde886b034",
@@ -16152,107 +16237,6 @@
    "weight": 0.85,
    "score": 67.0,
    "first_seen": "2026-11-19T07:32:28Z"
-  },
-  {
-   "id": "3be798486f49c79e",
-   "title": "Fault-tolerant quantum processor with minimal external control",
-   "url": "https://arxiv.org/abs/2611.23919",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "fault-tolerant",
-    "logical qubits",
-    "quantum algorithm",
-    "qubit",
-    "quantum processor"
-   ],
-   "summary": "Contemporary classical information processors integrate tens of billions of transistors printed on a chip, yet are fully controlled through comparatively few external wires. This is possible because data flows through hard-coded operations in step with a global clock and is steered by external instructions.\n\nToday's solid-state quantum processors are different -- every qubit receives instructions from outside the chip via its own dedicated control line, and error correction adds a further torrent of syndrome data that is transported off-chip. Here we show that the external control of a quantum chip can be greatly simplified.\n\nWe propose a fault-tolerant architecture for universal quantum computation, inspired by modern classical processors, in which quantum information flows through a fixed, clocked device, propelled by local gates in a planar array. Our quantum processor receives an input stream of classical instructions via a small, constant number of external wires, each attached to a single qubit.\n\nExcept for those few qubits coupled to external wires, all qubits evolve under a periodically-applied geometrically-local depth-3 circuit, which is fixed at the time the device is fabricated. Assuming a noiseless global clock (so that every operation is applied on schedule, though imperfectly), we establish an accuracy threshold theorem: For physical noise below a universal threshold -- afflicting every gate, measurement, and wire -- a chip with $n$ physical qubits can run any quantum algorithm that uses~$n/{\\sf polylog}(n/ε)$ logical qubits, where $ε$ is the error rate per logical gate.\n\nEach logical gate takes time~$n/{\\sf polylog}(n/ε)$; an alternative design, in which quantum operations remain strictly local and noisy, but on-chip wires broadcast noiseless classical signals instantaneously, reduces the time per logical gate to ${\\sf polylog}(n/ε)$.",
-   "authors": [
-    "Christopher A. Pattison",
-    "Jeongwan Haah",
-    "John Preskill"
-   ],
-   "published": "2026-11-18T06:09:26Z",
-   "relevance": 35.4,
-   "weight": 0.85,
-   "score": 67.0,
-   "first_seen": "2026-11-19T07:32:28Z"
-  },
-  {
-   "id": "0aecdc59cc20cc0b",
-   "title": "Sightline: Long-Window Speculative Decoding for Fast SVG Generation",
-   "url": "https://arxiv.org/abs/2611.23807",
-   "source": "arXiv cs.CL/LG/AI",
-   "also_in": [],
-   "type": "paper",
-   "domain": "ai",
-   "tags": [
-    "cs.CV",
-    "cs.CL",
-    "speculative decoding"
-   ],
-   "summary": "Scalable Vector Graphics (SVG) generation models write a graphic as code with one forward pass per token, so drawing is slow. Speculative decoding speeds them up losslessly, and block drafters guess many tokens per pass. On SVG, many of their rounds accept the whole draft and end only at the verification window.\n\nWe find that their misses are rare and clumped, and that they stay accurate far deeper into a block than on natural language. A run-length identity and three propositions show that a longer window pays once the candidates are wide, up to the drafter's horizon. We propose Sightline, which pairs a window as long as the drafter's horizon with a draft tree wide enough to fill it.\n\nExperiments cover text-to-SVG and image-to-SVG with three models on six benchmarks from MMSVG, MMSVG-2M and SArena. In every setting, Sightline is the fastest of the compared lossless decoders. On SArena, it stays the fastest when every decoder shares one loop control.\n\nIt also leads in almost every setting of six models from four other families, which write SVG code, compressed SVG tokens or Lottie JSON. Analyses trace the lead to rounds that shorter windows cut off, both in loop-free content and in loops. Speculative decoding also saves time for choosing samples by rendering, which beats choosing by likelihood.\n\nThese results suggest that speculative decoding on vector graphics should verify as far as the drafter sees. Code and data are available at https://github.com/LiZaiyuan0619/Sightline.",
-   "authors": [
-    "Yanchao Li",
-    "Ben Gao",
-    "Jiaqing Xie",
-    "Yusu Zhang",
-    "et al."
-   ],
-   "published": "2026-11-18T04:12:31Z",
-   "relevance": 19.0,
-   "weight": 0.85,
-   "score": 67.0,
-   "first_seen": "2026-11-19T07:32:28Z"
-  },
-  {
-   "id": "855cea02265d1803",
-   "title": "Addressable transversal CCZ gates on almost good quantum LDPC codes and nearly optimal magic state protocols",
-   "url": "https://arxiv.org/abs/2611.23762",
-   "source": "arXiv quant-ph",
-   "also_in": [],
-   "type": "paper",
-   "domain": "quantum",
-   "tags": [
-    "quant-ph",
-    "cond-mat.str-el",
-    "logical qubits",
-    "qldpc",
-    "magic state",
-    "qubits"
-   ],
-   "summary": "Assuming uniform subfield product expansion, we construct quantum low-density parity-check (qLDPC) codes with distances $Ω_ε(N/\\log^2N)$ and at least $N^{1-ε}$ individually addressable logical CCZ gates on pairwise disjoint triples of logical qubits, for every fixed $0<ε<1$. With all logical qubits outside these triples initialized to $|0\\rangle$, any subset of the corresponding logical CCZ gates can be implemented with a transversal physical CCZ circuit.\n\nAs applications, we obtain two nearly optimal magic state protocols: CCZ distillation with arbitrarily small overhead exponent $γ\\rightarrow 0$ and error suppression of nearly linear order, and a magic state fountain that directly prepares $N^{1-ε}$ encoded CCZ magic states with nearly linear distance $Ω_ε(N/\\log^2N)$. The construction uses balanced products of expanding graph covers.\n\nThe assumption concerns Reed--Solomon codes on three subfields of characteristic two and pairwise coprime extension degrees, a local hypothesis studied in a companion manuscript. We design the expanding graph covers to admit many common classical codewords, which yield logical operators whose pairings select the logical CCZ gates independently.\n\nWithout the product expansion assumption, the graph covers also yield classical LDPC codes over a fixed field with almost linear dimension and linear distance that satisfy a multiplication property: the coordinatewise product of any three codewords lies in a second LDPC code of linear distance.",
-   "authors": [
-    "Shi Jie Samuel Tan",
-    "Guanyu Zhu"
-   ],
-   "published": "2026-11-18T03:16:56Z",
-   "relevance": 29.8,
-   "weight": 0.85,
-   "score": 67.0,
-   "first_seen": "2026-11-19T07:32:28Z"
-  },
-  {
-   "id": "ce01adc1aafaf102",
-   "title": "Keeping Agents Fast: High-Interactivity Decode with FlyDSL MonoKernels in vLLM",
-   "url": "https://vllm.ai/blog/2026-11-18-flydsl-monokernels",
-   "source": "vLLM Blog",
-   "also_in": [],
-   "type": "blog",
-   "domain": "ai",
-   "tags": [
-    "vllm"
-   ],
-   "summary": "How FlyDSL MonoKernels keep agents responsive with high-interactivity decode in vLLM on AMD Instinct GPUs, using model-specific fusion, data-ready handoffs, and specialized-decode integration.\n\nInteractive LLM applications depend on low decode latency. A coding agent must finish generating its current action before it can call the next tool, so decode sits on the task’s critical path. Serving these workloads at low concurrency prioritizes per-user responsiveness over aggregate throughput.\n\nA decode step executes a chain of GPU kernels for operations such as projections, attention, and expert computation. At small batch sizes, many of these kernels do only a little work, yet each still incurs GPU-side dispatch, startup, and completion costs. A dependent kernel cannot proceed until its inputs are ready, so whole-kernel boundaries also limit overlap. Repeated across a long chain, these costs can account for a substantial part of decode latency, while the small amount of parallel work leaves GPU capacity unused. HIP graphs reduce CPU launch overhead, but do not eliminate these GPU-side costs. Figure 1 illustrates the repeated stages; widths and gaps are schematic, not measured durations or an overhead breakdown.\n\nThis post explores how MonoKernels written in FlyDSL reduce decode latency in vLLM for interactive LLM serving on AMD Instinct GPUs. We explain the approach and its integration with vLLM, then examine performance and accuracy.\n\nA MonoKernel combines multiple dependent operator stages inside a single GPU kernel launch, using an explicitly designed schedule rather than a separate launch at every operator boundary. Here, mono means a single kernel execution boundary, not an entire model in one kernel. A model’s mono-decode path can contain several MonoKernels, and a decoder layer does not have to map to exactly one launch.",
-   "authors": [],
-   "published": "2026-11-18T00:00:00Z",
-   "relevance": 15.6,
-   "weight": 1.0,
-   "score": 63.3,
-   "first_seen": "2027-01-01T19:56:29Z"
   }
  ]
 }
